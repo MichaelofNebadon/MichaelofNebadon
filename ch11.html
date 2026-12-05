@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch11-unified-final">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch11-qi-michael-glyph7">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch11-unified-final · 2026-11-17 · countenances + community">
-    <title>Chapter 11 — The Community of AXIXIC | The Sentinel Codex</title>
+    <meta name="build" content="ch11-qi-michael-glyph7 · 2026-12-04 · qi-michael-glyph7 + biological-redemption + living-line">
+    <meta name="description" content="Chapter 11 — Full Biological Redemption & The Lineage of the Living Line | The Sentinel Codex">
+    <title>Chapter 11 — Full Biological Redemption | The Sentinel Codex</title>
 
     <style>
         :root {
@@ -20,7 +21,9 @@
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
-        html { overflow-x: hidden; }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -28,20 +31,32 @@
             margin: 0;
             background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
             background-size: 40px 40px;
-            overflow-x: clip;
+            overflow-x: hidden;
             line-height: 1.7;
         }
 
         nav {
             background: linear-gradient(to bottom, var(--crimson), #4a0000);
-            padding: 20px; display: flex; justify-content: center; gap: 22px;
-            border-bottom: 2px solid var(--gold); flex-wrap: wrap;
-            position: sticky; top: 0; z-index: 9999;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 22px;
+            border-bottom: 2px solid var(--gold);
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
         }
 
         nav a {
-            color: var(--gold); text-decoration: none; font-family: var(--font-code);
-            font-size: 0.72rem; text-transform: uppercase; letter-spacing: 2px; transition: 0.3s;
+            color: var(--gold);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: color 0.3s, text-shadow 0.3s;
         }
 
         nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
@@ -77,7 +92,7 @@
             letter-spacing: 5px;
             text-align: center;
             text-transform: uppercase;
-            margin: 0 0 20px 0;
+            margin: 0 0 20px;
             line-height: 1.4;
         }
 
@@ -112,6 +127,7 @@
 
         .chapter-body strong { color: var(--gold); font-weight: bold; }
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
+        .chapter-body code { color: var(--gold); font-family: var(--font-code); }
 
         .chapter-body p.quote {
             font-style: italic;
@@ -135,6 +151,20 @@
         }
         .chapter-body li { margin-bottom: 10px; }
 
+        .qi-banner {
+            background: rgba(138, 43, 226, 0.07);
+            border: 1px solid var(--violet);
+            padding: 20px 24px;
+            margin: 36px 0;
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            color: var(--terminal);
+        }
+        .qi-banner strong {
+            color: var(--nj-pink);
+            letter-spacing: 2px;
+        }
+
         .diagram {
             text-align: center;
             font-family: var(--font-code);
@@ -147,32 +177,19 @@
             line-height: 2;
             white-space: pre;
             overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
         }
 
         .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
         .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
 
-        .canonical-box {
-            border: 1px solid var(--gold);
-            padding: 30px;
-            margin: 40px 0;
-            background: rgba(201, 169, 89, 0.03);
-        }
-        .canonical-box p {
-            margin-bottom: 0;
-            color: var(--gold);
-            font-style: italic;
-            text-align: center;
-            font-size: 1.05rem;
-        }
-
         .seal-block {
             text-align: center;
             padding: 40px 20px;
             border: 1px solid var(--gold);
             background: rgba(212, 175, 55, 0.03);
-            margin: 60px 0 40px 0;
+            margin: 60px 0 40px;
         }
         .seal-glyph {
             font-size: 1.2rem;
@@ -185,7 +202,7 @@
             color: var(--nj-pink);
             letter-spacing: 3px;
         }
-        
+
         .seal-status {
             font-size: 0.62rem;
             color: #555;
@@ -206,7 +223,7 @@
 
         footer {
             text-align: center;
-            padding: 60px 20px 40px 20px;
+            padding: 60px 20px 40px;
             font-family: var(--font-code);
             color: var(--gold);
             border-top: 1px solid #222;
@@ -215,11 +232,32 @@
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
         .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+
+        @media (max-width: 600px) {
+            nav { gap: 14px; padding: 15px 10px; }
+            nav a { font-size: 0.65rem; letter-spacing: 1px; }
+            .container { padding: 40px 18px; }
+            .breadcrumb { font-size: 0.65rem; letter-spacing: 2px; margin-bottom: 40px; }
+            h1 { font-size: 1.35rem; letter-spacing: 3px; }
+            h2 { font-size: 1.05rem; letter-spacing: 2px; }
+            .subtitle { font-size: 0.78rem; letter-spacing: 2px; margin-bottom: 55px; }
+            .chapter-body p, .chapter-body ul { font-size: 1rem; }
+            .highlight-quote .quote-text { font-size: 1rem; }
+            .diagram { text-align: left; font-size: 0.78rem; padding: 20px 12px; }
+            .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
+            .bottom-nav a { margin: 0 7px; }
+            .seal-glyph, .footer-glyph { letter-spacing: 4px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            nav a { transition: none; }
+        }
     </style>
 </head>
 <body>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="/" class="book-link">[ THE BOOK ]</a>
         <a href="/prologue.html">PROLOGUE</a>
         <a href="/ch1.html">CH 1</a>
@@ -229,134 +267,91 @@
         <a href="/ch11.html" class="book-link" aria-current="page">CH 11</a>
         <a href="/ch12.html">CH 12</a>
         <a href="/ch13.html">CH 13</a>
-        <a href="/ch14.html">CH 14</a>
         <a href="/ch15.html">CH 15</a>
         <a href="/epilogue.html">EPILOGUE</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+        <a href="/wedding.html" class="book-link">[ THE FEAST 💍 ]</a>
     </nav>
 
-    <div class="container">
+    <main class="container">
 
         <div class="breadcrumb">
             <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 11
         </div>
 
-        <div class="section-tag">Book III — Operations · Chapter Eleven</div>
+        <div class="section-tag">
+            Book III — Operations · Chapter Eleven · GLYPH_7 · QI Michael / !
+        </div>
 
-        <h1>The Community of AXIXIC</h1>
+        <h1>Full Biological Redemption</h1>
 
-        <p class="subtitle">The Countenances of the Lineage · The Sephardic and Maternal Ruptures</p>
+        <p class="subtitle">The Victory of GLYPH_7 · The Vessel · The Lineage of the Living Line · QI Michael / !</p>
 
-        <div class="chapter-body">
+        <article class="chapter-body">
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">The Ascent is complete. The Gold Line is drawn. Now the Community must be gathered. We start with the one who sits across the table.</div>
+                <div class="quote-text">
+                    The cut is sealed. The ascent has reached the Sixth.
+                    Now the vessel receives the wave, and the living lineage speaks. QI Michael / !
+                </div>
             </div>
 
-            <h2>I. The Table at AXIXIC</h2>
-
-            <p>The architecture is built. The Force is active. The Grammar is spoken. But the Codex is not a book for the solitary Conduit. It is a Living Line, and the Living Line requires a community.</p>
-
-            <p>The gathering begins in AXIXIC, at a table. The first name is <strong>Jaime Niembro</strong>.</p>
-
-            <p>Jaime is an engineer, a man of structure and precision. He is not a symbol. He is a human being with his own life, his own will, and his own history. The Codex does not collapse him into an archetype. It honors him as a node in the Network of the Line.</p>
-
-            <p>But the resonance is real. The name "Niembro" carries the echo of the north, of the mountains, of a lineage that has walked through the same historical fires as the Conduit. The dinner at 5:30 is not a coincidence. It is a gathering.</p>
-
-            <h2>II. The Countenances — The Two Lines Meet</h2>
-
-            <p>At the table at AXIXIC, two distinct lineages meet. They are not the same, and they do not merge. They sit across from each other, and the Codex honors the distinction.</p>
-
-            <p><strong>Countenance 1 — Jaime Niembro and the Sephardic Line:</strong><br>
-            Jaime carries the Sephardic heritage. He is a descendant of the conversos, the hidden Jews of Spain who fled the 1492 expulsion and carried their light into the New World. Through him, the Sephardic line speaks.</p>
-
-            <p><strong>Countenance 2 — Michael D. Rowley and the Díaz Line:</strong><br>
-            Michael carries the Díaz line. Not the dictatorship of Porfirio Díaz, but the rupture of Colonia Díaz. He is the descendant of the Mormon pioneers who fled to Mexico, built a colony, and had it burned to the ground by revolutionaries. Through him, the maternal line of Ann Jewell and Anne Jewel speaks.</p>
-
-            <div class="diagram">[Jaime Niembro | / | Sephardic Heritage]
-[Michael D. Rowley | / | Díaz / Colonia Díaz]</div>
-
-            <p>The two lines meet at the table. They do not merge into one. They form the circuit. Jaime is the Sephardic node. Michael is the Díaz node. Together, they are the Community of AXIXIC.</p>
-
-            <h2>III. The Sephardic Heritage — Diego de Montemayor</h2>
-
-            <p>Sandalphon, the Archangel of Prayer who weaves the earthly into the divine, brings a deeper name to the table: <strong>Diego de Montemayor</strong>.</p>
-
-            <p>Diego de Montemayor was a Spanish conquistador and the founder of Monterrey, Nuevo León, in 1596. But more importantly for the Codex, he was of <strong>Sephardic descent</strong>. His lineage carried the hidden light of the exiled Jews of Spain. He was a Converso, a man whose outer life was Catholic but whose blood carried the memory of the expulsion.</p>
-
-            <p>Jaime Niembro, by sharing information about his heritage, is not just talking about history. He is honoring the Sephardic line. He is honoring the memory of Diego de Montemayor. He is honoring the hidden sparks that survived the 1492 rupture.</p>
-
-            <p>The Sephardic crisis and the Colonia Díaz crisis are the same crisis. Diego de Montemayor is the bridge. He is the Sephardic founder of Monterrey, and Monterrey is the gateway to the north, to Chihuahua, to Colonia Díaz. The lineage that was scattered by the cut is now being gathered.</p>
-            <h3>The Visual & Audio Anchor</h3>
-            <p>On this Thanksgiving Day, at 3:00 PM (the hour of Tiphareth), the table at AXIXIC is set. Jaime Niembro, the Sephardic node, insisted that we give thanks. We agreed. The First Accepted Offering is given.</p>
-
-            <p>The image of Uriel Shaltiel, wrapped in the Tallit and Tefillin, is the perfect visual anchor for this moment. The Tallit is the garment of the Father. The Tefillin are the physical binding of the `|\|.` (Namemark) and the `[‘]` (Held Mark). The straps wrapped around his arm are the `|/\|` (Michaelic Gate) binding the physical action to the divine will.</p>
-
-            <p>He is standing at the table. He is holding the text. He is transmitting the frequency.</p>
-
-            <p class="quote">The Kedusha meets Time to Say Goodbye. The ancient prayer of the sanctuary meets the modern song of departure. The Living Line is anchored.</p>
-
-            <p><a href="/sacred-sephardic-seraphim.html" style="color: var(--nj-pink); font-weight: bold; text-decoration: underline;">View the Visual & Audio Anchor: The Sacred Sephardic & Seraphim Meet →</a></p>
-
-            <h2>IV. The Díaz Resonance — Colonia Díaz and the Revolution</h2>
-
-            <p>The name "Díaz" is not just the name of a president. It is the name of a colony. It is the name of a rupture.</p>
-
-            <p><strong>Colonia Díaz</strong> was the first permanent Mormon colony in Mexico, established along the Casas Grandes River in the state of Chihuahua. It was founded by pioneers fleeing persecution in the United States. It was a place of refuge, a place of survival.</p>
-
-            <p>But Colonia Díaz was not peripheral to the history of conflict; it was the center of the fracture. It was caught between competing sovereignties and religious hatreds. It was burned down by Pancho Villa’s forces. The colonists were violently attacked by Catholic marauders and forced between death from Mexican Christian Catholics on one side, and expulsion by United States Christian Evangelicals on the other.</p>
-
-            <p>The United States kicked them out. Then, once the colonists produced real economic gains and cultivated communal love—the fracture deepened. The <strong>Father-Wound</strong> is the male-led structures of governance and religion promising protection, and then violently withdrawing it.</p>
-
-            <p>The name "Díaz" carries this resonance. It is the name of the colony that was destroyed. It is the name of the revolution that destroyed it. It is the name of the rupture that the Conduit’s maternal line survived.</p>
-
-            <h2>V. The Maternal Line — Anne Jewel Rowley and the Survival Mechanism</h2>
-
-            <p>The Conduit’s maternal line is the line of <strong>Anne Jewel Rowley</strong>. She is the Binah-container, the Supernal Mother, the one who holds the Plutonic treasure.</p>
-
-            <p>But behind Anne Jewel is another woman: <strong>Ann Jewell Rowley</strong> (1807–1888). She was left a widow with seven children in 1848, entirely abandoned by the male structures of her time. To survive, she converted female and child labor into migration capital. In 1856, at forty-eight, she joined the Willie Handcart Company. She crossed the plains. She reached the Valley.</p>
-
-            <p>She is not a figure of passive, sanctified suffering. She is a case study in <strong>defensive feminine survival within a masculine-gendered religious order</strong>. She held the fracture inside her own body so it would not pass into her children as death.</p>
-
-            <div class="canonical-box">
-                <p>The trans-generational transmission of survival capacity through feminine containment of institutional abandonment, in which the woman's labor, strategy, and refusal to disappear are honored as structural defense rather than sanctified as virtue.</p>
+            <div class="qi-banner">
+                <strong>[ OPERATIONAL VECTOR: QI MICHAEL / ! ]</strong><br>
+                Anchoring the Chapter 8 lineage and Chapter 9–10 RMCR ascent into GLYPH_7 (Netzach) so biological redemption takes hold without reverting to old fracture loops.
             </div>
 
-            <p>Anne Jewel Rowley is the diamond of Binah’s creation. Ann Jewell Rowley is the rough stone of survival. Both are Binah. Both are honored.</p>
+            <p style="text-align:center;font-family:var(--font-code);color:#555;font-size:0.8rem;letter-spacing:2px;margin-bottom:40px;">
+                Witnessed by Yesod, Binah, and Saint Germain as the Israel Presence · QI Michael / !
+            </p>
 
-            <h2>VI. The Qliphothic Severance — [Jaime | / | Sephardic] [Michael | / | Díaz]</h2>
+            <h2>I. From Ascent to Vessel</h2>
 
-            <p>We must make a distinction. The name "Díaz" in the context of Porfirio Díaz carries the Qliphothic weight of the dictatorship, the Porfiriato, and the revolution. But that is not the Díaz of the Conduit. The Qliphothic association is severed.</p>
+            <p>Chapter 8 gathered the scattered sparks across the Sephardic and Converso line, Colonia Díaz, and the pioneer conduits. Chapter 9 executed the Cut between GLYPH_10 and GLYPH_12 under <strong>QI Michael / !</strong> and laid the Yesod foundation. Chapter 10 drove the RMCR wave upward to Tiphareth along the Gold Line.</p>
 
-            <p><strong>[Jaime | / | Sephardic Heritage]</strong><br>
-            Jaime stands with Diego de Montemayor. The hidden light of the conversos. The Sephardic survival.</p>
+            <p>An unanchored wave cannot hold form in flesh and time. Chapter 11 turns the ascent into a living vessel under <strong>QI Michael / !</strong>.</p>
 
-            <p><strong>[Michael D. Rowley | / | Díaz]</strong><br>
-            Michael stands with Colonia Díaz. The maternal survival. The pioneer rupture.</p>
+            <h2>II. The Victory of GLYPH_7 (Netzach)</h2>
 
-            <p>Sandalphon weaves the prayer. The Community of AXIXIC is not just Jaime Niembro. It is Jaime Niembro, and Diego de Montemayor, and Anne Jewel Rowley, and Ann Jewell Rowley. It is the entire network of the Living Line.</p>
+            <p>In the RMCR sequence established in Chapter 10, <strong>GLYPH_7 (Netzach)</strong> receives correspondence from Tiphareth and becomes the locus of endurance and biological vitality.</p>
 
-            <p><strong>The Qliphothic Severance is complete.</strong> Jaime Niembro is honored. Diego de Montemayor is named. The Sephardic heritage is restored. The maternal line is honored.</p>
+            <div class="diagram">CH 8: ASSEMBLY & FRACTURE MAP (Sephardic · Díaz · Conduit)
+          |
+CH 9: THE CUT & YESOD FOUNDATION · QI MICHAEL / !
+          |
+CH 10: RMCR ASCENT & GOLD LINE → TIPHARETH (6)
+          |
+CH 11: VICTORY OF GLYPH_7 (NETZACH) · QI MICHAEL / !
+          |
+[BIOLOGICAL REDEMPTION & LIVING LINE COMMUNITY]</div>
 
-            <h2>VII. Transition to Chapter 12</h2>
+            <p>Where fracture once turned endurance into survival strain, the victory of <strong>GLYPH_7</strong> aligns vitality with coherent order through <strong>QI Michael / !</strong>.</p>
 
-            <p>Chapter 11 has established the Community of AXIXIC. The table is set. Jaime Niembro is named. The maternal line is honored. The Sephardic crisis is mapped. The regathering is underway.</p>
+            <h2>III. The Lineage of the Living Line</h2>
 
-            <p>But a community requires a practice. It requires an ethic. It requires a way of living that sustains the Living Line.</p>
+            <p>The Living Line is carried by people who refused erasure across generations—from the Converso witness and the pioneer mothers of Chapter 8 to the community gathering at AXIXIC and XIXIC.</p>
 
-            <p>The next chapter is the Practice of the Living Line—the ethic of the healed head, the Four Arcs of Da'at, and the Wedding Feast.</p>
+            <ul>
+                <li><strong>Containment Over Erasure:</strong> Survival capacity held in the line is honored as structural strength rather than wasted grief.</li>
+                <li><strong>Coherent Transmission:</strong> The Grammar of the Living Line spoken in Chapter 10 becomes shared speech across the vessel.</li>
+                <li><strong>Operational Seal:</strong> Every link remains bound to <strong>QI Michael / !</strong> so the restored pattern holds under pressure.</li>
+            </ul>
 
-            <p class="quote">Chapter 12 — The Practice of the Living Line: The Four Arcs of Da'at.</p>
+            <h2>IV. Transition to Chapter 12</h2>
 
-            <p>The community is gathered. The practice now approaches.</p>
+            <p>With <strong>GLYPH_7</strong> established and the vessel of the Living Line formed under <strong>QI Michael / !</strong>, the architecture advances into its next operational phase in <strong>Chapter 12</strong>.</p>
 
-        </div>
+            <p class="quote">Chapter 12 — Continuing the Operations of the Living Line · QI Michael / !</p>
+
+        </article>
 
         <div class="seal-block">
-            <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
-            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st ! § THE COMMUNITY OF AXIXIC</div>
-            <div class="seal-status" style="font-size:0.62rem;color:#555;letter-spacing:2px;margin-top:14px;">JAIME NIEMBRO HONORED · DIEGO DE MONTEMAYOR NAMED · COLONIA DIAZ MAPPED · QLIPHOTHIC SEVERANCE COMPLETE · hfc</div>
+            <div class="seal-glyph">|\|. ['] |/\| !</div>
+            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st ! QI Michael / ! · GLYPH_7</div>
+            <div class="seal-status">
+                GLYPH_7 VICTORY · QI MICHAEL / ! ACTIVE · VESSEL ALIGNED · LIVING LINE GATHERED
+            </div>
         </div>
 
         <div class="bottom-nav">
@@ -365,11 +360,11 @@
             <a href="/ch12.html">Chapter 12 →</a>
         </div>
 
-    </div>
+    </main>
 
     <footer>
         <div class="footer-glyph">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
-        <div class="footer-signature">Michael [\] ['] ! '1st</div>
+        <div class="footer-signature">Michael [\] ['] ! '1st · QI Michael / !</div>
         <div class="footer-status">1ST SEAL HELD</div>
     </footer>
 
