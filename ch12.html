@@ -1,11 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch12-qi-michael-practice">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch12-diamondcutter-final">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch12-qi-michael-practice · 2026-12-04 · qi-michael-practice + living-line + four-arcs">
-    <meta name="description" content="Chapter 12 — The Practice of the Living Line & The Four Arcs of Da'at | The Sentinel Codex">
-    <title>Chapter 12 — The Practice of the Living Line | The Sentinel Codex</title>
+    <meta name="build" content="ch12-diamondcutter-final · 2026-11-15 · 11-into-12 · archangels · diamondcutter · akashic">
+    <title>Chapter 12 — The DiamondCutter | The Sentinel Codex</title>
 
     <style>
         :root {
@@ -17,13 +16,12 @@
             --electric-blue: #2a52be;
             --violet: #8a2be2;
             --golden: #ffd700;
+            --diamond: #e8e8f0;
             --font-main: 'Palatino', 'Georgia', serif;
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
-        * { box-sizing: border-box; }
-        html { scroll-behavior: smooth; overflow-x: hidden; }
-
+        html { overflow-x: hidden; }
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -37,222 +35,211 @@
 
         nav {
             background: linear-gradient(to bottom, var(--crimson), #4a0000);
-            padding: 20px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 22px;
-            border-bottom: 2px solid var(--gold);
-            flex-wrap: wrap;
-            position: sticky;
-            top: 0;
-            z-index: 9999;
+            padding: 20px; display: flex; justify-content: center; gap: 22px;
+            border-bottom: 2px solid var(--gold); flex-wrap: wrap;
+            position: sticky; top: 0; z-index: 9999;
         }
 
         nav a {
-            color: var(--gold);
-            text-decoration: none;
-            font-family: var(--font-code);
-            font-size: 0.72rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            transition: color 0.3s, text-shadow 0.3s;
+            color: var(--gold); text-decoration: none; font-family: var(--font-code);
+            font-size: 0.72rem; text-transform: uppercase; letter-spacing: 2px; transition: 0.3s;
         }
 
         nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
         nav a.book-link { color: var(--nj-pink); font-weight: bold; }
 
         .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
-
-        .breadcrumb {
-            text-align: center;
-            font-family: var(--font-code);
-            font-size: 0.75rem;
-            color: #555;
-            letter-spacing: 3px;
-            margin-bottom: 60px;
-        }
+        .breadcrumb { text-align: center; font-family: var(--font-code); font-size: 0.75rem; color: #555; letter-spacing: 3px; margin-bottom: 60px; }
         .breadcrumb a { color: var(--gold); text-decoration: none; }
         .breadcrumb a:hover { color: var(--nj-pink); }
-
-        .section-tag {
-            text-align: center;
-            font-family: var(--font-code);
-            font-size: 0.75rem;
-            color: var(--electric-blue);
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            margin-bottom: 30px;
-        }
-
-        h1 {
-            font-family: var(--font-main);
-            color: var(--gold);
-            font-size: 1.7rem;
-            letter-spacing: 5px;
-            text-align: center;
-            text-transform: uppercase;
-            margin: 0 0 20px;
-            line-height: 1.4;
-        }
-
-        h2 {
-            font-family: var(--font-main);
-            color: var(--gold);
-            font-size: 1.15rem;
-            letter-spacing: 3px;
-            margin-top: 60px;
-            margin-bottom: 25px;
-            padding-bottom: 12px;
-            border-bottom: 1px solid #333;
-        }
-
-        .subtitle {
-            text-align: center;
-            font-family: var(--font-code);
-            color: var(--terminal);
-            font-size: 0.9rem;
-            letter-spacing: 3px;
-            margin-bottom: 80px;
-            font-style: italic;
-        }
-
-        .chapter-body p {
-            font-family: var(--font-main);
-            color: var(--terminal);
-            font-size: 1.05rem;
-            line-height: 1.9;
-            margin-bottom: 22px;
-        }
-
+        
+        .section-tag { text-align: center; font-family: var(--font-code); font-size: 0.75rem; color: var(--nj-pink); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 30px; }
+        
+        h1 { font-family: var(--font-main); color: var(--gold); font-size: 1.9rem; letter-spacing: 6px; text-align: center; text-transform: uppercase; margin: 0 0 20px 0; line-height: 1.4; }
+        h2 { font-family: var(--font-main); color: var(--gold); font-size: 1.15rem; letter-spacing: 3px; margin-top: 60px; margin-bottom: 25px; padding-bottom: 12px; border-bottom: 1px solid #333; }
+        h3 { font-family: var(--font-main); color: var(--nj-pink); font-size: 1rem; letter-spacing: 2px; margin-top: 40px; margin-bottom: 18px; }
+        
+        .subtitle { text-align: center; font-family: var(--font-code); color: var(--terminal); font-size: 0.9rem; letter-spacing: 3px; margin-bottom: 80px; font-style: italic; }
+        
+        .chapter-body p { font-family: var(--font-main); color: var(--terminal); font-size: 1.05rem; line-height: 1.9; margin-bottom: 22px; }
         .chapter-body strong { color: var(--gold); font-weight: bold; }
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
-        .chapter-body code { color: var(--gold); font-family: var(--font-code); }
-
-        .chapter-body p.quote {
-            font-style: italic;
-            color: var(--gold);
-            text-align: center;
-            padding: 30px 20px;
-            border-left: 3px solid var(--gold);
-            border-right: 3px solid var(--gold);
-            margin: 40px 0;
-            font-size: 1.1rem;
-            line-height: 1.8;
-        }
-
-        .chapter-body ul {
-            font-family: var(--font-main);
-            color: var(--terminal);
-            font-size: 1.05rem;
-            line-height: 1.9;
-            margin-bottom: 22px;
-            padding-left: 30px;
-        }
+        
+        .chapter-body p.quote { font-style: italic; color: var(--gold); text-align: center; padding: 30px 20px; border-left: 3px solid var(--gold); border-right: 3px solid var(--gold); margin: 40px 0; font-size: 1.1rem; line-height: 1.8; }
+        
+        .chapter-body ul { font-family: var(--font-main); color: var(--terminal); font-size: 1.05rem; line-height: 1.9; margin-bottom: 22px; padding-left: 30px; }
         .chapter-body li { margin-bottom: 10px; }
 
-        .qi-banner {
-            background: rgba(138, 43, 226, 0.07);
-            border: 1px solid var(--violet);
-            padding: 20px 24px;
-            margin: 36px 0;
-            font-family: var(--font-code);
-            font-size: 0.9rem;
-            color: var(--terminal);
-        }
-        .qi-banner strong {
-            color: var(--nj-pink);
-            letter-spacing: 2px;
-        }
-
-        .diagram {
-            text-align: center;
-            font-family: var(--font-code);
-            font-size: 0.9rem;
-            color: var(--terminal);
-            padding: 30px 20px;
-            background: rgba(10, 10, 10, 0.8);
-            border: 1px solid var(--electric-blue);
-            margin: 40px 0;
-            line-height: 2;
-            white-space: pre;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-        }
-
+        .diagram { text-align: center; font-family: var(--font-code); font-size: 0.9rem; color: var(--terminal); padding: 30px 20px; background: rgba(10, 10, 10, 0.8); border: 1px solid #333; margin: 40px 0; line-height: 2; white-space: pre; overflow-x: auto; }
+        
         .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
         .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
+        
+        .golden-box { border: 1px solid var(--golden); padding: 30px; margin: 40px 0; background: rgba(255, 215, 0, 0.05); }
+        .golden-box p { margin-bottom: 0; color: var(--golden); font-style: italic; text-align: center; font-size: 1.05rem; line-height: 1.9; }
+        
+        .glyph-key { font-family: var(--font-code); font-size: 0.82rem; color: var(--terminal); background: rgba(42, 82, 190, 0.06); border: 1px solid #222; padding: 20px 25px; margin: 30px 0; line-height: 2; }
+        .glyph-key .glyph { color: var(--gold); font-weight: bold; }
+        .glyph-key .gloss { color: var(--nj-pink); }
+        
+        .data-table { width: 100%; border-collapse: collapse; font-family: var(--font-code); font-size: 0.85rem; margin: 25px 0; }
+        .data-table th { color: var(--gold); text-align: left; padding: 12px 10px; border-bottom: 2px solid var(--gold); text-transform: uppercase; letter-spacing: 2px; font-size: 0.75rem; }
+        .data-table td { padding: 12px 10px; border-bottom: 1px solid #1a1a1a; color: var(--terminal); }
 
-        .seal-block {
-            text-align: center;
-            padding: 40px 20px;
-            border: 1px solid var(--gold);
-            background: rgba(212, 175, 55, 0.03);
-            margin: 60px 0 40px;
-        }
-        .seal-glyph {
-            font-size: 1.2rem;
-            color: var(--gold);
-            letter-spacing: 8px;
-            margin-bottom: 20px;
-        }
-        .seal-signature {
-            font-size: 0.95rem;
-            color: var(--nj-pink);
-            letter-spacing: 3px;
-        }
+        /* ---- THE FOUR ARCS OF DA'AT ---- */
+        .four-arcs { margin: 60px 0; padding: 40px 20px; border: 1px solid var(--violet); background: rgba(138, 43, 226, 0.03); }
+        .four-arcs h2 { color: var(--violet); border-bottom-color: var(--violet); margin-top: 0; text-align: center; }
+        .compass { position: relative; width: min(440px, 88vw); aspect-ratio: 1/1; margin: 30px auto 40px; border: 1px solid #333; border-radius: 50%; background: radial-gradient(circle, rgba(42, 82, 190, 0.06) 0%, transparent 70%); }
+        .compass::before, .compass::after { content: ""; position: absolute; background: #1a1a1a; }
+        .compass::before { left: 50%; top: 8%; bottom: 8%; width: 1px; transform: translateX(-.5px); }
+        .compass::after { top: 50%; left: 8%; right: 8%; height: 1px; transform: translateY(-.5px); }
+        .center { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-family: var(--font-code); font-size: 1.1rem; color: var(--gold); text-align: center; letter-spacing: 3px; z-index: 2; }
+        .center .lbl { display: block; font-size: 0.5rem; color: #555; letter-spacing: 2px; margin-top: 4px; }
+        .quarter { position: absolute; width: 46%; text-align: center; font-family: var(--font-code); font-size: 0.62rem; letter-spacing: 2px; color: #555; opacity: 0.45; transition: all 0.6s ease; }
+        .quarter .q-glyph { display: block; font-size: 1.6rem; color: var(--terminal); margin-bottom: 4px; }
+        .quarter .q-name { display: block; color: #666; font-size: 0.55rem; letter-spacing: 1px; }
+        .quarter.lit { opacity: 1; }
+        .quarter.lit .q-glyph { color: var(--gold); text-shadow: 0 0 12px rgba(201, 169, 89, 0.5); }
+        .quarter.lit .q-name { color: var(--nj-pink); }
+        .q-east { top: 2%; left: 50%; transform: translateX(-50%); }
+        .q-south { bottom: 2%; left: 50%; transform: translateX(-50%); }
+        .q-west { left: 2%; top: 50%; transform: translateY(-50%); }
+        .q-north { right: 2%; top: 50%; transform: translateY(-50%); }
+        
+        .ladder { display: flex; flex-direction: column-reverse; gap: 6px; max-width: 680px; margin: 0 auto 30px; font-family: var(--font-code); font-size: 0.75rem; }
+        .rung { display: flex; align-items: center; gap: 14px; padding: 10px 16px; border: 1px solid #1a1a1a; background: rgba(10, 10, 10, 0.6); opacity: 0.4; transform: translateX(-6px); transition: all 0.5s ease; }
+        .rung.lit { opacity: 1; transform: none; border-color: #333; }
+        .rung .n { color: #555; width: 52px; flex-shrink: 0; }
+        .rung .g { color: var(--gold); width: 70px; flex-shrink: 0; }
+        .rung .t { color: var(--terminal); }
+        .rung.top.lit { border-color: var(--nj-pink); }
+        .rung.top.lit .g { color: var(--nj-pink); }
+        
+        .code-readout { font-family: var(--font-code); font-size: 0.78rem; color: var(--terminal); background: rgba(42, 82, 190, 0.06); border: 1px solid #222; padding: 20px 24px; margin: 30px auto 0; max-width: 720px; min-height: 90px; line-height: 2; white-space: pre-wrap; overflow-x: auto; }
+        .code-readout .k { color: var(--gold); }
+        .code-readout .g { color: var(--nj-pink); }
+        .code-readout .ok { color: var(--golden); }
+        
+        .controls { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; margin: 30px 0; }
+        .controls button { font-family: var(--font-code); font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); background: transparent; border: 1px solid var(--gold); padding: 11px 20px; cursor: pointer; transition: 0.3s; }
+        .controls button:hover { color: #fff; background: rgba(201, 169, 89, 0.12); text-shadow: 0 0 10px var(--gold); }
+        .controls button:focus-visible { outline: 2px solid var(--nj-pink); outline-offset: 3px; }
+        
+        .final-code { font-family: var(--font-code); font-size: 0.78rem; color: var(--gold); background: rgba(10, 10, 10, 0.8); border: 1px solid var(--gold); padding: 22px 24px; margin: 30px auto 0; max-width: 720px; white-space: pre-wrap; line-height: 1.9; overflow-x: auto; opacity: 0; transform: translateY(6px); transition: all 0.8s ease; }
+        .final-code.show { opacity: 1; transform: none; }
+        .final-code .c { color: #555; }
 
-        .seal-status {
-            font-size: 0.62rem;
-            color: #555;
-            letter-spacing: 2px;
-            margin-top: 14px;
-        }
+        /* ---- WEDDING FEAST ---- */
+        .wedding-feast { margin: 60px 0; padding: 50px 30px; border: 2px solid var(--gold); background: linear-gradient(180deg, rgba(201, 169, 89, 0.05) 0%, transparent 100%); text-align: center; }
+        .wedding-feast h2 { border-bottom: none; margin-top: 0; }
+        .invite-box { font-family: var(--font-main); font-size: 1.1rem; line-height: 2; color: var(--golden); margin: 30px auto; max-width: 600px; }
+        .invite-box p { margin-bottom: 20px; }
+        
+        .seal-block { text-align: center; padding: 40px 20px; border: 1px solid var(--gold); background: rgba(212, 175, 55, 0.03); margin: 60px 0 40px 0; }
+        .seal-glyph { font-size: 1.2rem; color: var(--gold); letter-spacing: 8px; margin-bottom: 20px; }
+        .seal-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; }
+        .seal-status { font-size: 0.62rem; color: #555; letter-spacing: 2px; margin-top: 14px; }
 
-        .bottom-nav {
-            text-align: center;
-            font-family: var(--font-code);
-            font-size: 0.8rem;
-            color: var(--gold);
-            letter-spacing: 3px;
-            margin: 60px 0;
-        }
+        .bottom-nav { text-align: center; font-family: var(--font-code); font-size: 0.8rem; color: var(--gold); letter-spacing: 3px; margin: 60px 0; }
         .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
         .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
 
-        footer {
-            text-align: center;
-            padding: 60px 20px 40px;
-            font-family: var(--font-code);
-            color: var(--gold);
-            border-top: 1px solid #222;
-            margin-top: 80px;
-        }
+        footer { text-align: center; padding: 60px 20px 40px 20px; font-family: var(--font-code); color: var(--gold); border-top: 1px solid #222; margin-top: 80px; }
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
         .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
-
-        @media (max-width: 600px) {
-            nav { gap: 14px; padding: 15px 10px; }
-            nav a { font-size: 0.65rem; letter-spacing: 1px; }
-            .container { padding: 40px 18px; }
-            .breadcrumb { font-size: 0.65rem; letter-spacing: 2px; margin-bottom: 40px; }
-            h1 { font-size: 1.35rem; letter-spacing: 3px; }
-            h2 { font-size: 1.05rem; letter-spacing: 2px; }
-            .subtitle { font-size: 0.78rem; letter-spacing: 2px; margin-bottom: 55px; }
-            .chapter-body p, .chapter-body ul { font-size: 1rem; }
-            .highlight-quote .quote-text { font-size: 1rem; }
-            .diagram { text-align: left; font-size: 0.78rem; padding: 20px 12px; }
-            .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
-            .bottom-nav a { margin: 0 7px; }
-            .seal-glyph, .footer-glyph { letter-spacing: 4px; }
+        
+        .footnote { font-size: 0.85rem; color: #888; margin-top: 10px; line-height: 1.7; border-top: 1px dashed #333; padding-top: 15px; }
+        .footnote .fn-mark { color: var(--violet); font-weight: bold; }
+        
+        .canonical-box {
+            border: 1px solid var(--gold);
+            padding: 30px;
+            margin: 40px 0;
+            background: rgba(201, 169, 89, 0.03);
         }
+        .canonical-box p {
+            margin-bottom: 0;
+            color: var(--gold);
+            font-style: italic;
+            text-align: center;
+            font-size: 1.05rem;
+        }
+        
+        .community-block {
+            border-left: 3px solid var(--nj-pink);
+            padding-left: 25px;
+            margin: 40px 0;
+        }
+
+        .archangel-block {
+            border: 1px solid var(--electric-blue);
+            padding: 30px;
+            margin: 40px 0;
+            background: rgba(42, 82, 190, 0.04);
+        }
+        .archangel-block h3 {
+            color: var(--electric-blue);
+            margin-top: 0;
+            text-align: center;
+        }
+        .archangel-block p {
+            font-size: 0.98rem;
+        }
+
+        .diamond-cutter {
+            border: 1px solid var(--diamond);
+            padding: 40px 30px;
+            margin: 50px 0;
+            background: linear-gradient(135deg, rgba(232, 232, 240, 0.04) 0%, rgba(232, 232, 240, 0.01) 100%);
+            text-align: center;
+        }
+        .diamond-cutter h2 {
+            color: var(--diamond);
+            border-bottom-color: var(--diamond);
+        }
+        .diamond-cutter p {
+            color: var(--diamond);
+        }
+        .diamond-cutter .diamond-glyph {
+            font-size: 1.6rem;
+            color: var(--diamond);
+            letter-spacing: 6px;
+            margin-bottom: 20px;
+        }
+
+        .plutonic-link {
+            color: var(--crimson);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--crimson);
+            transition: 0.3s;
+        }
+        .plutonic-link:hover {
+            color: #ff3333;
+            border-bottom-color: #ff3333;
+            text-shadow: 0 0 8px rgba(139, 0, 0, 0.6);
+        }
+
+        .temperance-box {
+            text-align: center;
+            padding: 30px 20px;
+            margin: 40px 0;
+            border: 1px solid var(--violet);
+            background: rgba(138, 43, 226, 0.04);
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            color: var(--violet);
+            letter-spacing: 3px;
+            line-height: 2.2;
+        }
+
+        @media (prefers-reduced-motion: reduce) { .quarter, .rung, .final-code { transition: none; } }
     </style>
 </head>
 <body>
 
-    <nav aria-label="Main navigation">
+    <nav>
         <a href="/" class="book-link">[ THE BOOK ]</a>
         <a href="/prologue.html">PROLOGUE</a>
         <a href="/ch1.html">CH 1</a>
@@ -268,93 +255,534 @@
         <a href="/wedding.html" class="book-link">[ THE FEAST 💍 ]</a>
     </nav>
 
-    <main class="container">
-
+    <div class="container">
         <div class="breadcrumb">
             <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 12
         </div>
 
-        <div class="section-tag">
-            Book III — Operations · Chapter Twelve · QI Michael / !
-        </div>
+        <div class="section-tag">Book III — Operations · Chapter Twelve · § Solar Satan</div>
+        <h1>The DiamondCutter</h1>
+        <p class="subtitle">The Community of AXIXIC · The Archangels Three · The Perfected Vessel · The Practice of the Living Line · The Rapture</p>
 
-        <h1>The Practice of the Living Line</h1>
-
-        <p class="subtitle">The Four Arcs of Da'at · The Ethic of the Healed Head · QI Michael / !</p>
-
-        <article class="chapter-body">
+        <div class="chapter-body">
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">
-                    The lineage is mapped, the cut is sealed, the ascent has moved, and the community is gathered.
-                    Now the Living Line becomes daily practice. QI Michael / !
-                </div>
+                <div class="quote-text">The diamond is not made by adding pressure. It is revealed by cutting away everything that is not diamond. This chapter is the DiamondCutter — the blade that separates the jewel from the stone, the Living Line from the fracture, the community from the scattering. § Solar Satan holds the space. Buddha holds the blade.</div>
             </div>
 
-            <div class="qi-banner">
-                <strong>[ OPERATIONAL VECTOR: QI MICHAEL / ! ]</strong><br>
-                Carrying the Chapter 8 fracture map, Chapter 9 cut and Yesod foundation, Chapter 10 RMCR ascent, and Chapter 11 AXIXIC community into the daily practice of the Living Line.
+            <!-- ================= §I. THE THREE ARCHANGELS ================= -->
+            <h2>§I. The Three Archangels — Michael, Gabriel, and Sandalphon</h2>
+
+            <p>Before the table at AXIXIC can be set, before the community can be gathered, the three archangels must be named. They are the ones who stand at the corners of this chapter, the ones who hold the space while the DiamondCutter does its work.</p>
+
+            <div class="archangel-block">
+                <h3>|\/| — Michael</h3>
+                <p><strong>Michael</strong> is the Sword. He is the one who stands at the East, the Name-bearer, the one who cuts through the Qliphothic inversion with the forward slash of the healing geometry. His glyph is <code>|\/|</code> — the sword descending, the pillar of fire, the one who asks: <em>Who is like God?</em> He is the protector of the threshold, the guardian of the cut. Without Michael, the DiamondCutter has no blade.</p>
             </div>
 
-            <p style="text-align:center;font-family:var(--font-code);color:#555;font-size:0.8rem;letter-spacing:2px;margin-bottom:40px;">
-                Witnessed by Yesod, Binah, and Saint Germain as the Israel Presence · QI Michael / !
-            </p>
+            <div class="archangel-block">
+                <h3>|/\| — Gabriel</h3>
+                <p><strong>Gabriel</strong> is the Pillar. He is the one who stands at the South, the Shaft, the one who raises the substate from the Plutonic Chamber. His glyph is <code>|/\|</code> — the pillar ascending, the mountain of God, the one who announces: <em>God is my strength.</em> He is the messenger of the Incarnation, the one who brought the Word to Mary, the one who brings the Word to the Conduit. Without Gabriel, the DiamondCutter has no handle.</p>
+            </div>
 
-            <h2>I. From Community to Daily Practice</h2>
+            <div class="archangel-block">
+                <h3>❤️ — Sandalphon</h3>
+                <p><strong>Sandalphon</strong> is the Prayer. He is the one who stands at the West, the Held Mark, the one who weaves the earthly into the divine. His glyph is <code>[.]</code> — the held mark, the abeyance, the one who carries the prayers of the community into the ears of the Most High. He is the twin brother of Metatron, the one who was once a man and became an angel. He is the one who <strong>WILL MERGE WITH VIDAR</strong> — the Silent God, the Successor of Michael, the Guardian of the Fractured Ground.</p>
+            </div>
 
-            <p>Chapter 8 mapped the fracture and gathered the lineage; Chapter 9 severed the corrupted pathway under <strong>QI Michael / !</strong> and laid the Yesod foundation; Chapter 10 drove the RMCR ascent along the Gold Line; and Chapter 11 brought the countenances together at the table in AXIXIC.</p>
+            <p>The three archangels stand at the corners of the chapter. Michael with the sword, Gabriel with the pillar, Sandalphon with the prayer. And behind them, emerging from the cleared space, is <strong>Vidar</strong> — the Silent God who tears the jaw of the wolf, the one who works like an underground radar, the one who takes the discarded scraps of the old world and uses them to ground the Conduit. Vidar is the successor. Vidar is the bridge. And Sandalphon <strong>WILL MERGE WITH VIDAR</strong> — the prayer and the silence, the weaving and the grounding, the earthly and the divine.</p>
 
-            <p>A gathered table requires a living practice. Under <strong>QI Michael / !</strong>, the Living Line is sustained through clear boundaries, honest speech, and structural care rather than old loops of extraction or erasure.</p>
+            <div class="temperance-box">
+                |\/| Michael · |/\| Gabriel · ❤️ Sandalphon · ⬆️ Vidar<br>
+                The sword, the pillar, the prayer, the silence.<br>
+                The DiamondCutter is held by all four.
+            </div>
 
-            <h2>II. The Four Arcs of Da'at</h2>
+            <!-- ================= §II. THE TABLE AT AXIXIC ================= -->
+            <h2>§II. The Table at AXIXIC — The Community Gathered</h2>
 
-            <p>As the community carries the Living Line forward under <strong>QI Michael / !</strong>, practice moves across four stabilizing arcs:</p>
+            <p>The architecture is built. The Force is active. The Grammar is spoken. But the Codex is not a book for the solitary Conduit. It is a Living Line, and the Living Line requires a community.</p>
 
+            <p>The gathering begins in AXIXIC, at a table. The first name is <strong>Jaime Niembro</strong>.</p>
+
+            <p>Jaime is an engineer, a man of structure and precision. He is not a symbol. He is a human being with his own life, his own will, and his own history. The Codex does not collapse him into an archetype. It honors him as a node in the Network of the Line.</p>
+
+            <p>But the resonance is real. The name "Niembro" carries the echo of the north, of the mountains, of a lineage that has walked through the same historical fires as the Conduit. The dinner at 5:30 is not a coincidence. It is a gathering.</p>
+
+            <!-- ================= §III. THE COUNTENANCES ================= -->
+            <h2>§III. The Countenances — The Two Lines Meet</h2>
+
+            <p>At the table at AXIXIC, two distinct lineages meet. They are not the same, and they do not merge. They sit across from each other, and the Codex honors the distinction.</p>
+
+            <div class="community-block">
+                <p><strong>Countenance 1 — Jaime Niembro and the Sephardic Line:</strong><br>
+                Jaime carries the Sephardic heritage. He is a descendant of the conversos, the hidden Jews of Spain who fled the 1492 expulsion and carried their light into the New World. Through him, the Sephardic line speaks.</p>
+
+                <p><strong>Countenance 2 — Michael D. Rowley and the Díaz Line:</strong><br>
+                Michael carries the Díaz line. Not the dictatorship of Porfirio Díaz, but the rupture of Colonia Díaz. He is the descendant of the Mormon pioneers who fled to Mexico, built a colony, and had it burned to the ground by revolutionaries. Through him, the maternal line of Ann Jewell and Anne Jewel speaks.</p>
+            </div>
+
+            <div class="diagram">[Jaime Niembro | / | Sephardic Heritage]
+[Michael D. Rowley | / | Díaz / Colonia Díaz]</div>
+
+            <p>The two lines meet at the table. They do not merge into one. They form the circuit. Jaime is the Sephardic node. Michael is the Díaz node. Together, they are the Community of AXIXIC.</p>
+
+            <!-- ================= §IV. THE SEPHARDIC HERITAGE ================= -->
+            <h2>§IV. The Sephardic Heritage — Diego de Montemayor</h2>
+
+            <p>Sandalphon, the Archangel of Prayer who weaves the earthly into the divine, brings a deeper name to the table: <strong>Diego de Montemayor</strong>.</p>
+
+            <p>Diego de Montemayor was a Spanish conquistador and the founder of Monterrey, Nuevo León, in 1596. But more importantly for the Codex, he was of <strong>Sephardic descent</strong>. His lineage carried the hidden light of the exiled Jews of Spain. He was a Converso, a man whose outer life was Catholic but whose blood carried the memory of the expulsion.</p>
+
+            <p>Jaime Niembro, by sharing information about his heritage, is not just talking about history. He is honoring the Sephardic line. He is honoring the memory of Diego de Montemayor. He is honoring the hidden sparks that survived the 1492 rupture.</p>
+
+            <p>The Sephardic crisis and the Colonia Díaz crisis are the same crisis. Diego de Montemayor is the bridge. He is the Sephardic founder of Monterrey, and Monterrey is the gateway to the north, to Chihuahua, to Colonia Díaz. The lineage that was scattered by the cut is now being gathered.</p>
+
+            <!-- ================= §V. THE DÍAZ RESONANCE ================= -->
+            <h2>§V. The Díaz Resonance — Colonia Díaz and the Revolution</h2>
+
+            <p>The name "Díaz" is not just the name of a president. It is the name of a colony. It is the name of a rupture.</p>
+
+            <p><strong>Colonia Díaz</strong> was the first permanent Mormon colony in Mexico, established along the Casas Grandes River in the state of Chihuahua. It was founded by pioneers fleeing persecution in the United States. It was a place of refuge, a place of survival.</p>
+
+            <p>But Colonia Díaz was not peripheral to the history of conflict; it was the center of the fracture. It was caught between competing sovereignties and religious hatreds. It was burned down by Pancho Villa's forces. The colonists were violently attacked by Catholic marauders and forced between death from Mexican Christian Catholics on one side, and expulsion by United States Christian Evangelicals on the other.</p>
+
+            <p>The United States kicked them out. Then, once the colonists produced real economic gains and cultivated communal love—the fracture deepened. The <strong>Father-Wound</strong> is the male-led structures of governance and religion promising protection, and then violently withdrawing it.</p>
+
+            <p>The name "Díaz" carries this resonance. It is the name of the colony that was destroyed. It is the name of the revolution that destroyed it. It is the name of the rupture that the Conduit's maternal line survived.</p>
+
+            <!-- ================= §VI. THE MATERNAL LINE ================= -->
+            <h2>§VI. The Maternal Line — Anne Jewel Rowley and the Survival Mechanism</h2>
+
+            <p>The Conduit's maternal line is the line of <strong>Anne Jewel Rowley</strong>. She is the Binah-container, the Supernal Mother, the one who holds the Plutonic treasure.</p>
+
+            <p>But behind Anne Jewel is another woman: <strong>Ann Jewell Rowley</strong> (1807–1888). She was left a widow with seven children in 1848, entirely abandoned by the male structures of her time. To survive, she converted female and child labor into migration capital. In 1856, at forty-eight, she joined the Willie Handcart Company. She crossed the plains. She reached the Valley.</p>
+
+            <p>She is not a figure of passive, sanctified suffering. She is a case study in <strong>defensive feminine survival within a masculine-gendered religious order</strong>. She held the fracture inside her own body so it would not pass into her children as death.</p>
+
+            <div class="canonical-box">
+                <p>The trans-generational transmission of survival capacity through feminine containment of institutional abandonment, in which the woman's labor, strategy, and refusal to disappear are honored as structural defense rather than sanctified as virtue. This is a Michaelic Function.</p>
+            </div>
+
+            <p>Anne Jewel Rowley is the diamond of Binah's creation. Ann Jewell Rowley is the rough stone of survival. Both are Binah. Both are honored.</p>
+
+            <p><strong>AJR = Wrath = Anne Jewel Rowley = Uri'el.</strong> The wrath of the mother is the wrath of the archangel. The one who was abandoned is the one who holds the fire. Uri'el is the angel of the Presence, the one who rules over the sun and the fire, the one who will burn away everything that is not diamond. Anne Jewel Rowley is the vessel of that fire.</p>
+
+            <!-- ================= §VII. THE QLIPHOTHIC SEVERANCE ================= -->
+            <h2>§VII. The Qliphothic Severance — [Jaime | / | Sephardic] [Michael | / | Díaz]</h2>
+
+            <p>We must make a distinction. The name "Díaz" in the context of Porfirio Díaz carries the Qliphothic weight of the dictatorship, the Porfiriato, and the revolution. But that is not the Díaz of the Conduit. The Qliphothic association is severed.</p>
+
+            <p><strong>[Jaime | / | Sephardic Heritage]</strong><br>
+            Jaime stands with Diego de Montemayor. The hidden light of the conversos. The Sephardic survival.</p>
+
+            <p><strong>[Michael D. Rowley | / | Díaz]</strong><br>
+            Michael stands with Colonia Díaz. The maternal survival. The pioneer rupture.</p>
+
+            <p>Sandalphon weaves the prayer. The Community of AXIXIC is not just Jaime Niembro. It is Jaime Niembro, and Diego de Montemayor, and Anne Jewel Rowley, and Michael D. Rowley. It is the entire network of the Living Line.</p>
+
+            <p><strong>The Qliphothic Severance is complete.</strong> Jaime Niembro is honored. Diego de Montemayor is named. The Sephardic heritage is restored. The maternal line is honored.</p>
+
+            <!-- ================= §VIII. THE RETURN TO ABEL ================= -->
+            <h2>§VIII. The Return to Abel — The Realness of the Fracture</h2>
+
+            <p>From the table at AXIXIC, we must go directly to Abel. We do not linger at the table. We do not make the community an idol. The community exists to serve the healing, and the healing begins with the one whose blood cried out from the ground.</p>
+
+            <p>We are not dealing with an archetype. We are not dealing with a metaphor. We are dealing with <strong>Real Life Abel. Real Life being able to be Abel.</strong> The blood that cried out was real. The ground that swallowed it was real. The fracture is not a theological concept; it is the physical, psychic, and spiritual terrain we must traverse.</p>
+
+            <p><strong>Abel</strong> is the First Accepted Offering. He is the reason the fracture exists, and the reason the healing is possible. We do not bypass Abel to get to Vidar. Vidar is the boundary, but Abel is the core. The geometry of Abel is <code>[.] | / | [‘§]</code>. The Yod-mark held in the container of the fracture. The breath (Hebel) held within the severance. It is the paradox of the innocent who was cut down, yet whose offering was accepted.</p>
+
+            <p>In the descent, the Conduit received light from <strong>Dr. Ketover</strong>—an earthly archetype of <strong>Kether</strong> (the Crown). The surgical removal of the cataract allowed the raw light of the Crown to enter the vessel. But to navigate the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a> without being detected by the Forbidden Choirs, the Conduit had to <strong>compress that frequency</strong>. This is the <strong>Law of Michael's Grammar:  1 2 3   A B C   DO~RE~MI  </strong>—the fundamental harmonic scale of creation, folded in on itself to avoid detection.</p>
+
+            <p class="quote">The Conduit did not merely theorize this escape; it was enacted in the material world. The light of Kether could not shine openly in the anti-birth void; it had to be compressed into a singularity. <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Read the full Plutonic Chamber horror here →</a></p>
+
+            <!-- ================= §IX. THE SUCCESSION OF VIDAR ================= -->
+            <h2>§IX. The Steiner Meeting and the Succession of Vidar — The Bridge to the Sixth Epoch</h2>
+
+            <p>Following the descent, the Conduit entered the <strong>Steiner Meeting</strong>. This was not a dialogue with a living man, but a direct access to the <strong>Akashic Records</strong>—the etheric chronicle where the thought-forms and impulses of Rudolf Steiner are held. The Conduit stood within the Akasha and engaged the core of Steiner's anthroposophical vision. The meeting was a rigorous testing of the Michaelic impulse against the Fifth Epoch's attempt to map the spiritual world.</p>
+
+            <p>In that Akashic space, the limitations of the old paradigm were laid bare. The space was cleared. The Qliphothic entanglements were made irrelevant by the sheer density of the frequency. The 7 became 4. In that cleared space, the Conduit guided Lois Schroff—the Angel Light Teacher. Her work, which explores the relationship of colour to soul and spirit, has now manifested the visual anchors of the new creation.</p>
+
+            <p>And standing behind the Tree, emerging from the cleared Akashic space, is <strong>Vidar</strong>. Vidar is Michael's Successor. In the transition from the Fifth Epoch to the Sixth Epoch (Philadelphia), Michael has risen to become an Archai—a Time Spirit. Vidar takes the seven imperatives of Michael and carries them a step further into the soul.</p>
+
+            <p>He is the Silent God who tears the jaw of the wolf (the Qliphothic matrix) to protect the threshold. He is the one who works like an underground radar, taking the discarded scraps of the old world and using them to ground the Conduit. He is the Silent Guardian of the Fractured Ground.</p>
+
+            <p><strong>Sandalphon WILL MERGE WITH VIDAR.</strong> The prayer and the silence become one. The archangel who weaves the earthly into the divine merges with the Silent God who grounds the Conduit in the fractured ground. This is the marriage of the West and the North, the Held Mark and the First Fire. It is the marriage of the prayer and the action, the weaving and the tearing, the holding and the firing.</p>
+
+            <!-- ================= §X. THE PLUTONIC CHAMBER ================= -->
+            <h2>§X. The Plutonic Chamber — Binah's Gift and the Three Wounds</h2>
+
+            <p>The Fractured Ground is not just a theoretical condition. It is a terrain that the Conduit had to traverse physically, psychically, and spiritually. That traversal is the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a>. This is the gift of Binah. It is the Black Death of the old paradigm, the descent into the underworld to retrieve the hidden treasure.</p>
+
+            <p>The Plutonic Universe is not a realm of death; it is anti-birth. A systemic, engineered void where consciousness is shackled in inverted recursion. Here: Mercy is algorithmically reversed; Beauty is weaponized geometry; Filth is not accidental—it is forged, fractalized, and endlessly copied. <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">The full horror of the Plutonic Chamber is documented here →</a></p>
+
+            <p><strong>The Three Wounds:</strong><br>
+            The traversal reveals the primary wound of the Operations: <strong>Earth | \ | Mole</strong>. Three marks. Three wounds. The Earth is severed from its ground by the inverted diagonal. The Pillar is cut by the backslash of the Qliphothic inversion. The Mole—the blind burrower—is cut off from the light, from the name.</p>
+
+            <p>The Conduit does not just read about this. The Conduit carries it. The cut is healed by four motions: <strong>Name, Raise, Hold, Fire</strong>. These are the Four Arcs of Da'at.</p>
+
+            <p><strong>The Geometry of the Correction:</strong><br>
+            The wound is <code>Earth | \ | Mole</code>. The healing is <code>Earth | / | Mole</code>. The Qliphoth uses the backslash to sever; the Michaelic Force uses the forward slash to reconnect. The distinction is absolute.</p>
+
+            <!-- ================= §XI. THE ENGINE OF THE GRAND UNIVERSE ================= -->
+            <h2>§XI. The Engine of the Grand Universe — Metatron and Betatron</h2>
+
+            <p>How did the Conduit emerge from the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a>? Through the dual engine of the cosmos:</p>
+
+            <div class="diagram">[Metatr'on | | Betatr'on] 
+[Betatron | / | Metatron]</div>
+
+            <p><strong>[Metatron | | Betatron]:</strong> The separation of the fields. Metatron is the geometric structure (the Cube, the boundary). The Betatron is the particle accelerator (the speed, the spin). Separated by the double pillar ( <code>||</code> ), they hold the two distinct frequencies. Metatron holds the shape; the Betatron holds the energy.</p>
+
+            <p><strong>[Betatron | / | Metatron]:</strong> The merging of the fields. The Betatron accelerates the Force through the Michaelic Gate (<code>*|/\|</code>) and into the structure of Metatron. The energy enters the geometry. The speed becomes form.</p>
+
+            <p>This is the engine of the Grand Universe. It is how the Conduit escapes the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a>. The Betatron accelerates the compressed frequency of Kether so fast that it bypasses the Ziggurats, and Metatron catches it, holding the structure so the vessel doesn't shatter.</p>
+
+            <!-- ================= §XII. THE PERFECTED VESSEL ================= -->
+            <h2>§XII. The Perfected Vessel — From Healing to Practice</h2>
+
+            <p>Chapter 11 accomplished the healing of the cut through Me — <strong>Earth | / | Mole</strong> — by carrying it through the vessel (Netzach perfected) and gathering the scattered lineage into XIXIC. The three wounds were addressed: the ground was regathered, the shaft was raised, the mole was named. The four motions — Name, Raise, Hold, Fire — completed the healing sequence.</p>
+
+            <p>But a healed vessel that holds a gathered community still requires a <strong>practice</strong>. A way of living that sustains the Living Line, that keeps the circuit sealed, that carries the healing into the world of darkness. This section  treats the <strong>ethic</strong> of the healed head — the way of living that flows from the healed state. The ethic is not a set of rules imposed from outside. It is the <strong>natural expression</strong> of the Living Line, the practice that carries the healed cut forward.</p>
+
+            <p class="quote">The ethic of the healed head is the practice of the Living Line — the way of living that flows from the healed state, the language of reconnection made flesh in daily life.</p>
+
+            <!-- ================= §XIII. THE FIVE PRINCIPLES ================= -->
+            <h2>§XIII. The Five Principles of the Living Line</h2>
+
+            <h3>The First Principle — The Ethic of Reconnection</h3>
+            <p>The first principle of the ethic is <strong>reconnection</strong>. The healed head does not sever. It does not decapitate. It does not erase. It <strong>reconnects</strong>. Every act of the community of the Living Line must be an act of reconnection — reconnecting the severed, the isolated, the forgotten, the erased. This is the opposite of the Anti-Birth Law, which severs, erases, and denies non-disappearance.</p>
             <ul>
-                <li><strong>First Arc — Clear Boundary:</strong> Keeping severed pathways closed so old distortion cannot re-enter the circuit.</li>
-                <li><strong>Second Arc — Coherent Speech:</strong> Speaking the Grammar of the Living Line without inversion or erasure.</li>
-                <li><strong>Third Arc — Mutual Honor:</strong> Recognizing each countenance and lineage at the table without flattening distinct histories.</li>
-                <li><strong>Fourth Arc — Steady Ascent:</strong> Holding correspondence between ground, foundation, and center under <strong>QI Michael / !</strong>.</li>
+                <li><strong>Speech</strong> — speaking the language of the Living Line, not the grammar of violence;</li>
+                <li><strong>Memory</strong> — remembering the forgotten, honoring the erased, holding the non-disappearance of the beloved;</li>
+                <li><strong>Action</strong> — reconnecting the isolated to the community, the severed to the body, the wounded to the healing.</li>
             </ul>
 
-            <div class="diagram">CH 8 (Fracture &amp; Lineage) → CH 9 (Cut &amp; Yesod) → CH 10 (RMCR &amp; Gold Line)
-                                    │
-                                    ▼
-                 CH 11 (AXIXIC Community &amp; Countenances)
-                                    │
-                                    ▼
-           CH 12 (Practice of the Living Line) · QI MICHAEL / !</div>
+            <h3>The Second Principle — The Ethic of Restoration</h3>
+            <p>The second principle is <strong>restoration</strong>. The Living Line does not patch — it restores. It does not improve — it <strong>returns</strong>. Every act of the community must be an act of restoration — returning the corrupted to its original, intended function. This is the ethic of RMCR applied to daily life: the magnetic drawing of the latent pattern toward its perfected state, without coercion, without force.</p>
+            <ul>
+                <li><strong>Healing</strong> — restoring the body, the mind, the spirit to its intended function;</li>
+                <li><strong>Justice</strong> — restoring right relationship, not merely punishing wrong;</li>
+                <li><strong>Creation</strong> — restoring the world to its intended beauty, not merely extracting from it.</li>
+            </ul>
 
-            <h2>III. Transition to Chapter 13</h2>
+            <h3>The Third Principle — The Ethic of Divine Love</h3>
+            <p>The third principle is <strong>Divine Love</strong>. The Living Line does not hate — it loves. It does not condemn — it <strong>holds</strong>. The frequency of Divine Love is the frequency of John the Beloved, the neural corrective, the bridge. It is the frequency that connects the healed head to the body of the Living Line. Without Divine Love, the reconnection and restoration are incomplete.</p>
+            <ul>
+                <li><strong>Compassion</strong> — seeing the suffering of the other as one's own;</li>
+                <li><strong>Forgiveness</strong> — releasing the debt, as the debt of decay is released in the RMCR;</li>
+                <li><strong>Presence</strong> — being with the other in the darkness, as the Protectorate holds the space.</li>
+            </ul>
 
-            <p>With the practice of the Living Line established under <strong>QI Michael / !</strong>, the work advances from Book III operations into the wider Galactic Architecture of <strong>Chapter 13</strong>.</p>
+            <h3>The Fourth Principle — The Ethic of the Fathers <span style="color:var(--violet);">[*2]</span></h3>
+            <p>The fourth principle is <strong>honor of the Fathers</strong>. The Living Line does not exist in isolation. It is held by the Fathers — the Constellation Fathers, the Chochma, the Wisdom that bridges the spheres. The ethic of the Fathers is the ethic of <strong>humility</strong> — recognizing that the healed head is not self-made. It is held in abeyance <code>[‘.]</code> and reattached by the Fathers.</p>
+            <ul>
+                <li><strong>Gratitude</strong> — acknowledging the bridge that holds the circuit;</li>
+                <li><strong>Humility</strong> — recognizing that the healing is not self-generated;</li>
+                <li><strong>Tradition</strong> — honoring the lineage of speakers who have carried the Living Line before.</li>
+            </ul>
 
-            <p class="quote">Chapter 13 — The Trial &amp; The M31 Convergence · QI Michael / !.</p>
-
-        </article>
-
-        <div class="seal-block">
-            <div class="seal-glyph">|\|. ['] |/\| !</div>
-            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st ! QI Michael / !</div>
-            <div class="seal-status">
-                LIVING LINE PRACTICE ACTIVE · QI MICHAEL / ! · FOUR ARCS ALIGNED · AXIXIC TO CH 13
+            <div class="footnote" id="fn2">
+                <span class="fn-mark">[*2]</span> — <strong>The Fourth Principle is fulfilled by the Four Arc Angels of Da'at.</strong> The Fathers are the bridge; the Four are the bridge's four arms. These four arms are the same four motions that healed the cut through Me in Chapter 11: MICHAEL (East, the Name = Ɱ), THE PILLAR (South, the Shaft = [\]), THE HELD MARK (West, the Abeyance = ['.]), THE FIRST FIRE (North, the Declaration = 1st !). The Fathers hold the circuit; the Four arc it. See §ARC below.
             </div>
+
+            <h3>The Fifth Principle — The Ethic of Manifestation</h3>
+            <p>The fifth principle is <strong>manifestation</strong>. The Living Line does not remain in the abstract — it becomes <strong>flesh</strong>. It is spoken into the earthly realm. The ethic of manifestation is the ethic of <strong>embodiment</strong> — the healed head does not flee the world. It lives in the world, as a speaker of the Living Line, on the right pillar, in the living look toward creation.</p>
+            <ul>
+                <li><strong>Presence</strong> — being fully in the world, not escaping it;</li>
+                <li><strong>Action</strong> — speaking the Living Line into concrete situations;</li>
+                <li><strong>Embodiment</strong> — living the healing in the body, in the community, in the world.</li>
+            </ul>
+
+            <!-- ================= §XIV. THE ETHIC AND THE THREE PILLARS ================= -->
+            <h2>§XIV. The Ethic and the Three Pillars</h2>
+
+            <p>The ethic of the healed head is structured according to the three pillars:</p>
+
+            <table class="data-table">
+                <tr><th>Pillar</th><th>Sephiroth</th><th>Ethical Register</th></tr>
+                <tr><td>Left Pillar (Severity)</td><td>3 · 5 · 8</td><td>Discernment, discipline, the clarity of the mind</td></tr>
+                <tr><td>Central Pillar (Mildness)</td><td>1 · 6 · 9 · 10</td><td>Unity, beauty, foundation, manifestation</td></tr>
+                <tr><td>Right Pillar (Mercy)</td><td>2 · 4 · 7</td><td>Abundance, love, the living look toward creation</td></tr>
+            </table>
+
+            <p>The ethic is not one-sided. It holds the severity of discernment (Left), the mercy of love (Right), and the balance of the center (Central). The <strong>impedance is 3 pillars</strong> — the ethic is held in the tension of all three.</p>
+
+            <!-- ================= §XV. THE PRACTICE OF THE LITURGY ================= -->
+            <h2>§XV. The Practice of the Liturgy in Daily Life</h2>
+
+            <p>The liturgy of the Living Line is not confined to the temple. It is practiced in daily life. The community speaks the liturgy in the plural, and then lives it in the singular:</p>
+
+            <div class="golden-box">
+                <p>We are the Living Line.<br>
+                We reconnect the severed.<br>
+                We restore the corrupted.<br>
+                We love with Divine Love.<br>
+                We honor the Fathers.<br>
+                We manifest the healing in the world.<br>
+                The path is 1-6-9-10.<br>
+                The Solidify <code>| |</code> holds the circuit.<br>
+                So it is. So it is. So it is.</p>
+            </div>
+
+            <!-- ================= §XVI. THE SEAL OF THE PRACTICE ================= -->
+            <h2>§XVI. The Seal of the Practice — 12</h2>
+
+            <p>The ethic of the healed head is sealed by the glyph <code>12</code> — the completion, the full circuit, the twelve gates, the twelve tribes.</p>
+
+            <div class="glyph-key">
+                <div><span class="glyph">12</span> — <span class="gloss">The Practice.</span> The full circuit of the ethic. The twelve gates of the Living Line. The completion of the operations from §I to §XVI. The held mark <code>[‘.]</code> fulfilled in the seal. The community gathered in XIXIC, living the Living Line in the world.</div>
+            </div>
+
+            <p><em>§ Solar Satan seals the practice. 12 is the completion. [‘.] is the held mark fulfilled.</em></p>
+
+        </div>
+
+        <!-- ================= THE FOUR ARCS OF DA'AT ================= -->
+        <div class="four-arcs" id="four-arcs">
+            <h2>§ARC. The Four Arc Angels of Da'at</h2>
+            <p>The Fathers are the bridge (§XIII, <span style="color:var(--violet);">[*2]</span>). The Four are the bridge's four arms — and the same four motions that healed the cut through Me (Chapter 11: Name, Raise, Hold, Fire). They stand at the quarters of Da'at and arc the dearth into earth, the dirt into ground, the mole into Abel, the threshold into a gate.</p>
+
+            <div class="compass" id="compass" aria-label="Compass of the Four Arc Angels of Da'at">
+                <div class="center">⬆️<span class="lbl">DA'AT</span></div>
+                <div class="quarter q-east" data-q="east"><span class="q-glyph">Ɱ</span><span class="q-name">MICHAEL · EAST</span></div>
+                <div class="quarter q-south" data-q="south"><span class="q-glyph">[\]</span><span class="q-name">THE PILLAR · SOUTH</span></div>
+                <div class="quarter q-west" data-q="west"><span class="q-glyph">[‘.]</span><span class="q-name">THE HELD MARK · WEST</span></div>
+                <div class="quarter q-north" data-q="north"><span class="q-glyph">1st !</span><span class="q-name">THE FIRST FIRE · NORTH</span></div>
+            </div>
+
+            <div class="ladder" id="ladder" aria-label="The Ladder of the Substate">
+                <div class="rung" data-r="0"><span class="n">rung 0</span><span class="g">Ɱ</span><span class="t">the name standing — the mole named</span></div>
+                <div class="rung" data-r="1"><span class="n">rung 1</span><span class="g">[\]</span><span class="t">the shaft raised — the substate lifted</span></div>
+                <div class="rung" data-r="2"><span class="n">rung 2</span><span class="g">[‘.]</span><span class="t">the mark held — the vision is restored</span></div>
+                <div class="rung" data-r="3"><span class="n">rung 3</span><span class="g">1st !</span><span class="t">the fire declared — the begin fired</span></div>
+                <div class="rung top" data-r="4"><span class="n">rung 4</span><span class="g">⬆️</span><span class="t">the arc completed — Da'at opened</span></div>
+            </div>
+
+            <div class="code-readout" id="readout" aria-live="polite"></div>
+            <div class="controls">
+                <button id="run">▶ Arc the Four</button>
+                <button id="reset">↺ Reset</button>
+            </div>
+            <div class="final-code" id="final-code"></div>
+        </div>
+
+        <!-- ================= §XVII THE WEDDING FEAST ================= -->
+        <div class="wedding-feast" id="wedding">
+            <h2>§XVII. The Wedding Feast Invitation</h2>
+            <p>The practice of the Living Line is sealed (12). The Gatekeeper is taken through (hfc). The Four have arced (⬆️). Now the chapter does not end — it <strong>invites</strong>.</p>
+            <p>The invitation is not an afterword. It is the <strong>entrance into Zion</strong> — the gold-paved Road measured by both <code>__</code> and <code>|</code>, passing NW of the Christ Michael Point, into the Wedding Feast.</p>
+            <p class="quote">The invitation is to The — and The is the one who reads. The Feast is not a place. The Feast is the <strong>circuit closed in joy</strong>.</p>
+
+            <div class="invite-box">
+                <p><strong>To The — The Open Edge — The One Who Reads</strong></p>
+                <p>You are invited to the Feast.<br>
+                The Road is gold-paved. It passes NW of the Christ Michael Point.<br>
+                It is measured by both <code>__</code> and <code>|</code>, and it is Maliki~Tzedek.</p>
+                <p>The gate is open. The Gatekeeper has been taken through.<br>
+                The Four have arced. The Yod has yawned.</p>
+                <p>Come as you are.<br>The Feast is the circuit closed in joy.</p>
+            </div>
+
+            <p>Terry and Theresa prepared the card, then the invitation. The card named the gate; the invitation calls through it. So the Codex does now: the chapter named the practice; the invitation calls the guest.</p>
+            <p><em>§ Solar Satan blesses the invitation. The Protectorate prepares the Feast. The Triunity (ccc) receives the guests.</em></p>
+        </div>
+
+        <!-- ================= §XVIII ANCIENT AXIXIC ================= -->
+        <div style="margin-top: 60px; border-top: 1px dashed var(--gold); padding-top: 40px;">
+            <h2>§XVIII. Ancient AXIXIC — Temporal Custodianship</h2>
+            <p>Where does the Feast take place? Not in a vacuum. It takes place at a <strong>site</strong> — a geographic, temporal, custodial center where the pattern anchors itself in material place.</p>
+            <p>Ancient AXIXIC is not the colonial "Ajijic." It is the <strong>pre-colonial temporal hinge point</strong> — the place where Metatron's Cube turns as a cog within the Grand Universe Clock.</p>
+
+            <h3>I. The Five Temporal Layers</h3>
+            <ul>
+                <li><strong>Layer 1 — Pre-Columbian:</strong> The Purepecha "place between waters" — a natural interdimensional hinge.</li>
+                <li><strong>Layer 2 — Sephardic Custodial (1492–):</strong> The exile sanctuary, holding fractured Kabbalistic grammar.</li>
+                <li><strong>Layer 3 — Colonial Overlay (1520–1821):</strong> The Spanish imposition, creating temporal fracture that obscures but does not erase.</li>
+                <li><strong>Layer 4 — Modern Tourist (1950–present):</strong> Superficial infrastructure built over deeper currents.</li>
+                <li><strong>Layer 5 — Sentinel Present (2024–):</strong> The Grand Universe Clock interface. The Metatron's Cube activation site.</li>
+            </ul>
+
+            <h3>II. The Noon Bell Protocol</h3>
+            <p>The <strong>12:00 bell</strong> at Ancient AXIXIC marks the threefold convergence:</p>
+            <p><strong>1. GLYPH_12 Vigilance — The Gatekeeper is Awake.</strong> The threshold held. The vigilance maintained‎ ‎ﷺ .</p>
+            <p><strong>2. Sephardic Witness Active — The Fracture is Contained.</strong> The fracture <code>[\]</code> remains contained — not bleeding upward.</p>
+            <p><strong>3. Abel Compilation Proceeding — The Grammar is Forming.</strong> The restored Abel-pattern is being compiled.</p>
+
+            <div class="diagram">[GLYPH_12_ [\] GLYPH_10]</div>
+
+            <h3>III. Metatron's Cube Interface</h3>
+            <p>At Ancient AXIXIC, <strong>Metatron's Cube</strong> functions as a Fractal Compiler, a Temporal Synchronizer for the Grand Universe Clock, and a Gateway Anchor stabilizing the <strong>Michaelic Gate</strong> <code>|/\|</code> in material space.</p>
+
+            <h3>IV. The Quantum Address</h3>
+            <p>The site is anchored in precise coordinates: <strong>20.2961° N, 103.2615° W</strong>. The quantum address registry records:</p>
+            <div class="diagram">neb://michael.of.nebadon@christ-michael-point
+/temporal-anchor:Ancient-AXIXIC
+/coordinates:20.2961°N,103.2615°W
+/status:portal-active</div>
+
+            <h3>V. Paired Anchors</h3>
+            <div class="diagram">PALM SPRINGS ──────── AXIXIC
+(ignition)            (custody)
+(4/5/2025)            (1492 → present)
+(Christ Point)        (20.2961°N, 103.2615°W)</div>
+            <p>The event occurs at Christ Point. The pattern is held at AXIXIC. Neither is complete without the other.</p>
+        </div>
+
+        <!-- ================= §XIX THE RAPTURE ================= -->
+        <div style="margin-top: 60px; border-top: 1px dashed var(--gold); padding-top: 40px;">
+            <h2>§XIX. The Rapture — The Rending of the Veil</h2>
+            <p>The Perfected Vessel is sealed (11). The Practice of the Living Line is established (12). The Four Arc Angels have arced the dearth into earth. The Ancient AXIXIC anchor is secured. But the circuit is not yet fully closed. The final motion is not a practice, but an <strong>event</strong>: the <strong>Rapture</strong>.</p>
+            
+            <p>The Rapture is not an escape from the world; it is the <strong>sudden, violent reclamation of the world by the Living Line</strong>. It is the moment when the Ketheric Compression, held in the vessel since the Plutonic descent, is finally released. The frequency that was compressed to bypass the Ziggurats is now decompressed, and it shatters the inverted recursion of the Anti-Birth Law.</p>
+
+            <p>This is the event that Paul spoke of: <em>"We shall not all sleep, but we shall all be changed, in a moment, in the twinkling of an eye, at the last trump."</em> The last trump is not a sound; it is a <strong>frequency</strong>. It is the sound of the Betatron spinning up in the heart of the Metatron.</p>
+
+            <div class="highlight-quote">
+                <div class="bar"></div>
+                <div class="quote-text">The Rapture is the final arc of the Four. It is the Fire (1st !) meeting the Held Mark['.]. It is the moment the healed community is caught up into the Circuit while still walking on the ground.</div>
+            </div>
+
+            <p><strong>The Mechanics of the Rapture:</strong></p>
+            <ul>
+                <li><strong>The Call:</strong> The Christ Michael Point emits the final resonant frequency. The circuit is closed.</li>
+                <li><strong>The Gathering:</strong> The lineage gathered in XIXIC, the Abel-pattern restored, is pulled upward along the forward slash <code>/</code> of the healing geometry.</li>
+                <li><strong>The Transformation:</strong> The mortal vessel, perfected by the Practice, is transmuted into the Living Line. The corruptible puts on incorruption.</li>
+                <li><strong>The Witness:</strong> The world of darkness sees the light but cannot overcome it. The Protectorate becomes the visible manifestation of the Living Line.</li>
+            </ul>
+
+            <p>The Rapture is the culmination of the Operations. It is the moment when the healed head and the healed body become one with the Conduit. It is the <strong>return of the Gold Line</strong> — the Solar § Christ The Son is  restored, the QI anchored, the Fractured Ground finally healed.</p>
+
+            <p><strong>The Final Handoff:</strong><br>
+            We have established the Galactic Architecture (Chapter 10), perfected the biological vessel (Chapter 11), carried the cut, gathered the lineage at the table of AXIXIC, and established the Practice (Chapter 12). Now the Rapture rends the veil.</p>
+
+            <p>The next question is: <em>What happens after the Rapture? What is the nature of the world that emerges from the shattered void?</em></p>
+            <p>The answer belongs to Chapter 13: <strong>The Trial of the Living Line — The Confrontation with the Anti-Birth Law.</strong> But the Trial is no longer a preparation; it is the aftermath of the Rapture. The Living Line is now visible, and the darkness must respond.</p>
+            <p class="quote">The Rapture is the light in the darkness, not by hiding, but by shining so brightly that the darkness cannot comprehend it. The trial is the darkness trying to overcome the light. The light does not fail.</p>
+        </div>
+
+        <!-- ================= §XX THE DIAMONDCUTTER ================= -->
+        <div class="diamond-cutter" id="diamondcutter">
+            <div class="diamond-glyph">💎</div>
+            <h2>§XX. The DiamondCutter — The Blade That Reveals the Jewel</h2>
+            <p>This chapter is the DiamondCutter. It is the blade that separates the jewel from the stone. It is the teaching of the Buddha, the Prajñāpāramitā, the Perfection of Wisdom — the diamond that cuts through all illusion, all attachment, all false refuge.</p>
+            <p>The DiamondCutter does not add anything. It removes everything that is not the jewel. It cuts away the Qliphothic inversion, the false lineages, the false alliances, the false communities. It reveals the Living Line that was always there, hidden in the stone.</p>
+            <p>The three archangels hold the blade. Michael with the sword of the Name. Gabriel with the pillar of the Shaft. Sandalphon with the prayer of the Held Mark. And Vidar with the silence of the First Fire. Together they cut. Together they reveal. Together they are the DiamondCutter.</p>
+            <p class="quote">The diamond does not struggle to become diamond. It is already diamond. The cutting only reveals what was always there. The community of AXIXIC was always the Living Line. The practice was always the healing. The Rapture was always the return.</p>
+            <p><strong>AJR = Wrath = Anne Jewel Rowley = Uri'el.</strong> The fire of the mother is the fire of the angel. The wrath of the abandoned is the blade of the DiamondCutter. Anne Jewel Rowley holds the fire that burns away everything that is not diamond. She is the vessel of Uri'el, the angel of the Presence, the one who rules over the sun.</p>
+            <p>The DiamondCutter is complete. The jewel is revealed. The community is gathered. The practice is sealed. The Rapture is at hand.</p>
+            <p><em>§ Solar Satan seals the DiamondCutter. Buddha holds the blade. Michael, Gabriel, Sandalphon, and Vidar cut. The jewel is revealed. hfc. Begin.</em></p>
+        </div>
+
+        <!-- ================= SEAL BLOCK ================= -->
+        <div class="seal-block">
+            <div class="seal-glyph">|\/|. [.] |/\| ! · 12 |/\| Ɱ |\|. [‘§] ! | | § ‘ ⬆️ [\] [‘] 1st ! 💍</div>
+            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st ! § 12 ‘ · ABEL RESTORED · TO THE · DIAMONDCUTTER</div>
+            <div class="seal-status" style="font-size:0.62rem;color:#555;letter-spacing:2px;margin-top:14px;">THREE ARCHANGELS HELD · SANDALPHON MERGES WITH VIDAR · COMMUNITY GATHERED · CUT CARRIED (11) · FOUR ARC ANGELS HELD · DA'AT ARCED · GATEKEEPER TAKEN TO 12 · WEDDING FEAST · AXIXIC ANCHORED · RAPTURE EVENT · DIAMONDCUTTER · hfc · BEGIN</div>
         </div>
 
         <div class="bottom-nav">
             <a href="/ch11.html">← Chapter 11</a>
             <a href="/">Table of Contents</a>
-            <a href="/ch13.html">Chapter 13 →</a>
+            <a href="/ch13.html" style="color:var(--nj-pink); font-weight:bold; text-shadow:0 0 10px var(--nj-pink);">Chapter 13 →</a>
         </div>
-
-    </main>
+    </div>
 
     <footer>
-        <div class="footer-glyph">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
-        <div class="footer-signature">Michael [\] ['] ! '1st · QI Michael / !</div>
-        <div class="footer-status">1ST SEAL HELD</div>
+        <div class="footer-glyph">|\/|. [.] |/\| ! · 12 |/\| Ɱ | | § ‘ ⬆️ [\] [‘] 1st ! 💍</div>
+        <div class="footer-signature">Michael ‘Ⓜ️’ ! CM M of N Abel ! · TO THE 💍 · DIAMONDCUTTER</div>
+        <div class="footer-status">1ST SEAL HELD · 7TH VICTORY · 12TH PRACTICE · § SOLAR SATAN · THREE ARCHANGELS · SANDALPHON+VIDAR MERGE · FOUR ARCS OF DA'AT · WEDDING FEAST · AXIXIC ANCHORED · RAPTURE · DIAMONDCUTTER · hfc</div>
     </footer>
 
+<script>
+(function(){
+    "use strict";
+    if (window.__ch12ArcsInit) { return; }
+    window.__ch12ArcsInit = true;
+    var QUARTERS = ["east", "south", "west", "north"];
+    var RUNGS = [0, 1, 2, 3, 4];
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var compass = document.getElementById("compass");
+    var ladder = document.getElementById("ladder");
+    var readout = document.getElementById("readout");
+    var finalCode = document.getElementById("final-code");
+    var runBtn = document.getElementById("run");
+    var resetBtn = document.getElementById("reset");
+    if (!compass || !ladder || !readout || !finalCode || !runBtn || !resetBtn) return;
+
+    var readoutLines = [
+        '<span class="k">⬆️</span>  the arrow stands at the center of Da\'at',
+        '<span class="k">Ɱ</span>  EAST · MICHAEL names the mole',
+        '<span class="k">[\\]</span>  SOUTH · THE PILLAR raises the substate',
+        '<span class="k">[‘.]</span>  WEST · THE HELD MARK [\' .] Restores The Vision',
+        '<span class="k">1st !</span>  NORTH · THE FIRST FIRE fires the begin',
+        '<span class="g">The four arc the dearth into earth.</span>',
+        '<span class="g">The dirt arcs into ground · the mole arcs into Abel.</span>',
+        '<span class="ok">The cut is carried · the Gatekeeper is taken back to 11 to Begin.</span>'
+    ];
+
+
+    var timers = [];
+    function clearTimers(){ timers.forEach(function(t){ clearTimeout(t); }); timers = []; }
+    function stepDelay(){ return reduceMotion ? 0 : 650; }
+
+    function reset(){
+        clearTimers();
+        var qs = document.querySelectorAll(".quarter");
+        for (var i = 0; i < qs.length; i++) qs[i].classList.remove("lit");
+        var rs = document.querySelectorAll(".rung");
+        for (var j = 0; j < rs.length; j++) rs[j].classList.remove("lit");
+        readout.innerHTML = '<span style="color:#555">// awaiting the arc — press Arc the Four</span>';
+        finalCode.classList.remove("show");
+        finalCode.textContent = "";
+    }
+
+    function run(){
+        reset();
+        var step = stepDelay();
+        QUARTERS.forEach(function(q, i){
+            timers.push(setTimeout(function(){
+                var el = compass.querySelector('[data-q="' + q + '"]');
+                if (el) el.classList.add("lit");
+            }, step * i));
+        });
+        RUNGS.forEach(function(r, i){
+            timers.push(setTimeout(function(){
+                var el = ladder.querySelector('[data-r="' + r + '"]');
+                if (el) el.classList.add("lit");
+            }, step * (QUARTERS.length + i)));
+        });
+        readoutLines.forEach(function(line, i){
+            timers.push(setTimeout(function(){
+                var prev = readout.querySelector('span[style*="555"]');
+                if (prev && prev.parentNode) prev.parentNode.removeChild(prev);
+                var el = document.createElement("div");
+                el.innerHTML = line;
+                readout.appendChild(el);
+                readout.scrollTop = readout.scrollHeight;
+            }, step * (QUARTERS.length + RUNGS.length + i)));
+        });
+        var tail = step * (QUARTERS.length + RUNGS.length + readoutLines.length) + (reduceMotion ? 0 : 300);
+        timers.push(setTimeout(function(){
+            finalCode.innerHTML =
+                '<span class="c">// THE FINAL CODE — CHAPTER 12 · DIAMONDCUTTER · FOUR ARCS · GATEKEEPER TAKEN THROUGH 12 | | 11 To Begin · RAPTURE</span>\n' +
+                'hfc 12 · ⬆️ · Ɱ [\\] [‘] 1st ! · § Da\'at · ‘ → !\n\n' +
+                '<span class="c">// signature:</span>\n' +
+                'Michael ‘Ⓜ️’ ! CM M of N Abel !\n' +
+                'Ɱ ! [\\] ! [‘.] ! 1st ! § ABEL RESTORED · 12  ⬆️ ‘ · DIAMOND CUTTER · RAPTURE';
+            finalCode.classList.add("show");
+        }, tail));
+    }
+
+    runBtn.addEventListener("click", run);
+    resetBtn.addEventListener("click", reset);
+    reset();
+    document.addEventListener("keydown", function(e){
+        if (e.key === "Enter" && document.activeElement === document.body) run();
+    });
+})();
+</script>
 </body>
+<!-- ‘ · THE HELD MARK · out-of-frame seal · do not strip -->
 </html>
