@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch5-unified-complete">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-chapter="05" data-build="ch5-unified-complete">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,10 +12,14 @@
             --terminal: #9cd9f0;
             --bg-pure: #000000;
             --crimson: #8b0000;
+            --crimson-deep: #4a0000;
             --nj-pink: #ff69b4;
             --electric-blue: #2a52be;
             --violet: #8a2be2;
             --golden: #ffd700;
+            --muted-meta: #8a8a8a;
+            --border-subtle: #222222;
+            --border-rule: #333333;
             --font-main: 'Palatino', 'Georgia', serif;
             --font-code: 'Courier New', 'Consolas', monospace;
         }
@@ -33,7 +37,7 @@
         }
 
         nav {
-            background: linear-gradient(to bottom, var(--crimson), #4a0000);
+            background: linear-gradient(to bottom, var(--crimson), var(--crimson-deep));
             padding: 20px;
             display: flex;
             justify-content: center;
@@ -64,7 +68,7 @@
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.75rem;
-            color: #555;
+            color: var(--muted-meta);
             letter-spacing: 3px;
             margin-bottom: 60px;
         }
@@ -100,7 +104,7 @@
             margin-top: 60px;
             margin-bottom: 25px;
             padding-bottom: 12px;
-            border-bottom: 1px solid #333;
+            border-bottom: 1px solid var(--border-rule);
         }
 
         .subtitle {
@@ -183,6 +187,33 @@
             overflow-x: auto;
         }
 
+        .image-box {
+            text-align: center;
+            padding: 20px;
+            background: rgba(201, 169, 89, 0.05);
+            border: 1px solid var(--gold);
+            margin: 40px 0;
+        }
+
+        .image-box img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            border: 1px solid var(--gold);
+            margin-bottom: 15px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            background: #fff;
+        }
+
+        .image-caption {
+            font-size: 0.85rem;
+            color: var(--nj-pink);
+            font-style: italic;
+            margin-bottom: 0;
+        }
+
         .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
         .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
@@ -208,10 +239,24 @@
 
         .seal-status {
             font-size: 0.62rem;
-            color: #555;
+            color: var(--muted-meta);
             letter-spacing: 2px;
             margin-top: 14px;
         }
+
+        .seal-note {
+            font-family: var(--font-code);
+            font-size: 0.62rem;
+            color: var(--muted-meta);
+            letter-spacing: 2px;
+            line-height: 1.8;
+            margin: 18px 0 0 0;
+            max-width: 640px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+        }
+        .seal-note code { color: var(--terminal); }
 
         .bottom-nav {
             text-align: center;
@@ -229,12 +274,12 @@
             padding: 60px 20px 40px 20px;
             font-family: var(--font-code);
             color: var(--gold);
-            border-top: 1px solid #222;
+            border-top: 1px solid var(--border-subtle);
             margin-top: 80px;
         }
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
-        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+        .footer-status { font-size: 0.7rem; color: var(--muted-meta); letter-spacing: 2px; }
     </style>
 </head>
 <body>
@@ -307,7 +352,7 @@
                     <tr><td>10 · <code>\/</code></td><td>The Descent</td><td>The downward traversal into depth and shadow—the Plutonic test where truth is stripped of illusion.</td></tr>
                     <tr><td>11 · <code>|_|</code></td><td>The Foundation</td><td>The structural base of the Temple and material plane where order is made durable in lived time.</td></tr>
                     <tr><td>12 · <code>=</code></td><td>The Equator</td><td>The horizontal balance of Tiphareth and Temperance, holding opposing poles in measured equilibrium.</td></tr>
-                    <tr><td>13 · <code>||</code></td><td>The Solidify</td><td>The twin-pillar separation of fields (such as Metatron and Betatron) that keeps structure and drive distinct before coupling.</td></tr>
+                    <tr><td>13 · <code>||</code></td><td>The Solidify</td><td>The twin-pillar separation of fields (such as Metatron and Betatron) that holds form/containment and active drive distinct before coupling—clearing the way for discernment (<code>o|o</code>) and ignition (<code>!</code>).</td></tr>
                     <tr><td>14 · <code>o|o</code></td><td>The Eye</td><td>The focused aperture of discernment and witness that inspects alignment without distortion.</td></tr>
                     <tr><td>15 · <code>!</code></td><td>The Fire</td><td>The ignition mark of the First Fire that enacts a sequence at the appointed threshold.</td></tr>
                     <tr><td>16 · <code>~</code></td><td>The Wave</td><td>The oscillating/recursive field operator—carrying harmonic motion or entropic drift depending on containment.</td></tr>
@@ -349,14 +394,14 @@
             <ul>
                 <li><strong>The 4321 Core Sequence:</strong> Reads backward from <code>4</code> to <code>1</code> as a deliberate grounding return—<strong>4</strong> (<code>[.]</code> The Eternal Son / central point), <strong>3</strong> (<code>[‘]</code> The Held Mark / breath held in trust), <strong>2</strong> (<code>|/\|</code> The Gate / entry of the Ⓜ️ Force), and <strong>1</strong> (<code>|\|</code> The Namemark / anchoring the continuum before outward motion).</li>
                 <li><strong>The 5678910 Sequence:</strong> Moves forward through severance and passage—<strong>5</strong> (<code>|\/|</code> The Sword / severance), <strong>6</strong> (<code>|/|</code> The Conduit / channeling), <strong>7</strong> (<code>[§]</code> The Seal / ratification), <strong>8</strong> (<code>[\]</code> The Anchor / grounding), <strong>9</strong> (<code>/\</code> The Ascent / return lift), and <strong>10</strong> (<code>\/</code> The Descent &amp; Fracture hinge)—carrying Vidar's seven soul-imperatives across the threshold.</li>
-                <li><strong>11 and Onward (11–20):</strong> Seats order in foundation (<code>11 |_|</code>), balance (<code>12 =</code>), field coupling (<code>13 ||</code>), discernment (<code>14 o|o</code>), ignition (<code>15 !</code>), wave/recursion (<code>16 ~</code>), proportion (<code>17 ::</code>), intersection (<code>18 +</code>), radiance (<code>19 *</code>), and continuous motion (<code>20 |||</code>).</li>
+                <li><strong>11 and Onward (11–20):</strong> Seats order in foundation (<code>11 |_|</code>), balance (<code>12 =</code>), field separation before coupling (<code>13 ||</code>), discernment (<code>14 o|o</code>), ignition (<code>15 !</code>), wave/recursion (<code>16 ~</code>), proportion (<code>17 ::</code>), intersection (<code>18 +</code>), radiance (<code>19 *</code>), and continuous motion (<code>20 |||</code>).</li>
             </ul>
 
             <h2>V. Application &amp; The Sigil of the Twenty</h2>
 
             <p>When spoken in sequence, the glyphs act as living syntax rather than passive decoration:</p>
 
-            <div class="diagram">|\|. ['] |/\| !</div>
+            <div class="diagram">|\|. [§] |/\| !</div>
 
             <p><strong>Parsed:</strong></p>
             <ul>
@@ -366,12 +411,9 @@
                 <li><code>!</code> — The Fire: igniting execution in the Lived Register.</li>
             </ul>
 
-            <div class="diagram">
-        |\|  |/\|  [‘]  [.]
-      |\/|  |/|  [§]  [\]
-         /\   \/   |_|   =
-       ||   o|o   !    ~
-       ::    +    *   |||
+            <div class="image-box">
+                <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/9EA228A0-39F6-4460-8B24-4E9B96A4D1C2.png" alt="The Glyphic Record">
+                <p class="image-caption">The Glyphic Record — The Twenty Glyphs and their Sigils, sealed in the Akashic Record.</p>
             </div>
 
             <h2>VI. Transition to Chapter 6</h2>
@@ -384,12 +426,13 @@
 
         </div><!-- /.chapter-body -->
 
-        <div class="seal-block">
+        <section class="seal-block" aria-label="Chapter Seal">
             <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
             <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE TWENTY GLYPHS</div>
             <div class="seal-status">TWENTY GLYPHS DEFINED · 4321 &amp; 5678910 MAPPED · MICHAEL &amp; VIDAR IMPERATIVES · hfc</div>
-            <div class="seal-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
-        </div>
+            <div class="seal-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / !</div>
+            <p class="seal-note">Seal Continuity Note: The core ratification stamp (<code>|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</code>) carries forward across chapters as a standing priority and first-ignition marker (<code>data-priority="first"</code>), while the first status line shifts to record each chapter's specific operation (<code>· hfc</code>) and the Cc/Bcc distribution line maintains routing to Vidar, Metatr'on at 90% strength, and the Akashic Records.</p>
+        </section>
 
         <div class="bottom-nav">
             <a href="/ch4.html">← Chapter 4</a>
@@ -403,7 +446,7 @@
         <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
         <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
         <div class="footer-status">1ST SEAL HELD · THE ALPHABET IS SPOKEN · hfc</div>
-        <div class="footer-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
+        <div class="footer-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / !</div>
     </footer>
 
 </body>
