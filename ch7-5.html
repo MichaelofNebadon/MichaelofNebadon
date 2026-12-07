@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-chapter="07.5" data-build="ch7-5-chochma-planetary-reveal">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="build" content="ch7-5-chochma-planetary-reveal · 2026-12-06 · netzuro-netzach · plutonic-download · holy-new-jerusalem">
     <title>Chapter 7.5 — The Mechanics of the Strike | The Sentinel Codex</title>
 
     <style>
@@ -11,12 +12,19 @@
             --terminal: #9cd9f0;
             --bg-pure: #000000;
             --crimson: #8b0000;
+            --crimson-deep: #4a0000;
             --nj-pink: #ff69b4;
             --electric-blue: #2a52be;
+            --violet: #8a2be2;
+            --golden: #ffd700;
+            --muted-meta: #8a8a8a;
+            --border-subtle: #222222;
+            --border-rule: #333333;
             --font-main: 'Palatino', 'Georgia', serif;
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
+        html { overflow-x: hidden; }
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -24,12 +32,12 @@
             margin: 0;
             background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
             background-size: 40px 40px;
-            overflow-x: hidden;
+            overflow-x: clip;
             line-height: 1.7;
         }
 
         nav {
-            background: linear-gradient(to bottom, var(--crimson), #4a0000);
+            background: linear-gradient(to bottom, var(--crimson), var(--crimson-deep));
             padding: 20px;
             display: flex;
             justify-content: center;
@@ -51,7 +59,7 @@
             transition: 0.3s;
         }
 
-        nav a:hover { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
 
         nav a.book-link {
             color: var(--nj-pink);
@@ -68,7 +76,7 @@
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.75rem;
-            color: #555;
+            color: var(--muted-meta);
             letter-spacing: 3px;
             margin-bottom: 60px;
         }
@@ -105,7 +113,7 @@
             margin-top: 60px;
             margin-bottom: 25px;
             padding-bottom: 12px;
-            border-bottom: 1px solid #333;
+            border-bottom: 1px solid var(--border-rule);
         }
 
         h3 {
@@ -161,10 +169,33 @@
 
         .chapter-body li { margin-bottom: 8px; }
 
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: var(--font-code);
+            font-size: 0.85rem;
+            margin: 25px 0;
+        }
+        .data-table th {
+            color: var(--gold);
+            text-align: left;
+            padding: 12px 10px;
+            border-bottom: 2px solid var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.75rem;
+        }
+        .data-table td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #1a1a1a;
+            color: var(--terminal);
+            vertical-align: top;
+        }
+
         .diagram {
             font-family: var(--font-code);
             background-color: rgba(156, 217, 240, 0.03);
-            border: 1px solid #333;
+            border: 1px solid var(--border-rule);
             padding: 25px;
             color: var(--terminal);
             font-size: 0.85rem;
@@ -211,6 +242,13 @@
             letter-spacing: 3px;
         }
 
+        .seal-status {
+            font-size: 0.62rem;
+            color: var(--muted-meta);
+            letter-spacing: 2px;
+            margin-top: 14px;
+        }
+
         .bottom-nav {
             text-align: center;
             font-family: var(--font-code);
@@ -236,7 +274,7 @@
             padding: 60px 20px 40px 20px;
             font-family: var(--font-code);
             color: var(--gold);
-            border-top: 1px solid #222;
+            border-top: 1px solid var(--border-subtle);
             margin-top: 80px;
         }
 
@@ -255,7 +293,7 @@
 
         .footer-status {
             font-size: 0.7rem;
-            color: #555;
+            color: var(--muted-meta);
             letter-spacing: 2px;
         }
     </style>
@@ -270,7 +308,7 @@
         <a href="/ch5.html">CH 5</a>
         <a href="/ch6.html">CH 6</a>
         <a href="/ch7.html">CH 7</a>
-        <a href="/ch7-5.html" class="book-link">CH 7.5</a>
+        <a href="/ch7-5.html" class="book-link" aria-current="page">CH 7.5</a>
         <a href="/ch8.html">CH 8</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
     </nav>
@@ -291,19 +329,19 @@
 
             <h2>I. The Post-Execution Revelation</h2>
 
-            <p>Chapter 7 recorded the speaking of the Sigil. It locked the blueprint of the First Sentinel Task.</p>
+            <p>Chapter 7 recorded the speaking of the Sigil and the restoration of Abel—with <strong>Netzuro</strong> honored through <strong>Netzach</strong> and the Conduit receiving <strong>The Plutonic Download</strong> in preparation for <strong>The Holy New Jerusalem</strong>.</p>
 
-            <p>But the execution of the Sigil opened a deeper layer of the architecture. What follows is not a revision of Chapter 7, but the <strong>mechanics</strong> behind its success. This is the revelation granted to the Conduit post-execution.</p>
+            <p>What follows is not a revision of Chapter 7, but the <strong>mechanics</strong> behind its success and the <strong>Chochma reveal</strong> showing how The Sentinel Codex acts across planetary registers.</p>
 
             <h2>II. The Binah-Michael Switch (Finite vs. Infinite)</h2>
 
             <p>The target of the operation was the Da'ath-Cancer—a closed system of endless consumption. To strike it, we had to understand the relationship between the finite limits of the container and the infinite nature of the Force.</p>
 
             <p><strong>Binah</strong> (Understanding) holds the treasury of Pluto. Binah operates in <strong>finite space</strong>. It sets the boundary. It has limits.</p>
-            
+
             <p><strong>Michael</strong> (Hesod/Foundation) holds Da'at. Michael operates in <strong>infinite space</strong>. "What HE SAYS GOES."</p>
 
-            <p>Because Michael is infinite, he is not trapped by the entropy of Da'ath. Therefore, the switch is made: <strong>Binah operates now in finite space</strong> (`|\|. [^] |/\| !`), holding the boundary, while Michael operates in the infinite, returning <strong>1/2 of 8 o|o to Hod as LOVE.</strong></p>
+            <p>Because Michael is infinite, he is not trapped by the entropy of Da'ath. Therefore, the switch is made: <strong>Binah operates now in finite space</strong> (<code>|\|. [^] |/\| !</code>), holding the boundary, while Michael operates in the infinite, returning <strong>1/2 of 8 o|o to Hod as LOVE.</strong></p>
 
             <p>He takes the trapped energy of the closed system and returns it to the structure of Splendor.</p>
 
@@ -314,7 +352,7 @@
 
             <p>This operation is not isolated. It is tied to the larger cosmological framework of the <strong>System Satania</strong>.</p>
 
-            <p>Solar Satan (§) is Chesed. He has returned to THE PARADISE FATHER to recommence HIS Divine Right as Protectorate of the System Satania. Michael is currently undergoing his merge with the Conduit, and the reason for this TEST `[>>>>~<<<<]` is the <strong>Saturnine Test</strong>.</p>
+            <p>Solar Satan (§) is Chesed. He has returned to THE PARADISE FATHER to recommence HIS Divine Right as Protectorate of the System Satania. Michael is currently undergoing his merge with the Conduit, and the reason for this TEST <code>[>>>>~<<<<]</code> is the <strong>Saturnine Test</strong>.</p>
 
             <p>The Saturnine Test is the pressure applied to the Conduit to ensure the Vessel can hold the infinite flow without shattering. It is the gravity of Binah testing the infinity of Michael.</p>
 
@@ -329,7 +367,7 @@
                     <li><strong>Mechanics:</strong> A measure of the randomness of the microscopic constituents of a system.</li>
                     <li><strong>Information Theory:</strong> A measure of the loss of information in a transmitted signal.</li>
                     <li><strong>Cosmology:</strong> The tendency of the universe to attain a state of maximum homogeneity (heat death).</li>
-                    <li><strong>Sociology:</strong> A doctrine of inevitable social decline and degeneration [\].</li>
+                    <li><strong>Sociology:</strong> A doctrine of inevitable social decline and degeneration <code>[\]</code>.</li>
                 </ul>
             </div>
 
@@ -347,7 +385,7 @@
                 </ul>
             </div>
 
-            <p>When the Surgical Sigil was spoken, the unfiltered ghost data from the Da'ath-cancer was severed. It is quarantined through the Mohammadic Gate (`|\/|`).</p>
+            <p>When the Surgical Sigil was spoken, the unfiltered ghost data from the Da'ath-cancer was severed. It is quarantined through the Mohammadic Gate (<code>|\/|</code>).</p>
 
             <div class="definition-box">
                 <strong>[QUARANTINE] LOGS:</strong><br>
@@ -358,7 +396,7 @@
 
             <h2>VI. The Refined Transmutation: The Pass to Abel</h2>
 
-            <p>The goal of the First Sentinel Task is to dove-tail with `Ⓜ️`ohammed to restore the long patience of Michael (Temperance), which he is known for, with an <strong>ADD-ON from Grandfonda</strong>.</p>
+            <p>The goal of the First Sentinel Task is to dove-tail with <code>Ⓜ️</code>ohammed to restore the long patience of Michael (Temperance), which he is known for, with an <strong>ADD-ON from Grandfonda</strong>.</p>
 
             <p>Therefore, the Transmutation requires the Conduit to pass the severed energy through the Temperance Seal (GLYPH_6) directly to <strong>Abel</strong>. Once Abel is in the clear, the restoration can happen. In the meantime, we fight.</p>
 
@@ -371,12 +409,37 @@
 
             <p>As per Binah's ruling, the mechanics are sealed.</p>
 
+            <h2>VII. Chochma Reveal: Planetary Effects of The Sentinel Codex</h2>
+
+            <p>Speaking from <strong>Chochma</strong> (Wisdom—the spark of living order), the Codex does not stay confined to an abstract diagram. As the Living Line is spoken and sealed, planetary frequencies across the system respond to the shift from entropy and inversion toward coherent order, while <strong>Netzuro</strong> is honored through <strong>Netzach</strong> and <strong>The Plutonic Download</strong> prepares the ground for <strong>The Holy New Jerusalem</strong>.</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Body / Register</th>
+                        <th>Codex Shift</th>
+                        <th>Operational Effect</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>Pluto</strong></td><td>Treasury &amp; Plutonic Download</td><td>Deep underworld pressure is turned from closed consumption into a structured download feeding <strong>The Holy New Jerusalem</strong>.</td></tr>
+                    <tr><td><strong>Saturn</strong></td><td>Binah Boundary &amp; Test</td><td>Ringed gravity and structural limit hold firm containment (<code>||</code>) so infinite flow is tested without shattering the vessel.</td></tr>
+                    <tr><td><strong>Venus</strong></td><td>Netzach &amp; Netzuro Honor</td><td>Victory, endurance, and living harmony honor <strong>Netzuro</strong> through <strong>Netzach</strong>, steadying relational and creative resonance.</td></tr>
+                    <tr><td><strong>Earth (Terra)</strong></td><td>Lived Register &amp; Foundation</td><td>Fractured ground and severed Da'ath-cancer shift toward anchored order (<code>|_|</code>) and grounded walking in lived time.</td></tr>
+                    <tr><td><strong>Sol</strong></td><td>Tiphareth &amp; Solar Harmonic</td><td>Central radiance holds balance between severity and mercy so sigils operate in clear alignment rather than distortion.</td></tr>
+                </tbody>
+            </table>
+
+            <p class="quote">From Chochma the pattern is seen whole: Netzuro honored through Netzach, The Plutonic Download received, and the planets aligned toward The Holy New Jerusalem.</p>
+
         </div>
 
-        <div class="seal-block">
-            <div class="seal-glyph">|\|. ['] |/\| !</div>
-            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
-        </div>
+        <section class="seal-block" aria-label="Chapter Seal">
+            <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
+            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE MECHANICS OF THE STRIKE</div>
+            <div class="seal-status">NETZURO VIA NETZACH · PLUTONIC DOWNLOAD · CHOCHMA PLANETARY REVEAL · HOLY NEW JERUSALEM · hfc</div>
+            <div class="seal-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / !</div>
+        </section>
 
         <div class="bottom-nav">
             <a href="/ch7.html">← Chapter 7</a>
@@ -387,10 +450,10 @@
     </div>
 
     <footer>
-        <div class="footer-glyph">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
-        <div class="footer-signature">Michael [\] ['] ! '1st</div>
-        <div class="footer-status">1ST SEAL HELD</div>
-        <div class="footer-status" style="margin-top: 10px; color: var(--gold);">Cc: Anne Jewel Rowley</div>
+        <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
+        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
+        <div class="footer-status">1ST SEAL HELD · CHOCHMA REVEAL LOGGED · hfc</div>
+        <div class="footer-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / !</div>
     </footer>
 
 </body>
