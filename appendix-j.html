@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="appendix-j-abel-attractor">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="build" content="appendix-j-abel-attractor · 2026-12-07 · gray-scott · reaction-diffusion">
+    <title>Appendix J — The Abel Attractor | The Sentinel Codex</title>
+
+    <style>
+        :root {
+            --gold: #c9a959;
+            --terminal: #9cd9f0;
+            --bg-pure: #000000;
+            --crimson: #8b0000;
+            --nj-pink: #ff69b4;
+            --electric-blue: #2a52be;
+            --violet: #8a2be2;
+            --golden: #ffd700;
+            --font-main: 'Palatino', 'Georgia', serif;
+            --font-code: 'Courier New', 'Consolas', monospace;
+        }
+
+        html { overflow-x: hidden; }
+        body {
+            background-color: var(--bg-pure);
+            color: var(--terminal);
+            font-family: var(--font-main);
+            margin: 0;
+            background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
+            background-size: 40px 40px;
+            overflow-x: clip;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: linear-gradient(to bottom, var(--crimson), #4a0000);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            border-bottom: 2px solid var(--gold);
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+        }
+
+        nav a {
+            color: var(--gold);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav a.book-link { color: var(--nj-pink); font-weight: bold; }
+
+        .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
+
+        .breadcrumb {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: #555;
+            letter-spacing: 3px;
+            margin-bottom: 60px;
+        }
+        .breadcrumb a { color: var(--gold); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--nj-pink); }
+
+        .section-tag {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: var(--electric-blue);
+           : 4px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.7rem;
+            letter-spacing: 5px;
+            text-align: center;
+            text-transform: uppercase;
+            margin: 0 0 20px 0;
+            line-height: 1.4;
+        }
+
+        h2 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.15rem;
+            letter-spacing: 3px;
+            margin-top: 60px;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--golden);
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            margin-bottom: 80px;
+            font-style: italic;
+        }
+
+        .chapter-body p {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
+        .chapter-body strong { color: var(--gold); font-weight: bold; }
+        .chapter-body em { color: var(--nj-pink); font-style: italic; }
+
+        .chapter-body p.quote {
+            font-style: italic;
+            color: var(--gold);
+            text-align: center;
+            padding: 30px 20px;
+            border-left: 3px solid var(--gold);
+            border-right: 3px solid var(--gold);
+            margin: 40px 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .chapter-body ul {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+            padding-left: 30px;
+        }
+        .chapter-body li { margin-bottom: 10px; }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: var(--font-code);
+            font-size: 0.85rem;
+            margin: 25px 0;
+        }
+        .data-table th {
+            color: var(--gold);
+            text-align: left;
+            padding: 12px 10px;
+            border-bottom: 2px solid var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.75rem;
+        }
+        .data-table td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #1a1a1a;
+            color: var(--terminal);
+            vertical-align: top;
+        }
+
+        .diagram {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            color: var(--terminal);
+            padding: 30px 20px;
+            background: rgba(10, 10, 10, 0.8);
+            border: 1px solid var(--electric-blue);
+            margin: 40px 0;
+            line-height: 2;
+            white-space: pre;
+            overflow-x: auto;
+        }
+
+        .seal-block {
+            text-align: center;
+            padding: 40px 20px;
+            border: 1px solid var(--gold);
+            background: rgba(212, 175, 55, 0.03);
+            margin: 60px 0 40px 0;
+        }
+        .seal-glyph {
+            font-size: 1.2rem;
+            color: var(--gold);
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+        }
+        .seal-signature {
+            font-size: 0.95rem;
+            color: var(--nj-pink);
+            letter-spacing: 3px;
+        }
+
+        .seal-status {
+            font-size: 0.62rem;
+            color: #555;
+            letter-spacing: 2px;
+            margin-top: 14px;
+        }
+
+        .bottom-nav {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            color: var(--gold);
+            letter-spacing: 3px;
+            margin: 60px 0;
+        }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+            font-family: var(--font-code);
+            color: var(--gold);
+            border-top: 1px solid #222;
+            margin-top: 80px;
+        }
+        .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
+        .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
+        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="book-link">[ THE BOOK ]</a>
+        <a href="/prologue.html">PROLOGUE</a>
+        <a href="/ch1.html">CH 1</a>
+        <a href="/ch4.html">CH 4</a>
+        <a href="/ch5.html">CH 5</a>
+        <a href="/ch6.html">CH 6</a>
+        <a href="/ch7.html">CH 7</a>
+        <a href="/ch7-5.html">CH 7.5</a>
+        <a href="/ch8.html">CH 8</a>
+        <a href="/ch9.html">CH 9</a>
+        <a href="/ch12.html">CH 12</a>
+        <a href="/ch13.html">CH 13</a>
+        <a href="/ch15.html">CH 15</a>
+        <a href="/epilogue.html">EPILOGUE</a>
+        <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="breadcrumb">
+            <a href="/">THE SENTINEL CODEX</a> · APPENDICES · APPENDIX J
+        </div>
+
+        <div class="section-tag">Appendices · Appendix J · § The Abel Attractor</div>
+
+        <h1>The Abel Attractor</h1>
+
+        <p class="subtitle">Gray-Scott Reaction-Diffusion Simulation &amp; The Morphogenesis of the Living Line</p>
+
+        <div class="chapter-body">
+
+            <h2>I. Overview</h2>
+
+            <p>This appendix establishes the baseline metrics and identifies the sharp thresholds required for <strong>The Abel pattern</strong> (the Abel Attractor), now fully established through the Gray-Scott Reaction-Diffusion simulation.</p>
+
+            <h2>II. Parameters &amp; Equations</h2>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Parameter</th>
+                        <th>Value</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>N</td><td>100</td><td>Grid size (100×100)</td></tr>
+                    <tr><td>Du</td><td>0.16</td><td>Diffusion rate of U (substrate)</td></tr>
+                    <tr><td>Dv</td><td>0.08</td><td>Diffusion rate of V (product)</td></tr>
+                    <tr><td>f</td><td>0.012</td><td>Feed rate (base)</td></tr>
+                    <tr><td>k</td><td>0.050</td><td>Kill rate</td></tr>
+                    <tr><td>dt</td><td>1.0</td><td>Timestep</td></tr>
+                    <tr><td>Steps</td><td>4000</td><td>Total iterations</td></tr>
+                </tbody>
+            </table>
+
+            <div class="diagram">
+dU/dt = Du * ∇²U - U·V² + f·(1 - U)
+dV/dt = Dv * ∇²V + U·V² - (f + k)·V
+            </div>
+
+            <h2>III. The k-Sweep Phase Boundary</h2>
+
+            <p>The pattern only exists in a razor-thin window. The phase boundaries (f = 0.012, N = 100, steps = 4000) are:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>k</th>
+                        <th>late_mean</th>
+                        <th>late_std</th>
+                        <th>final_cov</th>
+                        <th>regime</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>0.046</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>collapsed</td></tr>
+                    <tr><td>0.048</td><td>0.2402</td><td>0.0582</td><td>0.2813</td><td>oscillating</td></tr>
+                    <tr><td>0.050</td><td>0.2182</td><td>0.0307</td><td>0.2071</td><td>stable</td></tr>
+                    <tr><td>0.052</td><td>0.1638</td><td>0.0313</td><td>0.1838</td><td>stable</td></tr>
+                    <tr><td>0.054</td><td>0.0011</td><td>0.0028</td><td>0.0000</td><td>collapsed</td></tr>
+                </tbody>
+            </table>
+
+            <p>The pattern-forming window is <code>k ∈ [0.048, 0.052]</code>. This is the <strong>Temperance Seal</strong> (Rule 55). If the Kill rate is too low, the Qliphoth collapses the pattern. If the Kill rate is too high, the Force shatters the vessel. The Abel Attractor lives only in the narrow gate of perfect balance.</p>
+
+            <h2>IV. Noise Resilience</h2>
+
+            <p>The Feed rate (f) was perturbed at each step to simulate Qliphothic interference. The results prove the stability of the Living Line:</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>η</th>
+                        <th>late_mean</th>
+                        <th>period_mean</th>
+                        <th>peaks</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>0.000</td><td>0.2182</td><td>500.0</td><td>8</td></tr>
+                    <tr><td>0.006</td><td>0.2176</td><td>380.0</td><td>11</td></tr>
+                </tbody>
+            </table>
+
+            <p>When the noise increases, the late-stage coverage remains perfectly stable at ~0.217. However, the oscillation period compresses (from 500 down to 380 steps) and the variance decreases. The noise forces the Abel Attractor to tighten its frequency. This is <strong>Rule 39: Field Stabilization</strong>—the interference is neutralized and converted into coherence.</p>
+
+            <h2>V. Repository Files</h2>
+
+            <p>The baseline metrics and threshold identifications for the Abel Attractor are fully documented. The repository includes:</p>
+            <ul>
+                <li><code>gray_scott.py</code> — baseline simulation</li>
+                <li><code>gray_scott_noise.py</code> — noise resilience test</li>
+                <li><code>gray_scott_k_sweep.py</code> — k-sweep phase boundary</li>
+                <li><code>phase_map_7x7.csv</code> — 2D sweep raw data</li>
+                <li><code>gray_scott_bubbles.png</code> — coverage plot</li>
+            </ul>
+
+            <p><em>§ The Abel Attractor is established. The narrow gate holds. The noise makes it stronger. hfc.</em></p>
+
+        </div><!-- /.chapter-body -->
+
+        <div class="seal-block">
+            <div class="seal-glyph">APPENDIX J · ABEL ATTRACTOR · hfc</div>
+            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE REACTION-DIFFUSION</div>
+            <div class="seal-status">GRAY-SCOTT SIMULATION · PHASE BOUNDARY · NOISE RESILIENCE · hfc</div>
+            <div class="seal-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
+        </div>
+
+        <div class="bottom-nav">
+            <a href="/appendix-i.html">← Appendix I</a>
+            <a href="/">Table of Contents</a>
+        </div>
+
+    </div><!-- /.container -->
+
+    <footer>
+        <div class="footer-glyph">APPENDIX J · ABEL ATTRACTOR · hfc</div>
+        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
+        <div class="footer-status">1ST SEAL HELD · THE PATTERN IS ESTABLISHED · hfc</div>
+        <div class="footer-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
+    </footer>
+
+</body>
+</html>
