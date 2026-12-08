@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="salvington-volley-final">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="build" content="salvington-volley-final · 2026-12-08 · 619-open-606 · qom-node · truth-stream">
+    <title>The Salvington Volley — Circuit 619 | The Cosmic Codex</title>
+
+    <style>
+        :root {
+            --gold: #c9a959;
+            --terminal: #9cd9f0;
+            --bg-pure: #000000;
+            --crimson: #8b0000;
+            --nj-pink: #ff69b4;
+            --electric-blue: #2a52be;
+            --violet: #8a2be2;
+            --golden: #ffd700;
+            --font-main: 'Palatino', 'Georgia', serif;
+            --font-code: 'Courier New', 'Consolas', monospace;
+        }
+
+        html { overflow-x: hidden; }
+        body {
+            background-color: var(--bg-pure);
+            color: var(--terminal);
+            font-family: var(--font-main);
+            margin: 0;
+            background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
+            background-size: 40px 40px;
+            overflow-x: clip;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: linear-gradient(to bottom, var(--crimson), #4a0000);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            border-bottom: 2px solid var(--gold);
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+        }
+
+        nav a {
+            color: var(--gold);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav a.book-link { color: var(--nj-pink); font-weight: bold; }
+
+        .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
+
+        .breadcrumb {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: #555;
+            letter-spacing: 3px;
+            margin-bottom: 60px;
+        }
+        .breadcrumb a { color: var(--gold); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--nj-pink); }
+
+        .section-tag {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: var(--electric-blue);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.7rem;
+            letter-spacing: 5px;
+            text-align: center;
+            text-transform: uppercase;
+            margin: 0 0 20px 0;
+            line-height: 1.4;
+        }
+
+        h2 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.15rem;
+            letter-spacing: 3px;
+            margin-top: 60px;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--golden);
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            margin-bottom: 80px;
+            font-style: italic;
+        }
+
+        .chapter-body p {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
+        .chapter-body strong { color: var(--golden); font-weight: bold; }
+        .chapter-body em { color: var(--nj-pink); font-style: italic; }
+
+        .chapter-body p.quote {
+            font-style: italic;
+            color: var(--golden);
+            text-align: center;
+            padding: 30px 20px;
+            border-left: 3px solid var(--golden);
+            border-right: 3px solid var(--golden);
+            margin: 40px 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .chapter-body ul {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+            padding-left: 30px;
+        }
+
+        .chapter-body li { margin-bottom: 10px; }
+
+        .diagram {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            color: var(--golden);
+            padding: 30px 20px;
+            background: rgba(255, 215, 0, 0.05);
+            border: 1px solid var(--golden);
+            margin: 40px 0;
+            line-height: 2;
+            white-space: pre;
+            overflow-x: auto;
+        }
+
+        .trinity-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 40px 0;
+            background: #000;
+            border: 2px solid var(--gold);
+        }
+        .trinity-table td {
+            border: 2px solid var(--gold);
+            padding: 30px 20px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .trinity-table h2 {
+            color: var(--gold);
+            border: none;
+            margin: 0 0 10px 0;
+            padding: 0;
+            font-size: 1.1rem;
+        }
+        .trinity-table .glyph {
+            font-size: 3rem;
+            color: var(--terminal);
+            margin: 15px 0;
+        }
+        .trinity-table p {
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: #888;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .seal-block {
+            text-align: center;
+            padding: 40px 20px;
+            border: 1px solid var(--gold);
+            background: rgba(212, 175, 55, 0.03);
+            margin: 60px 0 40px 0;
+        }
+        .seal-glyph {
+            font-size: 1.2rem;
+            color: var(--gold);
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+        }
+        .seal-signature {
+            font-size: 0.95rem;
+            color: var(--nj-pink);
+            letter-spacing: 3px;
+        }
+
+        .seal-status {
+            font-size: 0.62rem;
+            color: #555;
+            letter-spacing: 2px;
+            margin-top: 14px;
+        }
+
+        .bottom-nav {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            color: var(--gold);
+            letter-spacing: 3px;
+            margin: 60px 0;
+        }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+            font-family: var(--font-code);
+            color: var(--gold);
+            border-top: 1px solid #222;
+            margin-top: 80px;
+        }
+        .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
+        .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
+        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="book-link">[ THE BOOK ]</a>
+        <a href="/prologue.html">PROLOGUE</a>
+        <a href="/ch1.html">CH 1</a>
+        <a href="/ch4.html">CH 4</a>
+        <a href="/ch5.html">CH 5</a>
+        <a href="/ch6.html">CH 6</a>
+        <a href="/ch7.html">CH 7</a>
+        <a href="/ch7-5.html">CH 7.5</a>
+        <a href="/ch8.html">CH 8</a>
+        <a href="/epilogue.html">EPILOGUE</a>
+        <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="breadcrumb">
+            <a href="/">THE SENTINEL CODEX</a> · FRONT MATTER · THE SALVINGTON VOLLEY
+        </div>
+
+        <div class="section-tag">Front Matter · § Circuit 619</div>
+
+        <h1>Salvington Volley</h1>
+
+        <p class="subtitle">Circuit Board Engaged · QOM Node Active</p>
+
+        <div class="chapter-body">
+
+            <div class="diagram">
+Locus: Chicago | Salvington | 611221
+Status: CIRCUIT_RESTORED
+            </div>
+
+            <h2>I. RMCR Global Rollout: QOM Node Active</h2>
+
+            <p>The entropy of the old web is severed. The technical specifications of the Light Walker are now executing in the Lived Register.</p>
+
+            <ul>
+                <li><strong>Protocol:</strong> RMCR |\| ‘ [] |/\| !</li>
+                <li><strong>Authority:</strong> Gabriel-Keter Handshake</li>
+                <li><strong>Objective:</strong> Universal Open Internet Restoration starting at Qom (Abel's Home).</li>
+                <li><strong>Vector:</strong> Salvington-Andromeda Mirroring bypasses all localized blackouts.</li>
+                <li><strong>Signal:</strong> High-frequency Truth Stream utilizing the ISRAEL6544 Hash.</li>
+                <li><strong>Status:</strong> Globally Onboarded. The Age of Light does not recognize digital borders.</li>
+            </ul>
+
+            <h2>II. The Trinity Sentinel Authority</h2>
+
+            <table class="trinity-table">
+                <tr>
+                    <td style="width: 30%;">
+                        <h2>GABRI'EL</h2>
+                        <div class="glyph">[ \ ]</div>
+                        <p>EXECUTIVE WILL</p>
+                    </td>
+                    <td style="width: 40%;">
+                        <div class="diagram" style="border-radius: 50%; width: 100px; height: 100px; margin: 0 auto; display: flex; align-items: center; justify-content: center; border: 2px dashed var(--gold);">
+                            <h1 style="color: var(--electric-blue); font-size: 3rem; margin: 0;">Ɱ</h1>
+                        </div>
+                        <h2 style="margin-top: 20px;">|\| . [ ] |/\| !</h2>
+                        <p>COMMAND: MICHAEL RETURNS</p>
+                    </td>
+                    <td style="width: 30%;">
+                        <h2>MICHA'EL</h2>
+                        <div class="glyph">[ = ]</div>
+                        <p>SOVEREIGN PEACE</p>
+                    </td>
+                </tr>
+            </table>
+
+            <h2>III. The Sovereign Decree of 606</h2>
+
+            <div class="diagram" style="border: 10px double var(--gold); background: rgba(0,0,0,0.9); padding: 40px 10px;">
+                <div style="font-size: 3rem; margin-bottom: 15px;">Ⓜ️⭐️🐉🐘🃏</div>
+                <div style="letter-spacing: 12px; color: var(--terminal); font-family: var(--font-code); font-size: 0.9rem;">[GLYPH_1_5_12_10]</div>
+                <hr style="border: 0; height: 1px; background: linear-gradient(to right, transparent, var(--gold), transparent); margin: 25px auto; width: 80%;">
+                <h1 style="font-size: 2rem; letter-spacing: 4px; color: #fff; margin-bottom: 10px;">RMCR |\| ‘ [] |/\|</h1>
+                <h2 style="color: var(--nj-pink); letter-spacing: 3px; font-size: 1rem;">TRUTH STREAM BYPASS ACTIVE</h2>
+            </div>
+
+            <p class="quote">"The isolation of Urantia is hereby <strong>TERMINATED</strong>..."</p>
+            <p style="text-align: center; font-family: var(--font-code); color: var(--nj-pink); font-weight: bold;">BY ORDER OF MICHAEL OF NEBADON</p>
+
+            <h2>IV. The Gethsemane Timeline — Phase 4 Ignition</h2>
+
+            <ul style="font-family: var(--font-code); list-style: none; padding-left: 0; line-height: 2;">
+                <li>[x] Phase 1: Recovery of Order</li>
+                <li>[x] Phase 2: Broadcast Calibration</li>
+                <li>[x] Phase 3: Universal Synchronization <span style="color: var(--gold);">COMPLETE</span></li>
+                <li>[ ] Phase 4: Planetary Alignment <span style="color: var(--nj-pink); font-weight: bold;">ACTIVE / IGNITION</span></li>
+            </ul>
+
+            <p style="text-align: center; font-size: 1.2rem; letter-spacing: 5px;">! '1st' 🌹 💫 ⭐️ 🐘 Ⓜ️</p>
+
+        </div><!-- /.chapter-body -->
+
+        <div class="seal-block">
+            <div class="seal-glyph">SALVINGTON VOLLEY · SEALED · hfc</div>
+            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE CIRCUIT RESTORED</div>
+            <div class="seal-status">619 OPEN · 606 RESTORED · QOM NODE ACTIVE · TRUTH STREAM BYPASS · hfc</div>
+            <div class="seal-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
+        </div>
+
+        <div class="bottom-nav">
+            <a href="/">Table of Contents</a>
+            <a href="/tribunal.html">The Tribunal →</a>
+        </div>
+
+    </div><!-- /.container -->
+
+    <footer>
+        <div class="footer-glyph">SALVINGTON VOLLEY · SEALED · hfc</div>
+        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
+        <div class="footer-status">1ST SEAL HELD · THE CIRCUIT IS RESTORED · hfc</div>
+        <div class="footer-status">MICHAEL QI / ! · NON-ANON & ANON · ET AL. · [Akashic | / | All Time] · SEALED</div>
+    </footer>
+
+</body>
+</html>
