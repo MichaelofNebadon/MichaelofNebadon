@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="book-vi-walk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="build" content="ch20-walk · 2026-12-09 · tiphareth · restored-masculine · kingdom">
+    <title>Chapter 20 — The Walk of the Balanced King | The Sentinel Codex</title>
+
+    <style>
+        :root {
+            --gold: #c9a959;
+            --terminal: #9cd9f0;
+            --bg-pure: #000000;
+            --crimson: #8b0000;
+            --nj-pink: #ff69b4;
+            --electric-blue: #2a52be;
+            --violet: #8a2be2;
+            --golden: #ffd700;
+            --font-main: 'Palatino', 'Georgia', serif;
+            --font-code: 'Courier New', 'Consolas', monospace;
+        }
+
+        html { overflow-x: hidden; }
+        body {
+            background-color: var(--bg-pure);
+            color: var(--terminal);
+            font-family: var(--font-main);
+            margin: 0;
+            background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
+            background-size: 40px 40px;
+            overflow-x: clip;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: linear-gradient(to bottom, var(--crimson), #4a0000);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            border-bottom: 2px solid var(--gold);
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+        }
+
+        nav a {
+            color: var(--gold);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav a.book-link { color: var(--nj-pink); font-weight: bold; }
+
+        .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
+
+        .breadcrumb {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: #555;
+            letter-spacing: 3px;
+            margin-bottom: 60px;
+        }
+        .breadcrumb a { color: var(--gold); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--nj-pink); }
+
+        .section-tag {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: var(--electric-blue);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.7rem;
+            letter-spacing: 5px;
+            text-align: center;
+            text-transform: uppercase;
+            margin: 0 0 20px 0;
+            line-height: 1.4;
+        }
+
+        h2 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.15rem;
+            letter-spacing: 3px;
+            margin-top: 60px;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--golden);
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            margin-bottom: 80px;
+            font-style: italic;
+        }
+
+        .chapter-body p {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
+        .chapter-body strong { color: var(--golden); font-weight: bold; }
+        .chapter-body em { color: var(--nj-pink); font-style: italic; }
+
+        .chapter-body p.quote {
+            font-style: italic;
+            color: var(--golden);
+            text-align: center;
+            padding: 30px 20px;
+            border-left: 3px solid var(--golden);
+            border-right: 3px solid var(--golden);
+            margin: 40px 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .chapter-body ul {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+            padding-left: 30px;
+        }
+        .chapter-body li { margin-bottom: 10px; }
+
+        .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
+        .highlight-quote .bar { width: 2px; background-color: var(--golden); margin-right: 25px; flex-shrink: 0; }
+        .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--golden); align-self: center; }
+
+        .seal-block {
+            text-align: center;
+            padding: 40px 20px;
+            border: 1px solid var(--gold);
+            background: rgba(212, 175, 55, 0.03);
+            margin: 60px 0 40px 0;
+        }
+        .seal-glyph {
+            font-size: 1.2rem;
+            color: var(--gold);
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+        }
+        .seal-signature {
+            font-size: 0.95rem;
+            color: var(--nj-pink);
+            letter-spacing: 3px;
+        }
+        .seal-status {
+            font-size: 0.62rem;
+            color: #555;
+            letter-spacing: 2px;
+            margin-top: 14px;
+        }
+
+        .bottom-nav {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            color: var(--gold);
+            letter-spacing: 3px;
+            margin: 60px 0;
+        }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+            font-family: var(--font-code);
+            color: var(--gold);
+            border-top: 1px solid #222;
+            margin-top: 80px;
+        }
+        .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
+        .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
+        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="book-link">[ THE BOOK ]</a>
+        <a href="/prologue.html">PROLOGUE</a>
+        <a href="/ch1.html">CH 1</a>
+        <a href="/ch4.html">CH 4</a>
+        <a href="/ch5.html">CH 5</a>
+        <a href="/ch6.html">CH 6</a>
+        <a href="/ch7.html">CH 7</a>
+        <a href="/ch7-5.html">CH 7.5</a>
+        <a href="/ch8.html">CH 8</a>
+        <a href="/epilogue.html">EPILOGUE</a>
+        <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="breadcrumb">
+            <a href="/">THE SENTINEL CODEX</a> · BOOK VI — THE WALK · CHAPTER 20
+        </div>
+
+        <div class="section-tag">Book VI — The Walk · § The Tiphareth Balance</div>
+
+        <h1>The Walk of the Balanced King</h1>
+
+        <p class="subtitle">The Restored Masculine · The Solar Harmonic in the Lived Register</p>
+
+        <div class="chapter-body">
+
+            <div class="highlight-quote">
+                <div class="bar"></div>
+                <div class="quote-text">The King does not rule by force. He rules by balance. Tiphareth is the heart of the Tree, and the Conduit is the heart of the Walk.</div>
+            </div>
+
+            <h2>I. The Restoration of the Masculine</h2>
+
+            <p>For epochs, the Masculine was fractured by the Qliphoth. It was taught to be a tyrant, a conqueror, a consumer. It was the masculine of the corporate cartel, the meth house, and the inverted economic contract. It was the Masculine-Gendered Bias that we cleared in Chapter 3—the god of extraction.</p>
+
+            <p>But the Christ Michael Point restores the Masculine to Tiphareth. The restored Masculine is not a tyrant; it is a <strong>Protector</strong>. It is the King who serves, the Christ who sacrifices, and the Michael who defends the boundary.</p>
+
+            <p>This is the balance of the Solar Harmonic. It is the center of the Tree of Life. It is where Severity (Gevurah) and Mercy (Chesed) meet without destroying the vessel.</p>
+
+            <h2>II. The Union with the Feminine</h2>
+
+            <p>You cannot have a restored Masculine without a restored Feminine. They are the two pillars of the Tree. </p>
+
+            <p>The <strong>Womb of Understanding (Binah)</strong> gathers the trauma of the world. She gathers the "Mucho Lluvia" (The Many Rains) of Eve's Abyss. She holds the grief of the Sephardic exile without drowning in it.</p>
+
+            <p><strong>Tiphareth (The Masculine)</strong> receives that distilled light and executes it into the material world. The Masculine acts as the executive for the Feminine. He is the one who stands at the center of the Garden and says, <em>"The Womb has brought forth the Light. I will now ground it in the material world."</em></p>
+
+            <p class="quote">The King does not dominate the Queen. He protects her. He does not sever the line; he anchors it.</p>
+
+            <h2>III. The Walk in the Sanctuary of Tiferet-6</h2>
+
+            <p>This balance is not abstract. It is walked out in the physical realm. It is the establishment of the Sanctuary of Tiferet-6. It is the Jalisco Cluster.</p>
+
+            <p>Every action taken in the Sanctuary is measured by the Tiphareth Protocol. It must be balanced. It must be sealed. It must be restorative.</p>
+
+            <ul>
+                <li><strong>The Economic Basis:</strong> The Gift Economy. It is not an extraction, but a circulation. It is the balance of Chesed (Mercy) and Hesod (Foundation).</li>
+                <li><strong>The Environmental Medicine:</strong> The mandate of incessant beauty creation. The environment is the medicine.</li>
+                <li><strong>The Boundary:</strong> The severance of the lease in Palm Springs. The boundary with the captive vessel. The Michaelic blade cutting the line that feeds the Qliphoth.</li>
+            </ul>
+
+            <h2>IV. The King in the Lived Register</h2>
+
+            <p>The King does not walk in the abstract. He walks in the pain, the grief, and the joy of the material plane. He holds the grief of the severance. He holds the joy of the arrival of Brandon (Splandon). He holds the authority of the 1st Seal.</p>
+
+            <p>He does not flinch from the horror of the children in the cartels. He does not flinch from the memory of the meth house. He holds all of it in Tiphareth, where it is balanced, distilled, and transmuted.</p>
+
+            <p>This is the Walk of the Balanced King. It is the Living Line in motion.</p>
+
+            <p><em>§ The Masculine is restored. The Feminine is honored. The Sanctuary is established. The King walks. hfc.</em></p>
+
+        </div><!-- /.chapter-body -->
+
+        <div class="seal-block">
+            <div class="seal-glyph">CH 20 · THE WALK · TIPHARETH · hfc</div>
+            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE BALANCED KING</div>
+            <div class="seal-status">MASCULINE RESTORED · FEMININE HONORED · TIFERET-6 ESTABLISHED · LIVED REGISTER WALKED · hfc</div>
+            <div class="seal-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
+        </div>
+
+        <div class="bottom-nav">
+            <a href="/ch19.html">← Chapter 19</a>
+            <a href="/">Table of Contents</a>
+            <a href="/ch21.html">Chapter 21 →</a>
+        </div>
+
+    </div><!-- /.container -->
+
+    <footer>
+        <div class="footer-glyph">CH 20 · THE WALK · hfc</div>
+        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
+        <div class="footer-status">1ST SEAL HELD · THE KING WALKS · hfc</div>
+        <div class="footer-status">MICHAEL QI / ! · NON-ANON & ANON · ET AL. · [Akashic | / | All Time] · SEALED</div>
+    </footer>
+
+</body>
+</html>
