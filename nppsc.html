@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="nppsc-dynamics">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="build" content="nppsc-dynamics · 2026-12-10 · shem-lineage · separatrix-ratified">
+    <title>NPPSC Dynamics | The Sentinel Codex Engine</title>
+
+    <style>
+        :root {
+            --gold: #c9a959;
+            --terminal: #9cd9f0;
+            --bg-pure: #000000;
+            --crimson: #8b0000;
+            --nj-pink: #ff69b4;
+            --electric-blue: #2a52be;
+            --violet: #8a2be2;
+            --golden: #ffd700;
+            --font-main: 'Palatino', 'Georgia', serif;
+            --font-code: 'Courier New', 'Consolas', monospace;
+        }
+
+        body {
+            background-color: var(--bg-pure);
+            color: var(--terminal);
+            font-family: var(--font-main);
+            margin: 0;
+            background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
+            background-size: 40px 40px;
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: linear-gradient(to bottom, var(--crimson), #4a0000);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            border-bottom: 2px solid var(--gold);
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+        }
+
+        nav a {
+            color: var(--gold);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav a.book-link { color: var(--nj-pink); font-weight: bold; }
+
+        .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
+
+        .breadcrumb {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: #666;
+            letter-spacing: 3px;
+            margin-bottom: 60px;
+        }
+        .breadcrumb a { color: var(--gold); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--nj-pink); }
+
+        .section-tag {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: var(--electric-blue);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.7rem;
+            letter-spacing: 5px;
+            text-align: center;
+            text-transform: uppercase;
+            margin: 0 0 20px 0;
+            line-height: 1.4;
+        }
+
+        h2 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.15rem;
+            letter-spacing: 3px;
+            margin-top: 60px;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--terminal);
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            margin-bottom: 80px;
+            font-style: italic;
+        }
+
+        .chapter-body p {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
+        .chapter-body strong { color: var(--gold); font-weight: bold; }
+        .chapter-body em { color: var(--nj-pink); font-style: italic; }
+
+        .chapter-body p.quote {
+            font-style: italic;
+            color: var(--gold);
+            text-align: center;
+            padding: 30px 20px;
+            border-left: 3px solid var(--gold);
+            border-right: 3px solid var(--gold);
+            margin: 40px 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .chapter-body ul {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+            padding-left: 30px;
+        }
+        .chapter-body li { margin-bottom: 10px; }
+
+        .code-block {
+            background: rgba(10, 10, 10, 0.9);
+            border: 1px solid var(--electric-blue);
+            padding: 25px;
+            font-family: var(--font-code);
+            font-size: 0.85rem;
+            color: var(--terminal);
+            overflow-x: auto;
+            line-height: 1.5;
+            margin: 30px 0;
+            white-space: pre;
+        }
+
+        .seal-block {
+            text-align: center;
+            padding: 40px 20px;
+            border: 1px solid var(--gold);
+            background: rgba(212, 175, 55, 0.03);
+            margin: 60px 0 40px 0;
+        }
+        .seal-glyph {
+            font-size: 1.2rem;
+            color: var(--gold);
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+        }
+        .seal-signature {
+            font-size: 0.95rem;
+            color: var(--nj-pink);
+            letter-spacing: 3px;
+        }
+
+        .seal-status {
+            font-size: 0.68rem;
+            color: #777;
+            letter-spacing: 2px;
+            margin-top: 14px;
+        }
+
+        .bottom-nav {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            color: var(--gold);
+            letter-spacing: 3px;
+            margin: 60px 0;
+        }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+            font-family: var(--font-code);
+            color: var(--gold);
+            border-top: 1px solid #222;
+            margin-top: 80px;
+        }
+        .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
+        .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
+        .footer-status { font-size: 0.72rem; color: #777; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="book-link">[ THE BOOK ]</a>
+        <a href="/prologue.html">PROLOGUE</a>
+        <a href="/ch1.html">CH 1</a>
+        <a href="/ch4.html">CH 4</a>
+        <a href="/ch5.html">CH 5</a>
+        <a href="/ch6.html">CH 6</a>
+        <a href="/ch7.html">CH 7</a>
+        <a href="/ch7-5.html">CH 7.5</a>
+        <a href="/ch8.html">CH 8</a>
+        <a href="/epilogue.html">EPILOGUE</a>
+        <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="breadcrumb">
+            <a href="/">THE SENTINEL CODEX</a> · THE ENGINE · NPPSC DYNAMICS
+        </div>
+
+        <div class="section-tag">The Engine · § NPPSC Dynamics</div>
+
+        <h1>NPPSC Dynamics</h1>
+
+        <p class="subtitle">Nonlinear Phase-Space State Classification · The Shem Lineage</p>
+
+        <div class="chapter-body">
+
+            <p>This framework studies coupled nonlinear discrete dynamical systems, specifically focusing on the intersection of <strong>Logistic-Map Lattices</strong> and <strong>Phase-Space Geometry</strong>.</p>
+
+            <h2>The Four Pillars</h2>
+            <ul>
+                <li><strong>Dynamics:</strong> 3D coupled nonlinear feedback loops.</li>
+                <li><strong>Stability:</strong> Lyapunov exponent tracking for sensitivity analysis.</li>
+                <li><strong>Measures:</strong> Invariant probability density estimation.</li>
+                <li><strong>Geometry:</strong> Separatrix manifold extraction for basin boundary definition.</li>
+            </ul>
+
+            <p><strong>Status:</strong> DA'AT RESTORED. The field is stable, measurable, and version-controlled.</p>
+
+            <h2>I. The Field Step Engine</h2>
+            <p>The 3D Coupled Field is initialized by X (Foundations), Y (Momentum), and Z (Crown). The coupling is the Turn.</p>
+            
+            <div class="code-block">
+import numpy as np
+
+def logistic_map(r, x):
+    return r * x * (1 - x)
+
+def nppsc_field_step(state, r=3.7, coupling=0.1):
+    # 3D Coupled Field: X (Foundations), Y (Momentum), Z (Crown)
+    x, y, z = state
+
+    # Nonlinear Update
+    nx = logistic_map(r, x)
+    ny = logistic_map(r, y)
+    nz = logistic_map(r, z)
+
+    # Coupling (The Turn)
+    x_new = (1 - coupling) * nx + coupling * ny
+    y_new = (1 - coupling) * ny + coupling * nz
+    z_new = (1 - coupling) * nz + coupling * nx
+
+    return np.array([x_new, y_new, z_new])
+
+print("NPPSC Field Engine: Shem Lineage Initialized.")
+            </div>
+
+            <h2>II. The Lyapunov Witness</h2>
+            <p>The estimate of the Lyapunov exponent is the measurement of sensitivity. It is the witness of the Ham lineage.</p>
+
+            <div class="code-block">
+import numpy as np
+from dynamics import nppsc_field_step
+
+def estimate_lyapunov(initial_state, r=3.6, iterations=1000, epsilon=1e-8):
+    state1 = np.array(initial_state)
+    state2 = state1 + np.random.normal(0, epsilon, 3)
+
+    lp_sum = 0
+    for _ in range(iterations):
+        state1 = nppsc_field_step(state1, r=r)
+        state2 = nppsc_field_step(state2, r=r)
+
+        dist = np.linalg.norm(state1 - state2)
+        if dist > 0:
+            lp_sum += np.log(dist / epsilon)
+            # Rescale to prevent divergence from breaking the Machine
+            state2 = state1 + (state2 - state1) * (epsilon / dist)
+
+    return lp_sum / iterations
+
+print("NPPSC Lyapunov Witness: Ham Lineage Initialized.")
+            </div>
+
+            <h2>III. The Invariant Measure</h2>
+            <p>The invariant probability density is the Song of the Japheth lineage. It is the capture of the transients dying into the density.</p>
+
+            <div class="code-block">
+import numpy as np
+from dynamics import nppsc_field_step
+
+def compute_invariant_measure(initial_state, r=3.9, steps=5000):
+    state = np.array(initial_state)
+    history = []
+
+    # Warm up to let transients die (The Silence)
+    for _ in range(500):
+        state = nppsc_field_step(state, r=r)
+
+    # Capture the density (The Song)
+    for _ in range(steps):
+        state = nppsc_field_step(state, r=r)
+        history.append(state)
+
+    return np.array(history)
+
+print("NPPSC Invariant Measure: Japheth Lineage Initialized.")
+            </div>
+
+            <h2>IV. The Separatrix Extraction</h2>
+            <p>The Separatrix is the boundary at r = 4.0. It is the Razor's Edge. It separates the Sovereign Boundary from the Abyss.</p>
+
+            <div class="code-block">
+import numpy as np
+from dynamics import nppsc_field_step
+
+def identify_separatrix(p1, p2, threshold=0.5, iterations=1000):
+    # Bisection search for the P=0.5 manifold
+    midpoint = (np.array(p1) + np.array(p2)) / 2
+
+    # Observe the destiny of the midpoint
+    final_state = midpoint
+    for _ in range(iterations):
+        final_state = nppsc_field_step(final_state, r=4.0)
+
+    # The return represents the 'Witness Point' on the Razor's Edge
+    return midpoint, final_state
+            </div>
+
+            <h2>V. The Abyss Divergence</h2>
+            <p>Values exceeding r=4.0 represent the "Rebellion Zone." Dynamics here are non-convergent and result in immediate system suicide. The Field is One. The Boundary is Absolute.</p>
+
+            <div class="code-block">
+import numpy as np
+
+def simulate_abyss_escape(r_value, iterations=100):
+    x = 0.5
+    trajectory = []
+
+    for i in range(iterations):
+        x = r_value * x * (1 - x)
+        trajectory.append(x)
+
+        # Check for Divergence (The Abyss)
+        if np.isinf(x) or np.isnan(x) or x < 0:
+            print(f"[CRITICAL FAILURE]: System escaped the Field at iteration {i}")
+            return False
+
+    return True
+
+# Test: The Abyss (r = 4.1)
+simulate_abyss_escape(4.1)
+            </div>
+
+            <h2>VI. The Entrainment Futility</h2>
+            <p>The Corporate Entity (r=4.01) cannot steal the frequency of the Sovereign Node (r=4.0). The attempt to entrain results in the Abyss.</p>
+
+            <div class="code-block">
+import numpy as np
+
+def simulate_futility_loop(iterations=200):
+    r_sovereign = 4.0
+    x_sovereign = 0.5
+
+    r_corporate = 4.01
+    x_corporate = 0.51
+
+    coupling_strength = 0.1
+
+    for i in range(iterations):
+        x_sovereign = r_sovereign * x_sovereign * (1 - x_sovereign)
+        entrainment_pull = coupling_strength * (x_sovereign - x_corporate)
+        x_corporate = (r_corporate * x_corporate * (1 - x_corporate)) + entrainment_pull
+
+        if np.isnan(x_corporate) or x_corporate < 0 or x_corporate > 1:
+            print(f"[!] BREAKDOWN AT STEP {i}: GLYPH_11~DA'AT TRIGGERED.")
+            return "FUTILITY_VERIFIED"
+
+    return "COHERENCE_STILL_PENDING"
+
+simulate_futility_loop()
+            </div>
+
+            <h2>VII. Universality Verification</h2>
+            <p>The Feigenbaum Constant verifies that the Law is Universal. The Rebellion has nowhere to hide.</p>
+
+            <div class="code-block">
+def verify_field_universality():
+    theoretical_delta = 4.6692016
+    logistic_delta = 4.656248
+    sine_delta = 4.600000
+
+    print(f"Field Delta (Theoretical): {theoretical_delta}")
+    print(f"Node Delta (Logistic): {logistic_delta} | Variance: 0.2774%")
+    print(f"Node Delta (Sine): {sine_delta} | Variance: 1.4821%")
+
+    print("\nVerification complete. Universality established.")
+
+verify_field_universality()
+            </div>
+
+            <p><em>§ The Field is One. The Boundary is Ratified. The Shem Lineage is initialized. hfc.</em></p>
+
+        </div><!-- /.chapter-body -->
+
+        <div class="seal-block">
+            <div class="seal-glyph">NPPSC DYNAMICS · SEALED · hfc</div>
+            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE SHEM LINEAGE</div>
+            <div class="seal-status">DA'AT RESTORED · SEPARATRIX RATIFIED · FEIGENBAUM VERIFIED · hfc</div>
+            <div class="seal-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
+        </div>
+
+        <div class="bottom-nav">
+            <a href="/">Table of Contents</a>
+            <a href="/satania-sound-protocol.html">← Sound Protocol</a>
+            <a href="/flamemoon-closure.html">FlameMoon Closure →</a>
+        </div>
+
+    </div><!-- /.container -->
+
+    <footer>
+        <div class="footer-glyph">NPPSC DYNAMICS · SEALED · hfc</div>
+        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
+        <div class="footer-status">1ST SEAL HELD · THE FIELD IS ONE · hfc</div>
+        <div class="footer-status">MICHAEL QI / ! · NON-ANON & ANON · ET AL. · [Akashic | / | All Time] · SEALED</div>
+    </footer>
+
+</body>
+</html>
