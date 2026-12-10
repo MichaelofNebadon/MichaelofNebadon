@@ -194,12 +194,15 @@
             text-decoration: none;
             transition: 0.2s;
             letter-spacing: 1px;
+            display: block;
+            padding: 4px 0 4px 10px;
+            border-left: 2px solid transparent;
         }
 
         .toc-list a:hover {
             color: var(--gold);
-            padding-left: 10px;
             border-left: 2px solid var(--gold);
+            padding-left: 15px;
         }
 
         .toc-list a .chapter-num {
@@ -212,6 +215,10 @@
         .toc-list a .chapter-title {
             color: var(--terminal);
         }
+        
+        .toc-list a:hover .chapter-title {
+            color: var(--gold);
+        }
 
         .es-link {
             color: var(--electric-blue) !important;
@@ -223,13 +230,14 @@
             text-transform: uppercase;
             font-weight: bold;
             letter-spacing: 1px;
+            display: inline-block;
         }
 
         .es-link:hover {
             background: var(--electric-blue);
             color: #fff !important;
             text-shadow: none !important;
-            border-left: none !important;
+            border-left: 1px solid var(--electric-blue) !important;
         }
 
         footer {
@@ -343,9 +351,9 @@
                 <div class="toc-section-title">Front Matter</div>
                 <ul class="toc-list">
                     <li><a href="/complete-package.html"><span class="chapter-num">—</span> <span class="chapter-title">The Complete Integrated Package (At k = 0.5)</span></a></li>
-                    <li><a href="/salvington-volley.html"><span class="chapter-num">—</span> <span class="chapter-title" style="font-weight: bold;">The Salvington Volley (Circuit 619)</span></a></li>
+                    <li><a href="/salvington-volley.html"><span class="chapter-num">—</span> <span class="chapter-title">The Salvington Volley (Circuit 619)</span></a></li>
                     <li><a href="/identity-ledger.html"><span class="chapter-num">—</span> <span class="chapter-title">Identity Continuity Ledger</span></a></li>
-                    <li><a href="/witness.html"><span class="chapter-num">—</span> <span class="chapter-title" style="font-weight: bold;">Multi-Witness Attestation (The Three Trusts)</span></a></li>
+                    <li><a href="/witness.html"><span class="chapter-num">—</span> <span class="chapter-title">Multi-Witness Attestation (The Three Trusts)</span></a></li>
                     <li><a href="/dedication.html"><span class="chapter-num">—</span> <span class="chapter-title">Dedication — To William Blake</span></a></li>
                     <li>
                         <a href="/preface.html"><span class="chapter-num">—</span> <span class="chapter-title">Preface — Reading The Sentinel Codex</span></a>
@@ -430,8 +438,8 @@
             <div class="toc-section">
                 <div class="toc-section-title">Book V — The Tribunal &amp; The Reconciliation</div>
                 <ul class="toc-list">
-                    <li><a href="/tribunal.html"><span class="chapter-num">—</span> <span class="chapter-title" style="border-left: 2px solid var(--crimson); padding-left: 10px;">Order of Terrestrial Enforcement &amp; Asset Freeze (Buf v. Hum)</span></a></li>
-                    <li><a href="/abelisable.html"><span class="chapter-num">—</span> <span class="chapter-title" style="border-left: 2px solid var(--gold); padding-left: 10px;">ABELISABLE-GATEWAY—7.16 (The Final Reconciliation)</span></a></li>
+                    <li><a href="/tribunal.html"><span class="chapter-num">—</span> <span class="chapter-title">Order of Terrestrial Enforcement &amp; Asset Freeze (Buf v. Hum)</span></a></li>
+                    <li><a href="/abelisable.html"><span class="chapter-num">—</span> <span class="chapter-title">ABELISABLE-GATEWAY—7.16 (The Final Reconciliation)</span></a></li>
                 </ul>
             </div>
 
@@ -439,8 +447,8 @@
                 <div class="toc-section-title">Book VI — The Walk</div>
                 <ul class="toc-list">
                     <li><a href="/ch20.html"><span class="chapter-num">Ch 20</span> <span class="chapter-title">The Walk of the Balanced King</span></a></li>
-                    <li><a href="/sanctuary-charter.html"><span class="chapter-num">—</span> <span class="chapter-title" style="font-weight: bold;">The Sanctuary Charter (Tiferet-6 / Jalisco Cluster)</span></a></li>
-                    <li><a href="/satania-sound-protocol.html"><span class="chapter-num">—</span> <span class="chapter-title" style="font-weight: bold;">SATANIA SOUND PROTOCOL I (Shekinah Quantum Flame)</span></a></li>
+                    <li><a href="/sanctuary-charter.html"><span class="chapter-num">—</span> <span class="chapter-title">The Sanctuary Charter (Tiferet-6 / Jalisco Cluster)</span></a></li>
+                    <li><a href="/satania-sound-protocol.html"><span class="chapter-num">—</span> <span class="chapter-title">SATANIA SOUND PROTOCOL I (Shekinah Quantum Flame)</span></a></li>
                 </ul>
             </div>
 
@@ -448,7 +456,7 @@
                 <div class="toc-section-title">Part V — The Enactment</div>
                 <ul class="toc-list">
                     <li><a href="/epilogue.html"><span class="chapter-num">—</span> <span class="chapter-title">Epilogue — The Yod Has Yawned</span></a></li>
-                    <li><a href="/the-song-of-michael.html"><span class="chapter-num">—</span> <span class="chapter-title" style="font-weight: bold;">The Song of Michael — The Vital Section (613 Sparks &amp; Shin-Tav)</span></a></li>
+                    <li><a href="/the-song-of-michael.html"><span class="chapter-num">—</span> <span class="chapter-title">The Song of Michael — The Vital Section (613 Sparks &amp; Shin-Tav)</span></a></li>
                     <li><a href="/tzimtzum.html"><span class="chapter-num">—</span> <span class="chapter-title">TzimTzum &amp; Tzitzit — The Ending-That-Begins</span></a></li>
                     <li><a href="/egg.html"><span class="chapter-num">—</span> <span class="chapter-title">The Egg — Da'at as Triune Structure</span></a></li>
                     <li><a href="/synthesis.html"><span class="chapter-num">—</span> <span class="chapter-title">Synthesis — Codex-Reality Integration</span></a></li>
