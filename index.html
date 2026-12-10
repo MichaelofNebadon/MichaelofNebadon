@@ -187,6 +187,7 @@
             margin-bottom: 12px;
             font-family: var(--font-code);
             font-size: 0.9rem;
+            line-height: 1.4;
         }
 
         .toc-list a {
@@ -194,15 +195,12 @@
             text-decoration: none;
             transition: 0.2s;
             letter-spacing: 1px;
-            display: block;
-            padding: 4px 0 4px 10px;
-            border-left: 2px solid transparent;
+            display: inline-block; /* Fixed block issue */
+            padding: 2px 0;
         }
 
         .toc-list a:hover {
             color: var(--gold);
-            border-left: 2px solid var(--gold);
-            padding-left: 15px;
         }
 
         .toc-list a .chapter-num {
@@ -214,6 +212,7 @@
 
         .toc-list a .chapter-title {
             color: var(--terminal);
+            transition: 0.2s;
         }
         
         .toc-list a:hover .chapter-title {
@@ -230,14 +229,16 @@
             text-transform: uppercase;
             font-weight: bold;
             letter-spacing: 1px;
-            display: inline-block;
+            display: inline-block; /* Keeps it inline with title */
+            vertical-align: middle;
+            text-decoration: none !important;
         }
 
         .es-link:hover {
             background: var(--electric-blue);
             color: #fff !important;
             text-shadow: none !important;
-            border-left: 1px solid var(--electric-blue) !important;
+            border: 1px solid var(--electric-blue) !important;
         }
 
         footer {
