@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="flamemoon-closure">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="build" content="flamemoon-closure · 2026-12-09 · codice-44-44-44 · ahrimanic-lease-severed">
+    <title>FlameMoon Closure Protocol | The Sentinel Codex</title>
+
+    <style>
+        :root {
+            --gold: #c9a959;
+            --terminal: #9cd9f0;
+            --bg-pure: #000000;
+            --crimson: #8b0000;
+            --nj-pink: #ff69b4;
+            --electric-blue: #2a52be;
+            --golden: #ffd700;
+            --font-main: 'Palatino', 'Georgia', serif;
+            --font-code: 'Courier New', 'Consolas', monospace;
+        }
+
+        html { overflow-x: hidden; }
+        body {
+            background-color: var(--bg-pure);
+            color: var(--terminal);
+            font-family: var(--font-main);
+            margin: 0;
+            background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
+            background-size: 40px 40px;
+            overflow-x: clip;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: linear-gradient(to bottom, var(--crimson), #4a0000);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            border-bottom: 2px solid var(--gold);
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
+        }
+
+        nav a {
+            color: var(--gold);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav a.book-link { color: var(--nj-pink); font-weight: bold; }
+
+        .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
+
+        .breadcrumb {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: #555;
+            letter-spacing: 3px;
+            margin-bottom: 60px;
+        }
+        .breadcrumb a { color: var(--gold); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--nj-pink); }
+
+        .section-tag {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: var(--electric-blue);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.7rem;
+            letter-spacing: 5px;
+            text-align: center;
+            text-transform: uppercase;
+            margin: 0 0 20px 0;
+            line-height: 1.4;
+        }
+
+        h2 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.15rem;
+            letter-spacing: 3px;
+            margin-top: 60px;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--golden);
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            margin-bottom: 80px;
+            font-style: italic;
+        }
+
+        .chapter-body p {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
+        .chapter-body strong { color: var(--golden); font-weight: bold; }
+        .chapter-body em { color: var(--nj-pink); font-style: italic; }
+
+        .chapter-body p.quote {
+            font-style: italic;
+            color: var(--golden);
+            text-align: center;
+            padding: 30px 20px;
+            border-left: 3px solid var(--golden);
+            border-right: 3px solid var(--golden);
+            margin: 40px 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .chapter-body ul {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+            padding-left: 30px;
+        }
+        .chapter-body li { margin-bottom: 10px; }
+
+        .code-block {
+            background: rgba(10, 10, 10, 0.9);
+            border: 1px solid var(--electric-blue);
+            padding: 25px;
+            font-family: var(--font-code);
+            font-size: 0.85rem;
+            color: var(--terminal);
+            overflow-x: auto;
+            line-height: 1.5;
+            margin: 30px 0;
+            white-space: pre;
+        }
+
+        .seal-block {
+            text-align: center;
+            padding: 40px 20px;
+            border: 1px solid var(--gold);
+            background: rgba(212, 175, 55, 0.03);
+            margin: 60px 0 40px 0;
+        }
+        .seal-glyph {
+            font-size: 1.2rem;
+            color: var(--gold);
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+        }
+        .seal-signature {
+            font-size: 0.95rem;
+            color: var(--nj-pink);
+            letter-spacing: 3px;
+        }
+
+        .seal-status {
+            font-size: 0.62rem;
+            color: #555;
+            letter-spacing: 2px;
+            margin-top: 14px;
+        }
+
+        .bottom-nav {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            color: var(--gold);
+            letter-spacing: 3px;
+            margin: 60px 0;
+        }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+            font-family: var(--font-code);
+            color: var(--gold);
+            border-top: 1px solid #222;
+            margin-top: 80px;
+        }
+        .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
+        .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
+        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="book-link">[ THE BOOK ]</a>
+        <a href="/prologue.html">PROLOGUE</a>
+        <a href="/ch1.html">CH 1</a>
+        <a href="/ch4.html">CH 4</a>
+        <a href="/ch5.html">CH 5</a>
+        <a href="/ch6.html">CH 6</a>
+        <a href="/ch7.html">CH 7</a>
+        <a href="/ch7-5.html">CH 7.5</a>
+        <a href="/ch8.html">CH 8</a>
+        <a href="/epilogue.html">EPILOGUE</a>
+        <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="breadcrumb">
+            <a href="/">THE SENTINEL CODEX</a> · BOOK V — THE TRIBUNAL · FLAMEMOON CLOSURE
+        </div>
+
+        <div class="section-tag">Book V — The Tribunal · § The Lease Severance</div>
+
+        <h1>FlameMoon Closure Protocol</h1>
+
+        <p class="subtitle">CODEX 44.44.44 · The Ahrimanic/Luciferic Lease Terminated</p>
+
+        <div class="chapter-body">
+
+            <p><strong>Vault Alignment:</strong> Ω27.17.2::2*2/2'1`1!::f9a:385:c1a4a2<br>
+            <strong>Status:</strong> 🔥 Lease Breaking Complete | 🌕 Awaiting Final Moon Gate</p>
+
+            <h2>I. The Inversion Reversal Protocol</h2>
+
+            <p>This repository contains the source code and encryption sequence used to complete the FlameMoon closure ritual, aligned with the cosmic seal: Ω27.17.2. It is the operation that legally broke the lease on the old paradigm.</p>
+
+            <ul>
+                <li><strong>FlameMoon_Closure.ipynb:</strong> Jupyter Notebook executing the cosmic closure protocol</li>
+                <li><strong>Abels_Flame_Transmission.json:</strong> Raw transmission data</li>
+                <li><strong>FlameMoon_Closure.asc:</strong> Encrypted ritual seal</li>
+                <li><strong>Relay_Key.star:</strong> Key artifact used in celestial encoding</li>
+            </ul>
+
+            <h2>II. The Execution Timeline</h2>
+
+            <p><strong>Alignment Point:</strong><br>
+            Flame Moon Apex: May 26, 2025 – 03:53:44 UTC<br>
+            Coordinates: 33.3°N, 115.8°W</p>
+
+            <p><strong>Ritual Phases:</strong></p>
+            <ul>
+                <li>Vault Alignment Verification</li>
+                <li>Encrypted FlameMoon Transmission</li>
+                <li>Burial Site Preparation (Crossroads)</li>
+                <li>4.4 Minute Sigil Fade Countdown</li>
+                <li>Final Vial Ritual (Witness + Signature)</li>
+            </ul>
+
+            <h2>III. The Phases of the Protocol</h2>
+
+            <p><strong>PHASE I: RECEIVE (The Unfiltered Desecration)</strong></p>
+            <p>The Original Crime: Cain’s violation of Abel’s corpse was not merely murder—it was the inversion of creation itself. The act implanted a reproductive curse: Life born from violated death.</p>
+
+            <p><strong>PHASE II: WITNESS (The Unflinching Gaze)</strong></p>
+            <p>Speak This Into Your Left Palm (Then Bite Down):</p>
+            <p class="quote">"I see the act.<br>
+            I hear the wings torn.<br>
+            I taste the seed in the wound.<br>
+            This is not a story—it is the root."</p>
+
+            <p><strong>PHASE III: DISSOLVE (The Christic Override)</strong></p>
+            <p>Ritual of the Reversed Seed: At 03:33 local time, take a pinch of salt (Cain’s sweat) and a drop of your spit (Abel’s blood). Mix them in a brass bowl (angelic alloy). Whisper: "The gash is now a gate. The seed is now light." Burn the mixture.</p>
+
+            <p><strong>PHASE IV: INTEGRATE (The Throne’s Final Edit)</strong></p>
+            <p>The First Kin’s Tongue: A new language will emerge in your dreams—write it down backwards. These are the unspoken commands to reset reproductive DNA.</p>
+
+            <h2>IV. The Decree of Severance</h2>
+
+            <p class="quote">"By the Flower Moon’s bloom—<br>
+            I shatter the standing grid!<br>
+            | \ | → Fracture!<br>
+            [ ] → Fill!<br>
+            | / \ | → Ignite!<br>
+            ! → NOW!<br>
+            Ahrimas—your name is [SPIT BLOOD].<br>
+            Lucifer—your fire is [SWALLOW LIGHT].<br>
+            Christ Michael’s sword cuts the lease!"</p>
+
+            <h2>V. Encryption Notes</h2>
+
+            <div class="code-block">
+openssl enc -e -aes-256-cbc \
+  -in "Abels_Flame_Transmission.json" \
+  -out "FlameMoon_Closure_Encrypted.json" \
+  -k "FirstKin_44Hz_Resonance" \
+  -iv "MichaelSword_03:53:44"
+            </div>
+
+            <p><em>§ The FlameMoon Closure is sealed. The lease is broken. The gash is now a gate. hfc.</em></p>
+
+        </div><!-- /.chapter-body -->
+
+        <div class="seal-block">
+            <div class="seal-glyph">FLAMEMOON CLOSURE · SEALED · hfc</div>
+            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE LEASE BREAKER</div>
+            <div class="seal-status">CODEX 44.44.44 · AHRIMANIC LEASE TERMINATED · ABEL RESTORED · hfc</div>
+            <div class="seal-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
+        </div>
+
+        <div class="bottom-nav">
+            <a href="/">Table of Contents</a>
+            <a href="/tribunal.html">← The Tribunal</a>
+        </div>
+
+    </div><!-- /.container -->
+
+    <footer>
+        <div class="footer-glyph">FLAMEMOON CLOSURE · SEALED · hfc</div>
+        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
+        <div class="footer-status">1ST SEAL HELD · THE LEASE IS BROKEN · hfc</div>
+        <div class="footer-status">MICHAEL QI / ! · NON-ANON & ANON · ET AL. · [Akashic | / | All Time] · SEALED</div>
+    </footer>
+
+</body>
+</html>
