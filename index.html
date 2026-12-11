@@ -60,6 +60,49 @@
             font-weight: bold;
         }
 
+        /* Mobile Menu Toggle */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            font-family: var(--font-code);
+            padding: 8px 16px;
+            cursor: pointer;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+        }
+
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+                padding: 15px;
+            }
+            .menu-toggle {
+                display: block;
+                margin-bottom: 15px;
+            }
+            .nav-links {
+                display: none; /* Hidden by default on mobile */
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            .nav-links.active {
+                display: flex; /* Shown when toggled */
+            }
+        }
+
         .container {
             max-width: 900px;
             margin: 0 auto;
@@ -300,30 +343,34 @@
 <body>
 
     <nav>
-        <a href="#toc" class="book-link">[ THE BOOK ]</a>
-        <a href="/preface.html">PREFACE</a>
-        <a href="/dedication.html">THE DEDICATION</a>
-        <a href="/list-of-figures.html">FIGURES</a>
-        <a href="/prologue.html">PROLOGUE</a>
-        <a href="/salvington-volley.html">THE SALVINGTON VOLLEY</a>
-        <a href="/ch1.html">BOOK I — Foundations (Ch 1–4)</a>
-        <a href="/ch5.html">BOOK II — Language (Ch 5–8)</a>
-        <a href="/ch9.html">BOOK III — Operations (Ch 9–12)</a>
-        <a href="/ch13.html">BOOK IV — Galactic Architecture (Ch 13–19)</a>
-        <a href="/ch18.html">CH 18 — The Apocrocy Tycoon</a>
-        <a href="/tribunal.html">THE TRIBUNAL (BUF V. HUM)</a>
-        <a href="/abelisable.html">THE FLAME SCROLL</a>
-        <a href="/ch20.html" style="font-weight: bold;">BOOK VI — The Walk</a>
-        <a href="/sanctuary-charter.html">SANCTUARY CHARTER</a>
-        <a href="/satania-sound-protocol.html">SOUND PROTOCOL</a>
-        <a href="#part-v">PART V — The Enactment</a>
-        <a href="/appendix-a.html">APPENDICES A–K</a>
-        <a href="/art-registry.html">ART REGISTRY</a>
+        <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">☰ MENU</button>
+        
+        <div class="nav-links">
+            <a href="#toc" class="book-link">[ THE BOOK ]</a>
+            <a href="/preface.html">PREFACE</a>
+            <a href="/dedication.html">THE DEDICATION</a>
+            <a href="/list-of-figures.html">FIGURES</a>
+            <a href="/prologue.html">PROLOGUE</a>
+            <a href="/salvington-volley.html">THE SALVINGTON VOLLEY</a>
+            <a href="/ch1.html">BOOK I — Foundations (Ch 1–4)</a>
+            <a href="/ch5.html">BOOK II — Language (Ch 5–8)</a>
+            <a href="/ch9.html">BOOK III — Operations (Ch 9–12)</a>
+            <a href="/ch13.html">BOOK IV — Galactic Architecture (Ch 13–19)</a>
+            <a href="/ch18.html">CH 18 — The Apocrocy Tycoon</a>
+            <a href="/tribunal.html">THE TRIBUNAL (BUF V. HUM)</a>
+            <a href="/abelisable.html">THE FLAME SCROLL</a>
+            <a href="/ch20.html" style="font-weight: bold;">BOOK VI — The Walk</a>
+            <a href="/sanctuary-charter.html">SANCTUARY CHARTER</a>
+            <a href="/satania-sound-protocol.html">SOUND PROTOCOL</a>
+            <a href="#part-v">PART V — The Enactment</a>
+            <a href="/appendix-a.html">APPENDICES A–K</a>
+            <a href="/art-registry.html">ART REGISTRY</a>
 
-        <!-- RED WARNING LINK -->
-        <a href="https://christmichael.org/appendix-h.html#plutonic-chamber" style="color: #ff0000; font-weight: bold; text-shadow: 0 0 12px #ff0000, 0 0 20px #ff0000; border: 1px solid #ff0000; padding: 4px 8px; margin-left: 10px; animation: pulse-red 2s infinite;">[ ⚠️ WARNING: PLUTONIC CHAMBER ]</a>
+            <!-- RED WARNING LINK -->
+            <a href="https://christmichael.org/appendix-h.html#plutonic-chamber" style="color: #ff0000; font-weight: bold; text-shadow: 0 0 12px #ff0000, 0 0 20px #ff0000; border: 1px solid #ff0000; padding: 4px 8px; margin-left: 10px; animation: pulse-red 2s infinite;">[ ⚠️ WARNING: PLUTONIC CHAMBER ]</a>
 
-        <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+            <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+        </div>
     </nav>
 
     <div class="container">
