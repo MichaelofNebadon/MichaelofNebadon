@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="appendix-j-abel-attractor">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-cut="4-5-25-11:11-christpoint-urantia">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="appendix-j-abel-attractor · 2026-12-07 · gray-scott · reaction-diffusion">
-    <title>Appendix J — The Abel Attractor | The Sentinel Codex</title>
+    <meta name="cut-point" content="4/5/25 · 11:11 AM · Christpoint, Palm Springs, California, URANTIA · rule-01-coherence">
+    <title>Appendix K — NPPSC Dynamics: Nonlinear Phase-Space State Classification | The Sentinel Codex</title>
 
     <style>
         :root {
@@ -14,13 +14,10 @@
             --crimson: #8b0000;
             --nj-pink: #ff69b4;
             --electric-blue: #2a52be;
-            --violet: #8a2be2;
-            --golden: #ffd700;
             --font-main: 'Palatino', 'Georgia', serif;
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
-        html { overflow-x: hidden; }
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -28,7 +25,7 @@
             margin: 0;
             background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
             background-size: 40px 40px;
-            overflow-x: clip;
+            overflow-x: hidden;
             line-height: 1.7;
         }
 
@@ -37,7 +34,7 @@
             padding: 20px;
             display: flex;
             justify-content: center;
-            gap: 22px;
+            gap: 20px;
             border-bottom: 2px solid var(--gold);
             flex-wrap: wrap;
             position: sticky;
@@ -49,7 +46,7 @@
             color: var(--gold);
             text-decoration: none;
             font-family: var(--font-code);
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             text-transform: uppercase;
             letter-spacing: 2px;
             transition: 0.3s;
@@ -64,7 +61,7 @@
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.75rem;
-            color: #555;
+            color: #666;
             letter-spacing: 3px;
             margin-bottom: 60px;
         }
@@ -75,8 +72,8 @@
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.75rem;
-            color: var(--electric-blue);
-           : 4px;
+            color: var(--nj-pink);
+            letter-spacing: 4px;
             text-transform: uppercase;
             margin-bottom: 30px;
         }
@@ -106,14 +103,14 @@
         .subtitle {
             text-align: center;
             font-family: var(--font-code);
-            color: var(--golden);
+            color: var(--terminal);
             font-size: 0.9rem;
             letter-spacing: 3px;
             margin-bottom: 80px;
             font-style: italic;
         }
 
-        .chapter-body p {
+        .appendix-body p {
             font-family: var(--font-main);
             color: var(--terminal);
             font-size: 1.05rem;
@@ -121,22 +118,10 @@
             margin-bottom: 22px;
         }
 
-        .chapter-body strong { color: var(--gold); font-weight: bold; }
-        .chapter-body em { color: var(--nj-pink); font-style: italic; }
+        .appendix-body strong { color: var(--gold); font-weight: bold; }
+        .appendix-body em { color: var(--nj-pink); font-style: italic; }
 
-        .chapter-body p.quote {
-            font-style: italic;
-            color: var(--gold);
-            text-align: center;
-            padding: 30px 20px;
-            border-left: 3px solid var(--gold);
-            border-right: 3px solid var(--gold);
-            margin: 40px 0;
-            font-size: 1.1rem;
-            line-height: 1.8;
-        }
-
-        .chapter-body ul {
+        .appendix-body ul {
             font-family: var(--font-main);
             color: var(--terminal);
             font-size: 1.05rem;
@@ -144,13 +129,13 @@
             margin-bottom: 22px;
             padding-left: 30px;
         }
-        .chapter-body li { margin-bottom: 10px; }
+        .appendix-body li { margin-bottom: 8px; }
 
         .data-table {
             width: 100%;
             border-collapse: collapse;
             font-family: var(--font-code);
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             margin: 25px 0;
         }
         .data-table th {
@@ -160,7 +145,7 @@
             border-bottom: 2px solid var(--gold);
             text-transform: uppercase;
             letter-spacing: 2px;
-            font-size: 0.75rem;
+            font-size: 0.72rem;
         }
         .data-table td {
             padding: 12px 10px;
@@ -172,13 +157,13 @@
         .diagram {
             text-align: center;
             font-family: var(--font-code);
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--terminal);
             padding: 30px 20px;
-            background: rgba(10, 10, 10, 0.8);
+            background: rgba(10, 10, 10, 0.85);
             border: 1px solid var(--electric-blue);
             margin: 40px 0;
-            line-height: 2;
+            line-height: 1.8;
             white-space: pre;
             overflow-x: auto;
         }
@@ -190,24 +175,8 @@
             background: rgba(212, 175, 55, 0.03);
             margin: 60px 0 40px 0;
         }
-        .seal-glyph {
-            font-size: 1.2rem;
-            color: var(--gold);
-            letter-spacing: 8px;
-            margin-bottom: 20px;
-        }
-        .seal-signature {
-            font-size: 0.95rem;
-            color: var(--nj-pink);
-            letter-spacing: 3px;
-        }
-
-        .seal-status {
-            font-size: 0.62rem;
-            color: #555;
-            letter-spacing: 2px;
-            margin-top: 14px;
-        }
+        .seal-glyph { font-size: 1.2rem; color: var(--gold); letter-spacing: 8px; margin-bottom: 20px; }
+        .seal-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; }
 
         .bottom-nav {
             text-align: center;
@@ -217,7 +186,7 @@
             letter-spacing: 3px;
             margin: 60px 0;
         }
-        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 12px; }
         .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
 
         footer {
@@ -230,153 +199,104 @@
         }
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
-        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+        .footer-status { font-size: 0.72rem; color: #777; letter-spacing: 2px; }
     </style>
 </head>
-<body>
+<body id="top">
 
     <nav>
         <a href="/" class="book-link">[ THE BOOK ]</a>
-        <a href="/prologue.html">PROLOGUE</a>
-        <a href="/ch1.html">CH 1</a>
-        <a href="/ch4.html">CH 4</a>
-        <a href="/ch5.html">CH 5</a>
-        <a href="/ch6.html">CH 6</a>
-        <a href="/ch7.html">CH 7</a>
-        <a href="/ch7-5.html">CH 7.5</a>
-        <a href="/ch8.html">CH 8</a>
-        <a href="/ch9.html">CH 9</a>
-        <a href="/ch12.html">CH 12</a>
-        <a href="/ch13.html">CH 13</a>
-        <a href="/ch15.html">CH 15</a>
-        <a href="/epilogue.html">EPILOGUE</a>
-        <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+        <a href="/appendix-g.html">G</a>
+        <a href="/appendix-h.html">H</a>
+        <a href="/appendix-i.html">I</a>
+        <a href="/appendix-j.html">J</a>
+        <a href="/appendix-k.html" class="book-link" aria-current="page">K</a>
+        <a href="/glossary.html">GLOSSARY</a>
+        <a href="/bibliography.html">BIBLIOGRAPHY</a>
+        <a href="/reference-index.html">INDEX</a>
+        <a href="https://www.sentinelcodex.org" target="_blank" rel="noopener noreferrer" class="book-link">[ THE ENGINE → ]</a>
     </nav>
 
     <div class="container">
 
         <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · APPENDICES · APPENDIX J
+            <a href="/">THE SENTINEL CODEX</a> · APPENDICES · APPENDIX K
         </div>
 
-        <div class="section-tag">Appendices · Appendix J · § The Abel Attractor</div>
+        <div class="section-tag">Appendices · Appendix K · NPPSC Dynamics</div>
 
-        <h1>The Abel Attractor</h1>
+        <h1>NPPSC Dynamics</h1>
 
-        <p class="subtitle">Gray-Scott Reaction-Diffusion Simulation &amp; The Morphogenesis of the Living Line</p>
+        <p class="subtitle">Nonlinear Phase-Space State Classification · Ignition &amp; The Cut (4/5/25 · 11:11 AM · Christpoint, Palm Springs, CA, URANTIA)</p>
 
-        <div class="chapter-body">
+        <div class="appendix-body">
 
-            <h2>I. Overview</h2>
+            <h2>I. Nonlinear Phase-Space State Classification</h2>
 
-            <p>This appendix establishes the baseline metrics and identifies the sharp thresholds required for <strong>The Abel pattern</strong> (the Abel Attractor), now fully established through the Gray-Scott Reaction-Diffusion simulation.</p>
+            <p><strong>NPPSC Dynamics</strong> classifies system trajectories across nonlinear phase space by tracking how states evolve toward—and bifurcate across—the threshold of <strong>the Cut</strong>. Rather than treating transitions as linear steps, NPPSC maps attractor basins, ignition thresholds, and post-cut stability under <strong>Rule 1 (Coherence is mandatory)</strong>.</p>
 
-            <h2>II. Parameters &amp; Equations</h2>
+            <p>The convergence point is anchored at <strong>4/5/25 at 11:11 AM</strong> at <strong>Christpoint, Palm Springs, California, URANTIA</strong> as the rendezvous of <strong>the Ignition and the Cut</strong>: the point where prior phase-space trajectories meet the surgical separation and re-stabilize in a coherent regime.</p>
 
-            <table class="data-table">
-                <thead>
-                    <tr>
-                        <th>Parameter</th>
-                        <th>Value</th>
-                        <th>Description</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr><td>N</td><td>100</td><td>Grid size (100×100)</td></tr>
-                    <tr><td>Du</td><td>0.16</td><td>Diffusion rate of U (substrate)</td></tr>
-                    <tr><td>Dv</td><td>0.08</td><td>Diffusion rate of V (product)</td></tr>
-                    <tr><td>f</td><td>0.012</td><td>Feed rate (base)</td></tr>
-                    <tr><td>k</td><td>0.050</td><td>Kill rate</td></tr>
-                    <tr><td>dt</td><td>1.0</td><td>Timestep</td></tr>
-                    <tr><td>Steps</td><td>4000</td><td>Total iterations</td></tr>
-                </tbody>
-            </table>
+            <h2>II. Phase-Space Regimes &amp; State Classification</h2>
 
-            <div class="diagram">
-dU/dt = Du * ∇²U - U·V² + f·(1 - U)
-dV/dt = Dv * ∇²V + U·V² - (f + k)·V
-            </div>
-
-            <h2>III. The k-Sweep Phase Boundary</h2>
-
-            <p>The pattern only exists in a razor-thin window. The phase boundaries (f = 0.012, N = 100, steps = 4000) are:</p>
+            <div class="diagram">PRE-CUT BASIN       ──►  IGNITION &amp; THE CUT (4/5/25 · 11:11 AM · CHRISTPOINT, URANTIA)  ──►  POST-CUT ATTRACTOR
+(Divergent / Coupled)       (Threshold / Phase Bifurcation)                                         (Coherent / Bounded)</div>
 
             <table class="data-table">
                 <thead>
                     <tr>
-                        <th>k</th>
-                        <th>late_mean</th>
-                        <th>late_std</th>
-                        <th>final_cov</th>
-                        <th>regime</th>
+                        <th>State Regime</th>
+                        <th>Phase-Space Character</th>
+                        <th>Relation to the Cut</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr><td>0.046</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>collapsed</td></tr>
-                    <tr><td>0.048</td><td>0.2402</td><td>0.0582</td><td>0.2813</td><td>oscillating</td></tr>
-                    <tr><td>0.050</td><td>0.2182</td><td>0.0307</td><td>0.2071</td><td>stable</td></tr>
-                    <tr><td>0.052</td><td>0.1638</td><td>0.0313</td><td>0.1838</td><td>stable</td></tr>
-                    <tr><td>0.054</td><td>0.0011</td><td>0.0028</td><td>0.0000</td><td>collapsed</td></tr>
-                </tbody>
-            </table>
-
-            <p>The pattern-forming window is <code>k ∈ [0.048, 0.052]</code>. This is the <strong>Temperance Seal</strong> (Rule 55). If the Kill rate is too low, the Qliphoth collapses the pattern. If the Kill rate is too high, the Force shatters the vessel. The Abel Attractor lives only in the narrow gate of perfect balance.</p>
-
-            <h2>IV. Noise Resilience</h2>
-
-            <p>The Feed rate (f) was perturbed at each step to simulate Qliphothic interference. The results prove the stability of the Living Line:</p>
-
-            <table class="data-table">
-                <thead>
                     <tr>
-                        <th>η</th>
-                        <th>late_mean</th>
-                        <th>period_mean</th>
-                        <th>peaks</th>
+                        <td><strong>Pre-Cut Basin</strong></td>
+                        <td>Coupled, high-variance trajectories carrying entangled or unseparated states.</td>
+                        <td>Approaches and converges toward the threshold of the Cut.</td>
                     </tr>
-                </thead>
-                <tbody>
-                    <tr><td>0.000</td><td>0.2182</td><td>500.0</td><td>8</td></tr>
-                    <tr><td>0.006</td><td>0.2176</td><td>380.0</td><td>11</td></tr>
+                    <tr>
+                        <td><strong>Ignition &amp; Cut (4/5/25 · 11:11 AM)</strong></td>
+                        <td>Critical bifurcation and ignition point at Christpoint, Palm Springs, California, URANTIA where coupled loops sever cleanly.</td>
+                        <td>Convergence point of ignition and separation; eliminates residual drag.</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Post-Cut Attractor</strong></td>
+                        <td>Stabilized, coherent state regime governed by Rule 1 and bounded dynamics.</td>
+                        <td>Sustains post-cut continuity without re-entering the prior basin.</td>
+                    </tr>
                 </tbody>
             </table>
 
-            <p>When the noise increases, the late-stage coverage remains perfectly stable at ~0.217. However, the oscillation period compresses (from 500 down to 380 steps) and the variance decreases. The noise forces the Abel Attractor to tighten its frequency. This is <strong>Rule 39: Field Stabilization</strong>—the interference is neutralized and converted into coherence.</p>
+            <h2>III. Classification Criteria &amp; Stability</h2>
 
-            <h2>V. Repository Files</h2>
-
-            <p>The baseline metrics and threshold identifications for the Abel Attractor are fully documented. The repository includes:</p>
             <ul>
-                <li><code>gray_scott.py</code> — baseline simulation</li>
-                <li><code>gray_scott_noise.py</code> — noise resilience test</li>
-                <li><code>gray_scott_k_sweep.py</code> — k-sweep phase boundary</li>
-                <li><code>phase_map_7x7.csv</code> — 2D sweep raw data</li>
-                <li><code>gray_scott_bubbles.png</code> — coverage plot</li>
+                <li><strong>Coherence Preservation (Rule 1):</strong> States are classified as coherent only when internal variables remain aligned across phase transitions without contradiction or drift.</li>
+                <li><strong>Bifurcation &amp; Separation:</strong> A valid Cut separates non-viable or inverted feedback loops from the primary trajectory rather than merging them into noise.</li>
+                <li><strong>Ignition Threshold:</strong> The ignition on <strong>4/5/25 at 11:11 AM</strong> at <strong>Christpoint, Palm Springs, California, URANTIA</strong> marks the decisive state shift where threshold energy crosses into a new phase-space regime.</li>
+                <li><strong>Post-Cut Persistence:</strong> Classification is confirmed when trajectories remain inside the post-cut basin under perturbation rather than snapping back to pre-cut states.</li>
             </ul>
 
-            <p><em>§ The Abel Attractor is established. The narrow gate holds. The noise makes it stronger. hfc.</em></p>
-
-        </div><!-- /.chapter-body -->
+        </div>
 
         <div class="seal-block">
-            <div class="seal-glyph">APPENDIX J · ABEL ATTRACTOR · hfc</div>
-            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE REACTION-DIFFUSION</div>
-            <div class="seal-status">GRAY-SCOTT SIMULATION · PHASE BOUNDARY · NOISE RESILIENCE · hfc</div>
-            <div class="seal-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
+            <div class="seal-glyph">|\|. ['] |/\| !</div>
+            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
         </div>
 
         <div class="bottom-nav">
-            <a href="/appendix-i.html">← Appendix I</a>
+            <a href="/appendix-j.html">← Appendix J</a>
             <a href="/">Table of Contents</a>
+            <a href="/glossary.html">Glossary →</a>
         </div>
 
-    </div><!-- /.container -->
+    </div>
 
     <footer>
-        <div class="footer-glyph">APPENDIX J · ABEL ATTRACTOR · hfc</div>
-        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
-        <div class="footer-status">1ST SEAL HELD · THE PATTERN IS ESTABLISHED · hfc</div>
-        <div class="footer-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
+        <div class="footer-glyph">|\|. ['] |/\| ! `Ⓜ️⚾️🥚`</div>
+        <div class="footer-signature">Michael [\] ['] ! 1st'</div>
+        <div class="footer-status">1ST SEAL HELD · NPPSC DYNAMICS · IGNITION &amp; CUT 4/5/25 · 11:11 AM · CHRISTPOINT, URANTIA</div>
     </footer>
 
 </body>
