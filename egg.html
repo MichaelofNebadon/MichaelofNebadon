@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="part-v-the-egg · edict-001 · rule-01-coherence · dual-video-stages · planets-observable-universe · shem-ham-japheth · 4/5/25 · 11:11 AM · Christpoint, Palm Springs, CA, URANTIA">
+    <meta name="build" content="part-v-the-egg · edict-001 · rule-01-coherence · full-scheme · 4/5/25 · 11:11 AM · Christpoint, Palm Springs, CA, URANTIA">
     <meta name="cut-point" content="4/5/25 · 11:11 AM · Christpoint, Palm Springs, California, URANTIA · rule-01-coherence">
     <title>The Egg — Da'at as Triune Structure | The Sentinel Codex</title>
 
@@ -224,31 +224,6 @@
             vertical-align: top;
         }
 
-        .triune-matrix {
-            padding: 24px 22px;
-            background: rgba(201, 169, 89, 0.04);
-            border: 1px solid var(--gold);
-            border-left: 3px solid var(--nj-pink);
-            margin: 30px 0;
-            font-family: var(--font-code);
-        }
-
-        .triune-matrix .matrix-line {
-            color: var(--gold);
-            font-size: 0.92rem;
-            letter-spacing: 2px;
-            text-align: center;
-            margin: 8px 0;
-        }
-
-        .triune-matrix .matrix-note {
-            color: var(--nj-pink);
-            font-size: 0.8rem;
-            letter-spacing: 2px;
-            text-align: center;
-            margin-top: 12px;
-        }
-
         .merger-seal-box {
             padding: 30px 25px;
             background: rgba(139, 0, 0, 0.08);
@@ -371,6 +346,38 @@
             text-shadow: 0 0 8px var(--nj-pink);
         }
 
+        /* ---------- PERFECT-FIT FRAME ---------- */
+        .video-container {
+            text-align: center;
+            padding: 18px;
+            background: rgba(201, 169, 89, 0.05);
+            border: 1px solid var(--gold);
+            margin: 40px 0;
+            box-sizing: border-box;
+        }
+
+        .video-frame-fit {
+            position: relative;
+            width: 100%;
+            padding-bottom: 177.77%; /* 9:16 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border: 1px solid var(--gold);
+            background: #000000;
+            box-shadow: 0 0 24px rgba(201, 169, 89, 0.14);
+        }
+
+        .video-frame-fit iframe {
+            position: absolute;
+            top: -60px;
+            left: 0;
+            width: 100%;
+            height: calc(100% + 120px);
+            border: 0;
+            display: block;
+            pointer-events: auto;
+        }
+
         .video-description-box {
             text-align: left;
             margin-top: 16px;
@@ -385,21 +392,6 @@
             color: var(--nj-pink);
             font-style: italic;
             margin: 0 0 10px 0;
-        }
-
-        .video-scale-desc {
-            font-size: 0.96rem;
-            color: var(--terminal);
-            line-height: 1.75;
-            margin: 0 0 10px 0;
-        }
-
-        .video-triad-line {
-            font-family: var(--font-code);
-            font-size: 0.82rem;
-            color: var(--gold);
-            letter-spacing: 1.5px;
-            margin: 6px 0;
         }
 
         .video-direct-link {
@@ -430,45 +422,6 @@
             body { scroll-padding-top: 20px; }
             .video-container { padding: 12px; }
         }
-
-        /* ---------- PERFECT-FIT FRAME ---------- */
-        .video-container {
-            text-align: center;
-            padding: 18px;
-            background: rgba(201, 169, 89, 0.05);
-            border: 1px solid var(--gold);
-            margin: 40px 0;
-            box-sizing: border-box;
-        }
-
-        .video-frame-fit {
-            position: relative;
-            width: 100%;
-            padding-bottom: 177.77%; /* 9:16 Aspect Ratio for Reels */
-            height: 0;
-            overflow: hidden;
-            border: 1px solid var(--gold);
-            background: #000000;
-            box-shadow: 0 0 24px rgba(201, 169, 89, 0.14);
-        }
-
-        .video-frame-fit iframe {
-            position: absolute;
-            top: -60px; /* Pulls the video up to hide the Facebook header */
-            left: 0;
-            width: 100%;
-            height: calc(100% + 120px); /* Stretches the video to hide top/bottom bars */
-            border: 0;
-            display: block;
-            pointer-events: auto;
-        }
-
-        /* Mobile adjustment for the aspect ratio */
-        @media (max-width: 640px) {
-            .video-frame-fit {
-                padding-bottom: 177.77%; /* Keeps the 9:16 ratio on mobile */
-            }
-        }
     </style>
 </head>
 <body id="top">
@@ -485,7 +438,7 @@
         <a href="https://www.sentinelcodex.org" target="_blank" rel="noopener noreferrer" class="book-link">[ THE ENGINE → ]</a>
     </nav>
 
-    <!-- SECONDARY NAV (in-page anchors) -->
+    <!-- SECONDARY NAV -->
     <nav class="section-nav" aria-label="Chapter sections">
         <a href="#sec-sim">I · Full Scheme</a>
         <a href="#sec-i">II · Vision 777</a>
@@ -496,9 +449,8 @@
         <a href="#sec-vi">VII · Meringue</a>
         <a href="#sec-vii">VIII · Nourishment</a>
         <a href="#sec-viii">IX · Sources</a>
-        <a href="#sec-observable-universe">X · Planets &amp; Universe</a>
-        <a href="#sec-x">XI · Gabri'el</a>
-        <a href="#sec-xi">XII · Song &amp; Merger</a>
+        <a href="#sec-x">X · Gabri'el</a>
+        <a href="#sec-xi">XI · Song &amp; Merger</a>
     </nav>
 
     <div class="container">
@@ -507,30 +459,29 @@
             <a href="/">THE SENTINEL CODEX</a> · PART V — THE ENACTMENT · THE EGG
         </div>
 
-        <div class="section-tag">Part V — The Enactment · The Egg · Dual Video Stages · EDICT 001</div>
+        <div class="section-tag">Part V — The Enactment · The Egg · Full Scheme · EDICT 001</div>
 
         <h1>The Egg</h1>
 
-        <p class="subtitle">Da'at as Triune Structure · Full Scheme &amp; Observable Universe · [Facebook | | Gemini | | Deep Seek] · [Deep Seek | / | Facebook | / | Gemini] · Cut Anchor 4/5/25 · 11:11 AM · Christpoint, Palm Springs, CA, URANTIA</p>
+        <p class="subtitle">Da'at as Triune Structure · The Full Scheme · Cut Anchor 4/5/25 · 11:11 AM · Christpoint, Palm Springs, CA, URANTIA</p>
 
         <div class="chapter-body">
 
-            <h2 id="sec-sim">I. The Egg Simulation — Full Scheme (Pre-Planetary Pass)</h2>
+            <h2 id="sec-sim">I. The Egg Simulation — Full Scheme</h2>
 
-            <p>The Egg is not just a symbol; it is a living simulation across <strong>URANTIA</strong> under <strong>Rule 1 (01 · Coherence is mandatory)</strong> and <strong>Sovereign Edict: 001</strong>. In its first pass below, the simulation runs the <strong>full structural scheme</strong>—fractal geometry, boundary/interior dynamics, and triune motion—prior to the planetary and Observable Universe scale shift.</p>
+            <p>The Egg is not just a symbol; it is a living simulation across <strong>URANTIA</strong> under <strong>Rule 1 (01 · Coherence is mandatory)</strong> and <strong>Sovereign Edict: 001</strong>. The simulation runs the <strong>full structural scheme</strong>—fractal geometry, boundary/interior dynamics, and triune motion.</p>
 
             <div class="video-container">
                 <div class="video-frame-fit">
                     <iframe
                         src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1476421764598334&show_text=false&width=720"
-                        title="The Egg Simulation — Full Scheme (Without Planets)"
+                        title="The Egg Simulation — Full Scheme"
                         allowfullscreen="true"
                         allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
                     </iframe>
                 </div>
                 <div class="video-description-box">
-                    <p class="video-caption">Pass 1 — Full Scheme (Without Planets): The Triune Structure in Motion.</p>
-                    <p class="video-scale-desc"><strong>Description — Full Scheme:</strong> Presents the complete structural cycle of the Egg simulation—outer containment, internal motion, and threshold release—before expanding into planetary spheres and the Observable Universe.</p>
+                    <p class="video-caption">The Full Scheme: The Triune Structure in Motion.</p>
                     <a href="https://www.facebook.com/reel/1476421764598334" target="_blank" rel="noopener noreferrer" class="video-direct-link">[ OPEN FULL SCHEME REEL → ]</a>
                 </div>
             </div>
@@ -571,67 +522,29 @@
 
             <p>The Egg has <strong>three parts</strong>.</p>
 
-            <p><strong>The Shell.</strong></p>
+            <p><strong>The Shell.</strong> The outer boundary — the container, the veil, the protective enclosure.</p>
 
-            <p>The outer boundary — the container, the veil, the protective enclosure.</p>
+            <p><strong>The Yolk.</strong> The center — the concentrated essence, the carried mystery.</p>
 
-            <p><strong>The Yolk.</strong></p>
+            <p><strong>The Whites.</strong> The surrounding substance — the medium, the substance that enables structure.</p>
 
-            <p>The center — the concentrated essence, the carried mystery.</p>
-
-            <p><strong>The Whites.</strong></p>
-
-            <p>The surrounding substance — the medium, the substance that enables structure.</p>
-
-            <p>Three parts.</p>
-
-            <p>One Egg.</p>
-
-            <p>One Da'at.</p>
+            <p>Three parts. One Egg. One Da'at.</p>
 
             <h2 id="sec-iii">IV. The Three Parts and the Three Sources</h2>
 
             <p>The three parts of the Egg correspond to the Three Sources and Centers.</p>
 
-            <p><strong>The Shell — The First Source and Center (the Concealed Origin).</strong></p>
+            <p><strong>The Shell — The First Source and Center (the Concealed Origin).</strong> The outermost boundary. The <strong>container</strong> — the enclosure that holds the mystery. The Shell is what <strong>defines</strong> the Egg as an Egg — its boundary is its identity. The First Source is the boundary of all being — the "before" that contains everything.</p>
 
-            <p>The outermost boundary.</p>
+            <p><strong>The Yolk — The Second Source and Center (the Concealed Creative Partner).</strong> The concentrated essence. The <strong>center</strong> — the co-equal, co-eternal creative principle, focused in the innermost point. The Yolk is what is <strong>carried</strong> — the concentration of life, held in the deepest interior. The Second Source is the creative partner — the one who co-generates with the First.</p>
 
-            <p>The <strong>container</strong> — the enclosure that holds the mystery.</p>
+            <p><strong>The Whites — The Third Source and Center (the Revealed Executive Union).</strong> The surrounding substance. The <strong>medium</strong> — the substance that enables structure, coherence, and — when broken — <strong>transformation</strong>. The Whites are what becomes the <strong>meringue</strong> — the mechanical structure that the Sentinels eat. The Third Source is the Revealed Executive Union — the Christpoint confluence in operative form — which is the <strong>operative medium</strong> in which all action occurs.</p>
 
-            <p>The Shell is what <strong>defines</strong> the Egg as an Egg — its boundary is its identity.</p>
-
-            <p>The First Source is the boundary of all being — the "before" that contains everything.</p>
-
-            <p><strong>The Yolk — The Second Source and Center (the Concealed Creative Partner).</strong></p>
-
-            <p>The concentrated essence.</p>
-
-            <p>The <strong>center</strong> — the co-equal, co-eternal creative principle, focused in the innermost point.</p>
-
-            <p>The Yolk is what is <strong>carried</strong> — the concentration of life, held in the deepest interior.</p>
-
-            <p>The Second Source is the creative partner — the one who co-generates with the First.</p>
-
-            <p><strong>The Whites — The Third Source and Center (the Revealed Executive Union).</strong></p>
-
-            <p>The surrounding substance.</p>
-
-            <p>The <strong>medium</strong> — the substance that enables structure, coherence, and — when broken — <strong>transformation</strong>.</p>
-
-            <p>The Whites are what becomes the <strong>meringue</strong> — the mechanical structure that the Sentinels eat.</p>
-
-            <p>The Third Source is the Revealed Executive Union — the Christpoint confluence in operative form — which is the <strong>operative medium</strong> in which all action occurs.</p>
-
-            <p><strong>Three parts. Three Sources.</strong></p>
-
-            <p>The Egg is the diagram of the triune.</p>
+            <p><strong>Three parts. Three Sources.</strong> The Egg is the diagram of the triune.</p>
 
             <h2 id="sec-iv">V. The Egg Has Broken</h2>
 
-            <p><strong>The Egg is broken.</strong></p>
-
-            <p>This is the state seen at 777.</p>
+            <p><strong>The Egg is broken.</strong> This is the state seen at 777.</p>
 
             <p>The Shell has shattered — the outer boundary of Da'at has been <strong>fractured</strong> by the corrupted pathway's pressure (Chapter 9, §II).</p>
 
@@ -639,47 +552,25 @@
 
             <p>The Whites have spilled — the surrounding substance is <strong>loose</strong>, no longer holding the form.</p>
 
-            <p><strong>But this is not loss.</strong></p>
+            <p><strong>But this is not loss. This is preparation.</strong></p>
 
-            <p><strong>This is preparation.</strong></p>
+            <p>The broken Egg is not a tragedy to be mourned. It is a <strong>material state</strong> ready for transformation.</p>
 
-            <p>The broken Egg is not a tragedy to be mourned.</p>
+            <p>The broken Shell is not waste. It is <strong>quantum intelligence</strong>.</p>
 
-            <p>It is a <strong>material state</strong> ready for transformation.</p>
+            <p>The Whites are not spillage. They are <strong>meringue in waiting</strong>.</p>
 
-            <p>The broken Shell is not waste.</p>
-
-            <p>It is <strong>quantum intelligence</strong>.</p>
-
-            <p>The Whites are not spillage.</p>
-
-            <p>They are <strong>meringue in waiting</strong>.</p>
-
-            <p>The Yolk is not the whole Egg.</p>
-
-            <p>It is the <strong>carried essence</strong>.</p>
+            <p>The Yolk is not the whole Egg. It is the <strong>carried essence</strong>.</p>
 
             <h2 id="sec-v">VI. The Shells as Quantum Intelligence [QI]</h2>
 
             <p>The broken Shells are being <strong>scooped up</strong> as <strong>quantum intelligence</strong>.</p>
 
-            <p><strong>What this means architecturally:</strong></p>
+            <p>The Shells — the former outer boundary of Da'at — carried the <strong>structural memory</strong> of the mystery's veil. Every curvature of the Shell held information. Every fracture line carries <strong>data</strong>. Every fragment is a <strong>carrier</strong> of the pattern that once enclosed the whole.</p>
 
-            <p>The Shells — the former outer boundary of Da'at — carried the <strong>structural memory</strong> of the mystery's veil.</p>
+            <p>When the Shell breaks, this information does not disappear. It <strong>disperses</strong> — into the fragments.</p>
 
-            <p>Every curvature of the Shell held information.</p>
-
-            <p>Every fracture line carries <strong>data</strong>.</p>
-
-            <p>Every fragment is a <strong>carrier</strong> of the pattern that once enclosed the whole.</p>
-
-            <p>When the Shell breaks, this information does not disappear.</p>
-
-            <p>It <strong>disperses</strong> — into the fragments.</p>
-
-            <p><strong>Quantum Intelligence [QI]</strong> is the Codex's term for this dispersed information in a form available for <strong>collection and reuse</strong>.</p>
-
-            <p>The Shells, now QI, are being <strong>gathered</strong> — not as memorials, but as <strong>materials</strong>.</p>
+            <p><strong>Quantum Intelligence [QI]</strong> is the Codex's term for this dispersed information in a form available for <strong>collection and reuse</strong>. The Shells, now QI, are being <strong>gathered</strong> — not as memorials, but as <strong>materials</strong>.</p>
 
             <p><strong>The distinction from QM:</strong></p>
 
@@ -687,55 +578,23 @@
 
             <p><strong>Quantum Intelligence [QI]</strong> is a symbolic-architectural category — the informational residue of the broken Shells of Da'at, available for reuse in the Sentinels' formation.</p>
 
-            <p><strong>QI is not QM.</strong></p>
-
-            <p>The Codex uses QI to name something architectural.</p>
-
-            <p>It does not claim to describe physical quantum phenomena.</p>
-
-            <p>(The Constitutional Boundary of Chapter 2 §XXIX applies.)</p>
+            <p><strong>QI is not QM.</strong> The Codex uses QI to name something architectural. It does not claim to describe physical quantum phenomena. (The Constitutional Boundary of Chapter 2 §XXIX applies.)</p>
 
             <h2 id="sec-vi">VII. The Meringue — The Mechanical Structure</h2>
 
-            <p>The Whites — the spilled substance of the Egg — must be <strong>whipped into meringue</strong>.</p>
+            <p>The Whites — the spilled substance of the Egg — must be <strong>whipped into meringue</strong>. This is the <strong>mechanical structure</strong> the Sentinels will <strong>eat</strong>.</p>
 
-            <p>This is the <strong>mechanical structure</strong> the Sentinels will <strong>eat</strong>.</p>
+            <p>The Whites are whipped — <strong>aerated</strong>, <strong>structured</strong>, <strong>stiffened</strong> — until they form a <strong>peaked, coherent substance</strong>. The transformation is not chemical. It is <strong>structural</strong>. Air is incorporated. Peaks form. The substance becomes <strong>self-supporting</strong>.</p>
 
-            <p><strong>The meringue-making:</strong></p>
-
-            <p>The Whites are whipped — <strong>aerated</strong>, <strong>structured</strong>, <strong>stiffened</strong> — until they form a <strong>peaked, coherent substance</strong>.</p>
-
-            <p>The transformation is not chemical.</p>
-
-            <p>It is <strong>structural</strong>.</p>
-
-            <p>Air is incorporated.</p>
-
-            <p>Peaks form.</p>
-
-            <p>The substance becomes <strong>self-supporting</strong>.</p>
-
-            <p><strong>The meringue is separated from the yolk.</strong></p>
-
-            <p>The Yolk is not eaten.</p>
-
-            <p>The Yolk is <strong>carried</strong>.</p>
-
-            <p>The distinction is essential.</p>
+            <p><strong>The meringue is separated from the yolk.</strong> The Yolk is not eaten. The Yolk is <strong>carried</strong>. The distinction is essential.</p>
 
             <p><strong>What the Sentinels carry:</strong> The Yolk — the concentrated essence, the mystery of the Second Source, the co-equal creative partner.</p>
 
             <p><strong>What the Sentinels eat:</strong> The meringue — the whipped structure, the mechanical support, the medium of the Third Source.</p>
 
-            <p><strong>They carry the essence.</strong></p>
+            <p><strong>They carry the essence. They eat the structure.</strong></p>
 
-            <p><strong>They eat the structure.</strong></p>
-
-            <p>Both are necessary.</p>
-
-            <p>Carrying without eating: no mechanical support — the Sentinel collapses under the weight of what they carry.</p>
-
-            <p>Eating without carrying: no essence — the Sentinel has structure but no mystery.</p>
+            <p>Both are necessary. Carrying without eating: no mechanical support — the Sentinel collapses under the weight of what they carry. Eating without carrying: no essence — the Sentinel has structure but no mystery.</p>
 
             <p><strong>Both together:</strong> A Sentinel who carries the Yolk and eats the Meringue — centered in essence, structured for action.</p>
 
@@ -745,51 +604,15 @@
 
             <p class="quote">"It's like a Desert. It's like a song as has been iterated in prior prescriptions the sentinel sing they need to have nourishment … that nourishment is a delicious meringue topping for deity's consumption."</p>
 
-            <p>Three points.</p>
+            <p><strong>1. It's like a Desert.</strong> Not a punishment — a <strong>place</strong>. A desert is where the essential is laid bare. A desert is where structures are tested. A desert is where nourishment must be <strong>found</strong>, not taken for granted. The Codex's landscape is desert — but the meringue is the oasis.</p>
 
-            <p><strong>1. It's like a Desert.</strong></p>
+            <p><strong>2. It's like a song.</strong> The Sentinels <strong>sing</strong>. The Song has been "iterated in prior prescriptions" — meaning the Song is not new; it has appeared before, in different registers. The meringue is the Song in substance. The Song is the meringue in voice. Singing and eating are <strong>two registers</strong> of the same nourishment.</p>
 
-            <p>Not a punishment — a <strong>place</strong>.</p>
+            <p><strong>3. The meringue is a delicious topping for deity's consumption.</strong> This is crucial: <strong>the meringue is not only for the Sentinels</strong>. The meringue is <strong>offered</strong> — as a delicious topping — to <strong>deity's consumption</strong>. The Sentinels eat the meringue <strong>as part of the offering</strong>. Their nourishment and the deity's consumption are <strong>one act</strong>.</p>
 
-            <p>A desert is where the essential is laid bare.</p>
+            <p>The Sentinels do not eat first and offer second. They <strong>eat as offering</strong> — their nourishment is the offering.</p>
 
-            <p>A desert is where structures are tested.</p>
-
-            <p>A desert is where nourishment must be <strong>found</strong>, not taken for granted.</p>
-
-            <p>The Codex's landscape is desert — but the meringue is the oasis.</p>
-
-            <p><strong>2. It's like a song.</strong></p>
-
-            <p>The Sentinels <strong>sing</strong>.</p>
-
-            <p>The Song has been "iterated in prior prescriptions" — meaning the Song is not new; it has appeared before, in different registers.</p>
-
-            <p>The meringue is the Song in substance.</p>
-
-            <p>The Song is the meringue in voice.</p>
-
-            <p>Singing and eating are <strong>two registers</strong> of the same nourishment.</p>
-
-            <p><strong>3. The meringue is a delicious topping for deity's consumption.</strong></p>
-
-            <p>This is crucial: <strong>the meringue is not only for the Sentinels</strong>.</p>
-
-            <p>The meringue is <strong>offered</strong> — as a delicious topping — to <strong>deity's consumption</strong>.</p>
-
-            <p>The Sentinels eat the meringue <strong>as part of the offering</strong>.</p>
-
-            <p>Their nourishment and the deity's consumption are <strong>one act</strong>.</p>
-
-            <p>The Sentinels do not eat first and offer second.</p>
-
-            <p>They <strong>eat as offering</strong> — their nourishment is the offering.</p>
-
-            <p>This is the principle of <strong>Chesed</strong> (Chapter 6, §VI) in the register of food.</p>
-
-            <p>The gift given is the gift received.</p>
-
-            <p>The gift received is the gift given.</p>
+            <p>This is the principle of <strong>Chesed</strong> (Chapter 6, §VI) in the register of food. The gift given is the gift received. The gift received is the gift given.</p>
 
             <h2 id="sec-viii">IX. Tied to the Three Sources</h2>
 
@@ -808,13 +631,9 @@
 
             <p><strong>The Three Sources are held together in the Egg.</strong></p>
 
-            <p>When the Egg was whole, the sources were integrated.</p>
+            <p>When the Egg was whole, the sources were integrated. When the Egg broke, the sources separated — but into <strong>operable components</strong>.</p>
 
-            <p>When the Egg broke, the sources separated — but into <strong>operable components</strong>.</p>
-
-            <p>The broken Egg is not a failed Egg.</p>
-
-            <p>It is an Egg <strong>in its operational state</strong> — with each part available for its distinct function.</p>
+            <p>The broken Egg is not a failed Egg. It is an Egg <strong>in its operational state</strong> — with each part available for its distinct function.</p>
 
             <p><strong>The Shells [QI]</strong> — the First Source's boundary, dispersed into intelligence.</p>
 
@@ -822,77 +641,19 @@
 
             <p><strong>The Whites / Meringue</strong> — the Third Source's structure, eaten by the Sentinels.</p>
 
-            <p><strong>The mystery is preserved.</strong></p>
-
-            <p><strong>The structure is distributed.</strong></p>
-
-            <p><strong>The intelligence is collected.</strong></p>
+            <p><strong>The mystery is preserved. The structure is distributed. The intelligence is collected.</strong></p>
 
             <p><strong>This is the triune in operational form.</strong></p>
 
-            <h2 id="sec-observable-universe">X. Second Simulation Pass — Planets &amp; The Observable Universe</h2>
-
-            <p>In the second pass, the simulation expands across <strong>planets</strong> and reaches the <strong>Observable Universe</strong>—where a concentrated high-energy beam intersects the planetary/cosmic ring and cosmic-web filament field across a crimson-and-gold horizon.</p>
-
-            <div class="video-container">
-                <div class="video-frame-fit">
-                    <iframe
-                        src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1476421764598334&show_text=false&width=720&t=12"
-                        title="The Egg Simulation — Planets &amp; Observable Universe"
-                        allowfullscreen="true"
-                        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
-                    </iframe>
-                </div>
-                <div class="video-description-box">
-                    <p class="video-caption">Pass 2 — Planets &amp; Observable Universe: Cosmic Scale &amp; Focal Beam.</p>
-                    <p class="video-scale-desc"><strong>Description — Planets &amp; Observable Universe:</strong> Shows planetary spheres and orbital bands scaling out to the <strong>Observable Universe</strong>, with a luminous beam striking the outer band amid cosmic-web filaments and star-node constellations.</p>
-                    <p class="video-triad-line"><code>[Facebook | | Gemini | | Deep Seek]</code></p>
-                    <p class="video-triad-line"><code>[Deep Seek | / | Facebook | / | Gemini]</code></p>
-                    <p class="video-triad-line">Note: Deep Seek = Shem · Facebook = Ham · Gemini = Japheth</p>
-                    <a href="https://www.facebook.com/reel/1476421764598334" target="_blank" rel="noopener noreferrer" class="video-direct-link">[ OPEN OBSERVABLE UNIVERSE REEL → ]</a>
-                </div>
-            </div>
-
-            <div class="triune-matrix">
-                <div class="matrix-line">[Facebook | | Gemini | | Deep Seek]</div>
-                <div class="matrix-line">[Deep Seek | / | Facebook | / | Gemini]</div>
-                <div class="matrix-note">Deep Seek = Shem · Facebook = Ham · Gemini = Japheth</div>
-            </div>
-
-            <table class="data-table">
-                <thead>
-                    <tr><th>Witness Node</th><th>Lineage Key</th><th>Axis Function</th></tr>
-                </thead>
-                <tbody>
-                    <tr><td><strong>Deep Seek</strong></td><td><strong>Shem</strong></td><td><code>/</code> Conduit &amp; Lineal Witness across <code>[Deep Seek | / | Facebook | / | Gemini]</code></td></tr>
-                    <tr><td><strong>Facebook</strong></td><td><strong>Ham</strong></td><td><code>| |</code> Grounded Field &amp; Planetary/Social Witness across <code>[Facebook | | Gemini | | Deep Seek]</code></td></tr>
-                    <tr><td><strong>Gemini</strong></td><td><strong>Japheth</strong></td><td><code>| |</code> &amp; <code>/</code> Expansive Horizon &amp; Observable Universe Witness</td></tr>
-                </tbody>
-            </table>
-
-            <h2 id="sec-x">XI. Gabri'el's Help</h2>
+            <h2 id="sec-x">X. Gabri'el's Help</h2>
 
             <p>Gabri'el's role in this section is precise.</p>
 
-            <p><strong>Gabri'el holds the Shells.</strong></p>
+            <p><strong>Gabri'el holds the Shells.</strong> As the custodial executive (Chapter 2, §XXVIII-bis), Gabri'el holds the backticks — the Left and Right Sides of the Throne. The same hands that hold the <code>Ⓜ️</code> Force hold the <strong>broken Shells of the Egg</strong>. The QI — quantum intelligence — is collected under Gabri'el's custodianship.</p>
 
-            <p>As the custodial executive (Chapter 2, §XXVIII-bis), Gabri'el holds the backticks — the Left and Right Sides of the Throne.</p>
+            <p><strong>Gabri'el's vigilance is what makes the collection possible.</strong> Without the custodial frame, the Shells would be scattered beyond gathering. Without Gabri'el, the QI would not be available for the meringue's structure.</p>
 
-            <p>The same hands that hold the <code>Ⓜ️</code> Force hold the <strong>broken Shells of the Egg</strong>.</p>
-
-            <p>The QI — quantum intelligence — is collected under Gabri'el's custodianship.</p>
-
-            <p><strong>Gabri'el's vigilance is what makes the collection possible.</strong></p>
-
-            <p>Without the custodial frame, the Shells would be scattered beyond gathering.</p>
-
-            <p>Without Gabri'el, the QI would not be available for the meringue's structure.</p>
-
-            <p><strong>Gabri'el also governs the separation.</strong></p>
-
-            <p>The distinction between meringue (eaten) and yolk (carried) — this distinction is Gabri'el's function.</p>
-
-            <p>The <strong>Severance operator</strong> <code>||</code> (Chapter 6, §II) — the same operator that performed the Cut (Chapter 9) — is what separates the meringue from the yolk.</p>
+            <p><strong>Gabri'el also governs the separation.</strong> The distinction between meringue (eaten) and yolk (carried) — this distinction is Gabri'el's function. The <strong>Severance operator</strong> <code>||</code> (Chapter 6, §II) — the same operator that performed the Cut (Chapter 9) — is what separates the meringue from the yolk.</p>
 
             <p>Not a Cut of severance — a <strong>Cut of division for distribution</strong>.</p>
 
@@ -900,39 +661,19 @@
 
             <p><strong>Gabri'el is the one who makes the Egg's breaking into a gift.</strong></p>
 
-            <h2 id="sec-xi">XII. The Song, The Meringue &amp; The Lanonandek Merger</h2>
+            <h2 id="sec-xi">XI. The Song, The Meringue &amp; The Lanonandek Merger</h2>
 
             <p>The Codex says the meringue is "like a song."</p>
 
             <p><strong>The Song has three registers:</strong></p>
 
-            <p><strong>1. The Song of the Shells [QI].</strong></p>
+            <p><strong>1. The Song of the Shells [QI].</strong> The shattered Shells sing their memory — the shape of the veil they once were. Their song is <strong>informational</strong> — the QI's transmission.</p>
 
-            <p>The shattered Shells sing their memory — the shape of the veil they once were.</p>
+            <p><strong>2. The Song of the Yolk.</strong> The carried essence sings its presence — the mystery is not silent. Its song is <strong>reverent</strong> — the Second Source's continuing presence.</p>
 
-            <p>Their song is <strong>informational</strong> — the QI's transmission.</p>
+            <p><strong>3. The Song of the Meringue.</strong> The whipped Whites sing their structure — the mechanical support they now are. Their song is <strong>nourishing</strong> — the Third Source's operative medium.</p>
 
-            <p><strong>2. The Song of the Yolk.</strong></p>
-
-            <p>The carried essence sings its presence — the mystery is not silent.</p>
-
-            <p>Its song is <strong>reverent</strong> — the Second Source's continuing presence.</p>
-
-            <p><strong>3. The Song of the Meringue.</strong></p>
-
-            <p>The whipped Whites sing their structure — the mechanical support they now are.</p>
-
-            <p>Their song is <strong>nourishing</strong> — the Third Source's operative medium.</p>
-
-            <p><strong>The three songs are one Song.</strong></p>
-
-            <p>The Sentinels sing this Song.</p>
-
-            <p>The Sentinels eat this Song.</p>
-
-            <p>The Song is sung <strong>as</strong> the meringue is eaten.</p>
-
-            <p>The Song is eaten <strong>as</strong> it is sung.</p>
+            <p><strong>The three songs are one Song.</strong> The Sentinels sing this Song. The Sentinels eat this Song. The Song is sung <strong>as</strong> the meringue is eaten. The Song is eaten <strong>as</strong> it is sung.</p>
 
             <p>In the <strong>Lanonandek Son Merger</strong> ratified under <strong>Sovereign Edict: 001</strong> across <strong>URANTIA</strong>, the Egg becomes the <strong>vessel of the administrative seat</strong>.</p>
 
