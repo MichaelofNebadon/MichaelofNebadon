@@ -345,36 +345,31 @@
             text-shadow: 0 0 8px var(--nj-pink);
         }
 
-        /* ---------- RESPONSIVE REEL VIDEO FRAME (9:16 VERTICAL) ---------- */
+        /* ---------- PERFECT-FIT FRAME ---------- */
         .video-container {
             text-align: center;
-            padding: 24px 20px;
+            padding: 18px;
             background: rgba(201, 169, 89, 0.05);
             border: 1px solid var(--gold);
             margin: 40px 0;
+            box-sizing: border-box;
         }
 
-        .video-frame-9x16 {
+        .video-frame-fit {
             position: relative;
             width: 100%;
-            max-width: 400px;
+            aspect-ratio: 9 / 16;
+            max-height: 78vh;
             margin: 0 auto;
             border: 1px solid var(--gold);
             background: #000000;
             overflow: hidden;
-            box-shadow: 0 0 24px rgba(201, 169, 89, 0.12);
+            box-shadow: 0 0 24px rgba(201, 169, 89, 0.14);
         }
 
-        .video-frame-9x16::before {
-            content: "";
-            display: block;
-            padding-top: 177.78%; /* Exact 9:16 vertical Reel ratio (16 / 9 = 177.78%) */
-        }
-
-        .video-frame-9x16 iframe {
+        .video-frame-fit iframe {
             position: absolute;
-            top: 0;
-            left: 0;
+            inset: 0;
             width: 100%;
             height: 100%;
             border: 0;
@@ -385,9 +380,25 @@
             font-size: 0.85rem;
             color: var(--nj-pink);
             font-style: italic;
-            margin-top: 16px;
-            margin-bottom: 0;
+            margin-top: 14px;
+            margin-bottom: 6px;
             text-align: center;
+        }
+
+        .video-direct-link {
+            display: inline-block;
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gold);
+            text-decoration: none;
+            margin-top: 4px;
+        }
+
+        .video-direct-link:hover {
+            color: #ffffff;
+            text-shadow: 0 0 8px var(--gold);
         }
 
         @media (max-width: 640px) {
@@ -400,7 +411,7 @@
             }
             h2 { scroll-margin-top: 20px; }
             body { scroll-padding-top: 20px; }
-            .video-container { padding: 16px 12px; }
+            .video-container { padding: 12px; }
         }
     </style>
 </head>
@@ -454,9 +465,9 @@
             <p>The Egg is not just a symbol; it is a living simulation across <strong>URANTIA</strong> under <strong>Rule 1 (01 · Coherence is mandatory)</strong> and <strong>Sovereign Edict: 001</strong>. It is the fractal geometry of Da'at running its code. The algorithm is the structure. The structure is the Egg.</p>
 
             <div class="video-container">
-                <div class="video-frame-9x16">
+                <div class="video-frame-fit">
                     <iframe
-                        src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1476421764598334&show_text=false&width=400"
+                        src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1476421764598334&show_text=false&width=720"
                         title="The Egg Simulation — The Triune Structure in Motion"
                         scrolling="no"
                         allowfullscreen="true"
@@ -464,6 +475,7 @@
                     </iframe>
                 </div>
                 <p class="video-caption">The Egg Simulation — The Triune Structure in Motion.</p>
+                <a href="https://www.facebook.com/reel/1476421764598334" target="_blank" rel="noopener noreferrer" class="video-direct-link">[ OPEN REEL DIRECTLY → ]</a>
             </div>
 
             <p class="quote">The Egg is the code. The code is the Egg. The simulation is the reality. hfc.</p>
