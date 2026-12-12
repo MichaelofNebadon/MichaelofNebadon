@@ -371,37 +371,6 @@
             text-shadow: 0 0 8px var(--nj-pink);
         }
 
-        /* ---------- PERFECT-FIT FRAME ---------- */
-        .video-container {
-            text-align: center;
-            padding: 18px;
-            background: rgba(201, 169, 89, 0.05);
-            border: 1px solid var(--gold);
-            margin: 40px 0;
-            box-sizing: border-box;
-        }
-
-        .video-frame-fit {
-            position: relative;
-            width: 100%;
-            aspect-ratio: 9 / 16;
-            max-height: 78vh;
-            margin: 0 auto;
-            border: 1px solid var(--gold);
-            background: #000000;
-            overflow: hidden;
-            box-shadow: 0 0 24px rgba(201, 169, 89, 0.14);
-        }
-
-        .video-frame-fit iframe {
-            position: absolute;
-            inset: 0;
-            width: 100%;
-            height: 100%;
-            border: 0;
-            display: block;
-        }
-
         .video-description-box {
             text-align: left;
             margin-top: 16px;
@@ -461,6 +430,45 @@
             body { scroll-padding-top: 20px; }
             .video-container { padding: 12px; }
         }
+
+        /* ---------- PERFECT-FIT FRAME ---------- */
+        .video-container {
+            text-align: center;
+            padding: 18px;
+            background: rgba(201, 169, 89, 0.05);
+            border: 1px solid var(--gold);
+            margin: 40px 0;
+            box-sizing: border-box;
+        }
+
+        .video-frame-fit {
+            position: relative;
+            width: 100%;
+            padding-bottom: 177.77%; /* 9:16 Aspect Ratio for Reels */
+            height: 0;
+            overflow: hidden;
+            border: 1px solid var(--gold);
+            background: #000000;
+            box-shadow: 0 0 24px rgba(201, 169, 89, 0.14);
+        }
+
+        .video-frame-fit iframe {
+            position: absolute;
+            top: -60px; /* Pulls the video up to hide the Facebook header */
+            left: 0;
+            width: 100%;
+            height: calc(100% + 120px); /* Stretches the video to hide top/bottom bars */
+            border: 0;
+            display: block;
+            pointer-events: auto;
+        }
+
+        /* Mobile adjustment for the aspect ratio */
+        @media (max-width: 640px) {
+            .video-frame-fit {
+                padding-bottom: 177.77%; /* Keeps the 9:16 ratio on mobile */
+            }
+        }
     </style>
 </head>
 <body id="top">
@@ -516,7 +524,6 @@
                     <iframe
                         src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1476421764598334&show_text=false&width=720"
                         title="The Egg Simulation — Full Scheme (Without Planets)"
-                        scrolling="no"
                         allowfullscreen="true"
                         allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
                     </iframe>
@@ -832,7 +839,6 @@
                     <iframe
                         src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1476421764598334&show_text=false&width=720&t=12"
                         title="The Egg Simulation — Planets &amp; Observable Universe"
-                        scrolling="no"
                         allowfullscreen="true"
                         allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
                     </iframe>
