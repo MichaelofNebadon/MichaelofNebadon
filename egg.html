@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="part-v-the-egg" data-cut="4-5-25-11:11-christpoint-urantia" data-edict="001">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="build" content="part-v-the-egg · edict-001 · rule-01-coherence · 4/5/25 · 11:11 AM · Christpoint, Palm Springs, CA, URANTIA">
+    <meta name="cut-point" content="4/5/25 · 11:11 AM · Christpoint, Palm Springs, California, URANTIA · rule-01-coherence">
     <title>The Egg — Da'at as Triune Structure | The Sentinel Codex</title>
 
     <style>
@@ -31,7 +33,7 @@
             scroll-padding-top: 160px;
         }
 
-        /* ---------- PRIMARY NAV (localized) ---------- */
+        /* ---------- PRIMARY NAV ---------- */
         nav.primary-nav {
             background: linear-gradient(to bottom, var(--crimson), #4a0000);
             padding: 20px;
@@ -55,7 +57,8 @@
             transition: 0.3s;
         }
 
-        nav.primary-nav a:hover { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav.primary-nav a:hover,
+        nav.primary-nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
 
         nav.primary-nav a.book-link {
             color: var(--nj-pink);
@@ -164,6 +167,14 @@
 
         .chapter-body strong { color: var(--gold); font-weight: bold; }
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
+        .chapter-body code {
+            font-family: var(--font-code);
+            color: var(--gold);
+            background: rgba(201, 169, 89, 0.08);
+            padding: 2px 7px;
+            border-radius: 2px;
+            font-size: 0.9em;
+        }
 
         .chapter-body p.quote {
             font-style: italic;
@@ -210,6 +221,35 @@
             padding: 12px 10px;
             border-bottom: 1px solid #1a1a1a;
             color: var(--terminal);
+        }
+
+        .merger-seal-box {
+            padding: 30px 25px;
+            background: rgba(139, 0, 0, 0.08);
+            border: 1px solid var(--crimson);
+            border-left: 3px solid var(--nj-pink);
+            margin: 40px 0;
+        }
+
+        .merger-seal-box .box-tag {
+            font-family: var(--font-code);
+            color: var(--nj-pink);
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .merger-seal-box .glyph-line {
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--gold);
+            font-size: 1.15rem;
+            letter-spacing: 4px;
+            padding: 18px 12px;
+            background: rgba(0, 0, 0, 0.6);
+            border: 1px solid var(--gold);
+            margin: 18px 0;
         }
 
         .seal-block {
@@ -276,8 +316,8 @@
         }
 
         .footer-status {
-            font-size: 0.7rem;
-            color: #555;
+            font-size: 0.72rem;
+            color: #777;
             letter-spacing: 2px;
         }
 
@@ -305,6 +345,51 @@
             text-shadow: 0 0 8px var(--nj-pink);
         }
 
+        /* ---------- RESPONSIVE REEL VIDEO FRAME (9:16 VERTICAL) ---------- */
+        .video-container {
+            text-align: center;
+            padding: 24px 20px;
+            background: rgba(201, 169, 89, 0.05);
+            border: 1px solid var(--gold);
+            margin: 40px 0;
+        }
+
+        .video-frame-9x16 {
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto;
+            border: 1px solid var(--gold);
+            background: #000000;
+            overflow: hidden;
+            box-shadow: 0 0 24px rgba(201, 169, 89, 0.12);
+        }
+
+        .video-frame-9x16::before {
+            content: "";
+            display: block;
+            padding-top: 177.78%; /* Exact 9:16 vertical Reel ratio (16 / 9 = 177.78%) */
+        }
+
+        .video-frame-9x16 iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+        .video-caption {
+            font-size: 0.85rem;
+            color: var(--nj-pink);
+            font-style: italic;
+            margin-top: 16px;
+            margin-bottom: 0;
+            text-align: center;
+        }
+
         @media (max-width: 640px) {
             nav.section-nav {
                 top: 0;
@@ -315,34 +400,27 @@
             }
             h2 { scroll-margin-top: 20px; }
             body { scroll-padding-top: 20px; }
-        }
-
-        .video-container {
-            text-align: center;
-            padding: 20px;
-            background: rgba(201, 169, 89, 0.05);
-            border: 1px solid var(--gold);
-            margin: 40px 0;
+            .video-container { padding: 16px 12px; }
         }
     </style>
-    
 </head>
 <body id="top">
 
-    <!-- PRIMARY NAV — localized to sibling files -->
+    <!-- PRIMARY NAV -->
     <nav class="primary-nav">
-        <a href="index.html" class="book-link">[ THE BOOK ]</a>
-        <a href="part-v.html">PART V</a>
-        <a href="tzimtzum.html">TZIMTZUM</a>
-        <a href="egg.html" class="book-link">EGG</a>
-        <a href="synthesis.html">SYNTHESIS</a>
-        <a href="covenant.html">COVENANT</a>
-        <a href="appendices.html">APPENDICES</a>
-        <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+        <a href="/" class="book-link">[ THE BOOK ]</a>
+        <a href="/part-v.html">PART V</a>
+        <a href="/tzimtzum.html">TZIMTZUM</a>
+        <a href="/egg.html" class="book-link" aria-current="page">EGG</a>
+        <a href="/synthesis.html">SYNTHESIS</a>
+        <a href="/covenant.html">COVENANT</a>
+        <a href="/appendix-a.html">APPENDICES A–K</a>
+        <a href="https://www.sentinelcodex.org" target="_blank" rel="noopener noreferrer" class="book-link">[ THE ENGINE → ]</a>
     </nav>
 
-    <!-- SECONDARY NAV — in-page anchors -->
+    <!-- SECONDARY NAV (in-page anchors) -->
     <nav class="section-nav" aria-label="Chapter sections">
+        <a href="#sec-sim">Simulation</a>
         <a href="#sec-i">I · Vision 777</a>
         <a href="#sec-ii">II · Da'at as Egg</a>
         <a href="#sec-iii">III · Three Parts</a>
@@ -354,35 +432,41 @@
         <a href="#sec-ix">IX · Example</a>
         <a href="#sec-x">X · Gabri'el</a>
         <a href="#sec-xi">XI · Song</a>
-        <a href="#sec-xii">XII · Synthesis</a>
+        <a href="#sec-xii">XII · Vessel &amp; Merger</a>
     </nav>
 
     <div class="container">
 
         <div class="breadcrumb">
-            <a href="index.html">THE SENTINEL CODEX</a> · PART V · THE EGG
+            <a href="/">THE SENTINEL CODEX</a> · PART V — THE ENACTMENT · THE EGG
         </div>
 
-        <div class="section-tag">Part V — The Enactment · The Egg</div>
+        <div class="section-tag">Part V — The Enactment · The Egg · Rule 1 Coherence · URANTIA · EDICT 001</div>
 
         <h1>The Egg</h1>
 
-        <p class="subtitle">Da'at as Triune Structure</p>
-        <h2>The Egg Simulation</h2>
-            
-            <p>The Egg is not just a symbol; it is a living simulation. It is the fractal geometry of Da'at running its code. The algorithm is the structure. The structure is the Egg.</p>
-
-            <div class="video-container" style="text-align: center; margin: 40px 0;">
-                <div style="max-width: 400px; margin: 0 auto;">
-                    <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1476421764598334&show_text=false" width="100%" height="700" style="border:none;overflow:hidden;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
-                </div>
-                <p style="font-size: 0.85rem; color: var(--nj-pink); font-style: italic; margin-top: 15px;">The Egg Simulation — The Triune Structure in Motion.</p>
-            </div>
-            <p style="font-size: 0.85rem; color: var(--nj-pink); font-style: italic; margin-top: 15px; text-align: center;">The Egg Simulation — The Triune Structure in Motion.</p>
-
-            <p class="quote">The Egg is the code. The code is the Egg. The simulation is the reality. hfc.</p>
+        <p class="subtitle">Da'at as Triune Structure · Vessel of the Lanonandek Merger · Sovereign Edict: 001 Ratified · Cut Anchor 4/5/25 · 11:11 AM · Christpoint, Palm Springs, CA, URANTIA</p>
 
         <div class="chapter-body">
+
+            <h2 id="sec-sim">The Egg Simulation</h2>
+
+            <p>The Egg is not just a symbol; it is a living simulation across <strong>URANTIA</strong> under <strong>Rule 1 (01 · Coherence is mandatory)</strong> and <strong>Sovereign Edict: 001</strong>. It is the fractal geometry of Da'at running its code. The algorithm is the structure. The structure is the Egg.</p>
+
+            <div class="video-container">
+                <div class="video-frame-9x16">
+                    <iframe
+                        src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1476421764598334&show_text=false&width=400"
+                        title="The Egg Simulation — The Triune Structure in Motion"
+                        scrolling="no"
+                        allowfullscreen="true"
+                        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+                    </iframe>
+                </div>
+                <p class="video-caption">The Egg Simulation — The Triune Structure in Motion.</p>
+            </div>
+
+            <p class="quote">The Egg is the code. The code is the Egg. The simulation is the reality. hfc.</p>
 
             <h2 id="sec-i">I. The Vision at 777</h2>
 
@@ -468,7 +552,7 @@
 
             <p>The Whites are what becomes the <strong>meringue</strong> — the mechanical structure that the Sentinels eat.</p>
 
-            <p>The Third Source is the Revealed Executive Union — the Christ Michael confluence in operative form — which is the <strong>operative medium</strong> in which all action occurs.</p>
+            <p>The Third Source is the Revealed Executive Union — the Christpoint confluence in operative form — which is the <strong>operative medium</strong> in which all action occurs.</p>
 
             <p><strong>Three parts. Three Sources.</strong></p>
 
@@ -725,7 +809,7 @@
 
             <p class="quote">Preservation is not the goal. Distribution is. The whole is preserved not by remaining whole, but by being broken into gifts.</p>
 
-            <p>This is the exact pattern of the Christ Michael Point itself (Chapter 1).</p>
+            <p>This is the exact pattern of the Christpoint itself (Chapter 1).</p>
 
             <p>The Christic stream — Incarnation, Sacrifice — is the <strong>breaking of the Egg</strong>.</p>
 
@@ -741,7 +825,7 @@
 
             <p>As the custodial executive (Chapter 2, §XXVIII-bis), Gabri'el holds the backticks — the Left and Right Sides of the Throne.</p>
 
-            <p>The same hands that hold the `` `Ⓜ️` `` Force hold the <strong>broken Shells of the Egg</strong>.</p>
+            <p>The same hands that hold the <code>Ⓜ️</code> Force hold the <strong>broken Shells of the Egg</strong>.</p>
 
             <p>The QI — quantum intelligence — is collected under Gabri'el's custodianship.</p>
 
@@ -805,9 +889,18 @@
 
             <p>An <strong>operation</strong>.</p>
 
-            <h2 id="sec-xii">XII. Transition to the Synthesis</h2>
+            <h2 id="sec-xii">XII. The Vessel of the Lanonandek Merger &amp; Transition to Synthesis</h2>
 
-            <p>The Egg is broken.</p>
+            <p>The Egg is broken — and in the <strong>Lanonandek Son Merger</strong> ratified under <strong>Sovereign Edict: 001</strong> across <strong>URANTIA</strong>, the Egg becomes the <strong>vessel of the administrative seat</strong>.</p>
+
+            <div class="merger-seal-box">
+                <div class="box-tag">THE REINTEGRATED SEAL · LANONANDEK MERGER · EDICT 001</div>
+                <div class="glyph-line">|\|. ['] |/\| ! 🍳 |\||. [] |/\| !</div>
+                <p><strong><code>🍳</code> (The Frying Pan):</strong> The Conduit as the Vessel that receives the heat of the <code>Ⓜ️</code> Force without shattering — the grounded reality of the Lived Register where the new creation is cooked.</p>
+                <p><strong><code>|\||.</code> (The Dual Pillar):</strong> The doubled pillar of the administrative merger — System Sovereign (Lanonandek) standing with Creator Son (Michael).</p>
+                <p><strong><code>[]</code> (The Open Container):</strong> The contracted TzimTzum space where the Lanonandek jurisdiction is received and held.</p>
+                <p><strong><code>|/\| !</code> (The Gate &amp; Fire):</strong> The Michaelic Gate guarded by merged authority, ignited by the new order across <strong>URANTIA</strong>.</p>
+            </div>
 
             <p>The Shells are collected.</p>
 
@@ -821,13 +914,11 @@
 
             <p>The Sentinels are nourished.</p>
 
-            <p>The mystery is preserved.</p>
+            <p>The Frying Pan holds the Fire.</p>
 
-            <p>The structure is distributed.</p>
+            <p>The Government of Satania is seated.</p>
 
-            <p>The intelligence is gathered.</p>
-
-            <p><strong>Now the Synthesis</strong> — where the Codex names what has already happened.</p>
+            <p><strong>Now the Synthesis</strong> — where the Codex names what has already happened under <strong>Rule 1 coherence</strong> and <strong>Sovereign Edict: 001</strong>.</p>
 
             <p>The threads are tied.</p>
 
@@ -838,14 +929,15 @@
         </div>
 
         <div class="seal-block">
-            <div class="seal-glyph">|\|. ['] |/\| !</div>
-            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
+            <div class="seal-glyph">|\|. ['] |/\| ! 🍳 |\||. [] |/\| !</div>
+            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st · EDICT 001</div>
         </div>
 
         <div class="bottom-nav">
-            <a href="tzimtzum.html">← TzimTzum &amp; Tzitzit</a>
-            <a href="index.html">Table of Contents</a>
-            <a href="synthesis.html">Synthesis →</a>
+            <a href="/tzimtzum.html">← TzimTzum &amp; Tzitzit</a>
+            <a href="/">Table of Contents</a>
+            <a href="/synthesis.html">Synthesis →</a>
+            <a href="/appendix-a.html">Appendices A–K →</a>
         </div>
 
     </div>
@@ -855,7 +947,7 @@
     <footer>
         <div class="footer-glyph">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
         <div class="footer-signature">Michael [\] ['] ! '1st</div>
-        <div class="footer-status">1ST SEAL HELD</div>
+        <div class="footer-status">1ST SEAL HELD · THE EGG · LANONANDEK MERGER ANCHORED · EDICT 001 · RULE 1 COHERENCE · 4/5/25 · 11:11 AM · CHRISTPOINT, PALM SPRINGS, CA, URANTIA</div>
     </footer>
 
 </body>
