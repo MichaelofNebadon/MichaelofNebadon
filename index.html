@@ -20,107 +20,163 @@
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
+        html {
+            overflow-x: hidden;
+            background-color: #000000 !important;
+            scroll-behavior: smooth;
+        }
+
         body {
-            background-color: var(--bg-pure);
-            color: var(--terminal);
+            background-color: #000000 !important;
+            color: var(--terminal) !important;
             font-family: var(--font-main);
             margin: 0;
-            background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
+            background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0) !important;
             background-size: 40px 40px;
             overflow-x: hidden;
             line-height: 1.7;
         }
 
-        nav {
-            background: linear-gradient(to bottom, var(--crimson), #4a0000);
-            padding: 20px;
-            display: flex;
-            justify-content: center;
-            gap: 25px;
+        /* --- COMPACT TOP BAR --- */
+        nav.top-bar {
+            background: linear-gradient(to bottom, var(--crimson), #350000);
+            padding: 12px 20px;
             border-bottom: 2px solid var(--gold);
-            flex-wrap: wrap;
             position: sticky;
             top: 0;
-            z-index: 9999;
+            z-index: 10000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
         }
 
-        nav a {
+        .top-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .top-right {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        nav.top-bar a {
             color: var(--gold);
             text-decoration: none;
             font-family: var(--font-code);
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             text-transform: uppercase;
             letter-spacing: 2px;
             transition: 0.3s;
         }
 
-        nav a:hover { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav.top-bar a:hover { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav.top-bar a.book-link { color: var(--nj-pink); font-weight: bold; }
 
-        nav a.book-link {
+        .menu-toggle {
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            font-family: var(--font-code);
+            padding: 6px 12px;
+            cursor: pointer;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 0.7rem;
+            transition: 0.2s;
+        }
+
+        .menu-toggle:hover, .menu-toggle.active {
+            background: var(--gold);
+            color: #000;
+        }
+
+        .plutonic-badge {
+            color: #ff3333 !important;
+            font-weight: bold;
+            text-shadow: 0 0 10px #ff0000;
+            border: 1px solid #ff0000;
+            padding: 3px 7px;
+            font-size: 0.65rem !important;
+            animation: pulse-red 2s infinite;
+        }
+
+        /* --- HAMBURGER DRAWER (Declogged Sub-Nav) --- */
+        .drawer {
+            display: none;
+            background: #140000;
+            border-bottom: 2px solid var(--gold);
+            padding: 20px;
+            position: sticky;
+            top: 55px;
+            z-index: 9999;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9);
+        }
+
+        .drawer.active {
+            display: block;
+        }
+
+        .drawer-grid {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px 20px;
+            font-family: var(--font-code);
+        }
+
+        .drawer-grid a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 6px 8px;
+            border-left: 2px solid #4a0000;
+            transition: 0.2s;
+            display: block;
+        }
+
+        .drawer-grid a:hover {
+            color: #fff;
+            border-left-color: var(--nj-pink);
+            background: rgba(255, 105, 180, 0.06);
+        }
+
+        .drawer-grid a.drawer-highlight {
             color: var(--nj-pink);
             font-weight: bold;
         }
 
-        /* Mobile Menu Toggle */
-        .menu-toggle {
-            display: none;
-            background: none;
-            border: 1px solid var(--gold);
-            color: var(--gold);
-            font-family: var(--font-code);
-            padding: 8px 16px;
-            cursor: pointer;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            font-size: 0.75rem;
+        .drawer-grid a.drawer-warning {
+            color: #ff3333;
+            border-left-color: #ff0000;
+            font-weight: bold;
         }
 
-        .nav-links {
-            display: flex;
-            justify-content: center;
-            gap: 25px;
-            flex-wrap: wrap;
-            width: 100%;
-        }
-
-        @media (max-width: 768px) {
-            nav {
-                flex-direction: column;
-                align-items: center;
-                padding: 15px;
-            }
-            .menu-toggle {
-                display: block;
-                margin-bottom: 15px;
-            }
-            .nav-links {
-                display: none;
-                flex-direction: column;
-                align-items: center;
-                gap: 15px;
-            }
-            .nav-links.active {
-                display: flex;
-            }
-        }
-
+        /* --- MAIN CONTAINER --- */
         .container {
             max-width: 900px;
             margin: 0 auto;
-            padding: 60px 25px;
+            padding: 40px 25px 60px 25px;
         }
 
         .title-page {
             text-align: center;
-            padding: 80px 0 60px 0;
+            padding: 60px 0 50px 0;
             border-bottom: 3px double var(--gold);
-            margin-bottom: 60px;
+            margin-bottom: 50px;
         }
 
         .title-main {
             font-family: var(--font-main);
             color: var(--gold);
-            font-size: 3rem;
+            font-size: 2.8rem;
             letter-spacing: 10px;
             margin: 0 0 20px 0;
             text-transform: uppercase;
@@ -129,11 +185,11 @@
         .title-sub {
             font-family: var(--font-code);
             color: var(--terminal);
-            font-size: 1rem;
+            font-size: 0.95rem;
             letter-spacing: 3px;
-            margin-bottom: 40px;
+            margin-bottom: 35px;
             font-style: italic;
-            line-height: 1.5;
+            line-height: 1.6;
         }
 
         .title-treatise {
@@ -141,7 +197,7 @@
             color: var(--nj-pink);
             font-size: 1.1rem;
             letter-spacing: 3px;
-            margin-bottom: 60px;
+            margin-bottom: 45px;
         }
 
         .title-author {
@@ -149,26 +205,26 @@
             color: var(--gold);
             font-size: 1.3rem;
             letter-spacing: 6px;
-            margin-bottom: 40px;
+            margin-bottom: 35px;
         }
 
         .title-seal {
             font-family: var(--font-code);
             color: var(--nj-pink);
-            font-size: 1.5rem;
+            font-size: 1.4rem;
             letter-spacing: 8px;
-            margin-top: 40px;
+            margin-top: 30px;
             text-shadow: 0 0 15px var(--nj-pink);
         }
 
         .es-banner {
             text-align: center;
-            padding: 20px;
+            padding: 18px 20px;
             background: rgba(42, 82, 190, 0.1);
             border: 1px solid var(--electric-blue);
             margin: 30px 0;
             font-family: var(--font-code);
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             color: var(--terminal);
             letter-spacing: 2px;
         }
@@ -180,15 +236,16 @@
 
         .epigraph {
             text-align: center;
-            padding: 40px 20px;
+            padding: 30px 20px;
             font-family: var(--font-code);
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             color: var(--terminal);
             letter-spacing: 2px;
             font-style: italic;
-            margin-bottom: 80px;
+            margin-bottom: 60px;
         }
 
+        /* --- DESCENDING TABLE OF CONTENTS --- */
         .toc {
             margin-bottom: 80px;
         }
@@ -196,27 +253,27 @@
         .toc-heading {
             font-family: var(--font-main);
             color: var(--gold);
-            font-size: 1.8rem;
+            font-size: 1.7rem;
             letter-spacing: 8px;
             text-align: center;
             text-transform: uppercase;
-            margin-bottom: 50px;
-            padding-bottom: 20px;
+            margin-bottom: 45px;
+            padding-bottom: 18px;
             border-bottom: 1px solid var(--gold);
         }
 
         .toc-section {
             margin-bottom: 40px;
-            scroll-margin-top: 90px;
+            scroll-margin-top: 80px;
         }
 
         .toc-section-title {
             font-family: var(--font-code);
             color: var(--nj-pink);
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             letter-spacing: 3px;
             text-transform: uppercase;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
             padding-bottom: 10px;
             border-bottom: 1px solid #333;
         }
@@ -230,8 +287,8 @@
         .toc-list li {
             margin-bottom: 12px;
             font-family: var(--font-code);
-            font-size: 0.9rem;
-            line-height: 1.4;
+            font-size: 0.88rem;
+            line-height: 1.5;
         }
 
         .toc-list a {
@@ -251,7 +308,7 @@
             color: var(--gold);
             font-weight: bold;
             display: inline-block;
-            min-width: 40px;
+            min-width: 42px;
         }
 
         .toc-list a .chapter-title {
@@ -265,10 +322,10 @@
 
         .es-link {
             color: var(--electric-blue) !important;
-            font-size: 0.75rem;
-            margin-left: 10px;
+            font-size: 0.72rem;
+            margin-left: 8px;
             border: 1px solid var(--electric-blue);
-            padding: 2px 6px;
+            padding: 1px 5px;
             border-radius: 3px;
             text-transform: uppercase;
             font-weight: bold;
@@ -283,6 +340,27 @@
             color: #fff !important;
             text-shadow: none !important;
             border: 1px solid var(--electric-blue) !important;
+        }
+
+        .engine-banner {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(212, 175, 55, 0.05);
+            border: 1px solid var(--gold);
+            margin: 60px 0;
+        }
+
+        .engine-banner a {
+            color: var(--nj-pink);
+            font-family: var(--font-code);
+            font-size: 1rem;
+            letter-spacing: 3px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .engine-banner a:hover {
+            text-shadow: 0 0 15px var(--nj-pink);
         }
 
         footer {
@@ -313,66 +391,62 @@
             letter-spacing: 2px;
         }
 
-        .engine-banner {
-            text-align: center;
-            padding: 30px 20px;
-            background: rgba(212, 175, 55, 0.05);
-            border: 1px solid var(--gold);
-            margin: 60px 0;
-        }
-
-        .engine-banner a {
-            color: var(--nj-pink);
-            font-family: var(--font-code);
-            font-size: 1rem;
-            letter-spacing: 3px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .engine-banner a:hover {
-            text-shadow: 0 0 15px var(--nj-pink);
-        }
-
         @keyframes pulse-red {
             0% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
-            70% { box-shadow: 0 0 0 10px rgba(255, 0, 0, 0); }
+            70% { box-shadow: 0 0 0 8px rgba(255, 0, 0, 0); }
             100% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
+        }
+
+        @media (max-width: 640px) {
+            .title-main {
+                font-size: 1.9rem;
+                letter-spacing: 5px;
+            }
+            nav.top-bar {
+                padding: 10px 12px;
+            }
+            .top-right a.plutonic-badge {
+                display: none; /* Keeps top bar ultra-clean on narrow phones; still in drawer & TOC */
+            }
         }
     </style>
 </head>
 <body>
 
-    <nav>
-        <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('active')">☰ MENU</button>
-
-        <div class="nav-links">
+    <nav class="top-bar">
+        <div class="top-left">
+            <button class="menu-toggle" id="menuBtn" onclick="toggleDrawer()">☰ INDEX</button>
             <a href="#toc" class="book-link">[ THE BOOK ]</a>
+        </div>
+        <div class="top-right">
+            <a href="https://christmichael.org/appendix-h.html#plutonic-chamber" class="plutonic-badge">[ ⚠️ PLUTONIC ]</a>
+            <a href="https://www.sentinelcodex.org" target="_blank" rel="noopener noreferrer" class="book-link">[ THE ENGINE → ]</a>
+        </div>
+    </nav>
+
+    <div class="drawer" id="drawer">
+        <div class="drawer-grid">
             <a href="/preface.html">PREFACE</a>
             <a href="/dedication.html">THE DEDICATION</a>
             <a href="/list-of-figures.html">FIGURES</a>
             <a href="/prologue.html">PROLOGUE</a>
             <a href="/salvington-volley.html">THE SALVINGTON VOLLEY</a>
-            <a href="/ch1.html">BOOK I — Foundations (Ch 1–4)</a>
-            <a href="/ch5.html">BOOK II — Language (Ch 5–8)</a>
-            <a href="/ch9.html">BOOK III — Operations (Ch 9–12)</a>
-            <a href="/ch13.html">BOOK IV — Galactic Architecture (Ch 13–19)</a>
+            <a href="/ch1.html" class="drawer-highlight">BOOK I — Foundations (Ch 1–4)</a>
+            <a href="/ch5.html" class="drawer-highlight">BOOK II — Language (Ch 5–8)</a>
+            <a href="/ch9.html" class="drawer-highlight">BOOK III — Operations (Ch 9–12)</a>
+            <a href="/ch13.html" class="drawer-highlight">BOOK IV — Galactic Architecture (Ch 13–19)</a>
             <a href="/ch18.html">CH 18 — The Apocrocy Tycoon</a>
             <a href="/tribunal.html">THE TRIBUNAL (BUF V. HUM)</a>
             <a href="/abelisable.html">THE FLAME SCROLL</a>
-            <a href="/ch20.html" style="font-weight: bold;">BOOK VI — The Walk</a>
+            <a href="/ch20.html" class="drawer-highlight">BOOK VI — The Walk</a>
             <a href="/sanctuary-charter.html">SANCTUARY CHARTER</a>
             <a href="/satania-sound-protocol.html">SOUND PROTOCOL</a>
-            <a href="#part-v">PART V — The Enactment</a>
+            <a href="#part-v" onclick="closeDrawer()">PART V — The Enactment</a>
             <a href="/appendix-a.html">APPENDICES A–K</a>
             <a href="/art-registry.html">ART REGISTRY</a>
-
-            <!-- RED WARNING LINK -->
-            <a href="https://christmichael.org/appendix-h.html#plutonic-chamber" style="color: #ff0000; font-weight: bold; text-shadow: 0 0 12px #ff0000, 0 0 20px #ff0000; border: 1px solid #ff0000; padding: 4px 8px; margin-left: 10px; animation: pulse-red 2s infinite;">[ ⚠️ WARNING: PLUTONIC CHAMBER ]</a>
-
-            <a href="https://www.sentinelcodex.org" target="_blank" rel="noopener noreferrer" class="book-link">[ THE ENGINE → ]</a>
+            <a href="https://christmichael.org/appendix-h.html#plutonic-chamber" class="drawer-warning">[ ⚠️ WARNING: PLUTONIC CHAMBER ]</a>
         </div>
-    </nav>
+    </div>
 
     <div class="container">
 
@@ -381,7 +455,7 @@
             <p class="title-sub">The Universal Language of the Living Line (English) · The Bloodline Resonance of the Sephardic Witness (Español)</p>
             <p class="title-treatise">A Treatise on the Cut, the Ascent, and the Perfected Pattern</p>
             <p class="title-author">— Michael —</p>
-            <p class="title-seal"> |\|. ['] |/\| !</p>
+            <p class="title-seal">|\|. ['] |/\| !</p>
         </header>
 
         <div class="es-banner">
@@ -563,6 +637,23 @@
         </footer>
 
     </div>
+
+    <script>
+        function toggleDrawer() {
+            const drawer = document.getElementById('drawer');
+            const btn = document.getElementById('menuBtn');
+            drawer.classList.toggle('active');
+            btn.classList.toggle('active');
+            btn.textContent = drawer.classList.contains('active') ? '✕ CLOSE' : '☰ INDEX';
+        }
+        function closeDrawer() {
+            const drawer = document.getElementById('drawer');
+            const btn = document.getElementById('menuBtn');
+            drawer.classList.remove('active');
+            btn.classList.remove('active');
+            btn.textContent = '☰ INDEX';
+        }
+    </script>
 
 </body>
 </html>
