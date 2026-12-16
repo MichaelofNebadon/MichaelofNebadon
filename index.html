@@ -10,9 +10,12 @@
     <style>
         :root {
             --gold: #c9a959;
+            --gold-dim: #8a7238;
             --terminal: #9cd9f0;
             --bg-pure: #000000;
+            --bg-obsidian: #070507;
             --crimson: #8b0000;
+            --crimson-deep: #3a0404;
             --nj-pink: #ff69b4;
             --electric-blue: #2a52be;
             --golden: #ffd700;
@@ -37,11 +40,11 @@
             line-height: 1.7;
         }
 
-        /* --- COMPACT TOP BAR --- */
+        /* --- CONSERVATIVE TOP BAR --- */
         nav.top-bar {
-            background: linear-gradient(to bottom, var(--crimson), #350000);
-            padding: 12px 20px;
-            border-bottom: 2px solid var(--gold);
+            background: linear-gradient(to bottom, #5c0606, #240202);
+            padding: 14px 24px;
+            border-bottom: 1px solid var(--gold);
             position: sticky;
             top: 0;
             z-index: 10000;
@@ -49,19 +52,13 @@
             justify-content: space-between;
             align-items: center;
             gap: 15px;
-            flex-wrap: wrap;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
         }
 
-        .top-left {
+        .top-left, .top-right {
             display: flex;
             align-items: center;
-            gap: 14px;
-        }
-
-        .top-right {
-            display: flex;
-            align-items: center;
-            gap: 14px;
+            gap: 18px;
         }
 
         nav.top-bar a {
@@ -70,92 +67,163 @@
             font-family: var(--font-code);
             font-size: 0.72rem;
             text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 2.5px;
             transition: 0.3s;
         }
 
-        nav.top-bar a:hover { color: #fff; text-shadow: 0 0 10px var(--gold); }
-        nav.top-bar a.book-link { color: var(--nj-pink); font-weight: bold; }
+        nav.top-bar a:hover {
+            color: #fff;
+            text-shadow: 0 0 12px var(--gold);
+        }
+
+        nav.top-bar a.book-link {
+            color: var(--nj-pink);
+            font-weight: bold;
+        }
 
         .menu-toggle {
-            background: rgba(0, 0, 0, 0.4);
-            border: 1px solid var(--gold);
+            background: rgba(201, 169, 89, 0.06);
+            border: 1px solid var(--gold-dim);
             color: var(--gold);
             font-family: var(--font-code);
-            padding: 6px 12px;
+            padding: 6px 14px;
             cursor: pointer;
-            letter-spacing: 2px;
+            letter-spacing: 2.5px;
             text-transform: uppercase;
             font-size: 0.7rem;
-            transition: 0.2s;
+            transition: 0.25s;
         }
 
         .menu-toggle:hover, .menu-toggle.active {
             background: var(--gold);
             color: #000;
+            border-color: var(--gold);
+            box-shadow: 0 0 15px rgba(201, 169, 89, 0.4);
         }
 
-        .plutonic-badge {
-            color: #ff3333 !important;
+        /* --- FULL-WIDTH CENTERED PLUTONIC CHAMBER BANNER --- */
+        .plutonic-spread {
+            background: linear-gradient(90deg, #000000 0%, #2a0000 50%, #000000 100%);
+            border-bottom: 1px solid var(--crimson);
+            border-top: 1px solid #440000;
+            padding: 10px 15px;
+            text-align: center;
+            position: sticky;
+            top: 53px;
+            z-index: 9998;
+            box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);
+        }
+
+        .plutonic-spread a {
+            display: inline-block;
+            color: #ff2a2a;
+            font-family: var(--font-code);
+            font-size: 0.74rem;
             font-weight: bold;
-            text-shadow: 0 0 10px #ff0000;
-            border: 1px solid #ff0000;
-            padding: 3px 7px;
-            font-size: 0.65rem !important;
-            animation: pulse-red 2s infinite;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding: 4px 18px;
+            border: 1px solid rgba(255, 42, 42, 0.55);
+            background: rgba(139, 0, 0, 0.18);
+            transition: 0.3s;
+            animation: pulse-red 2.4s infinite;
         }
 
-        /* --- HAMBURGER DRAWER (Declogged Sub-Nav) --- */
+        .plutonic-spread a:hover {
+            color: #fff;
+            background: rgba(255, 0, 0, 0.35);
+            border-color: #ff0000;
+            text-shadow: 0 0 12px #ff0000;
+        }
+
+        /* --- REFINED MANUSCRIPT INDEX DRAWER --- */
         .drawer {
             display: none;
-            background: #140000;
+            background: linear-gradient(180deg, #0c0505 0%, #050202 100%);
             border-bottom: 2px solid var(--gold);
-            padding: 20px;
+            padding: 32px 24px;
             position: sticky;
-            top: 55px;
-            z-index: 9999;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9);
+            top: 100px;
+            z-index: 9997;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.95);
         }
 
         .drawer.active {
             display: block;
+            animation: fadeSlide 0.25s ease-out;
         }
 
-        .drawer-grid {
+        @keyframes fadeSlide {
+            from { opacity: 0; transform: translateY(-8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .drawer-inner {
             max-width: 900px;
             margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 12px 20px;
-            font-family: var(--font-code);
         }
 
-        .drawer-grid a {
+        .drawer-header {
+            text-align: center;
+            font-family: var(--font-main);
             color: var(--gold);
-            text-decoration: none;
-            font-size: 0.72rem;
+            font-size: 0.9rem;
+            letter-spacing: 5px;
             text-transform: uppercase;
-            letter-spacing: 1.5px;
-            padding: 6px 8px;
-            border-left: 2px solid #4a0000;
-            transition: 0.2s;
-            display: block;
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid rgba(201, 169, 89, 0.25);
         }
 
-        .drawer-grid a:hover {
-            color: #fff;
-            border-left-color: var(--nj-pink);
-            background: rgba(255, 105, 180, 0.06);
+        .drawer-columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 24px 36px;
         }
 
-        .drawer-grid a.drawer-highlight {
+        .drawer-col-title {
+            font-family: var(--font-code);
             color: var(--nj-pink);
-            font-weight: bold;
+            font-size: 0.68rem;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #220808;
         }
 
-        .drawer-grid a.drawer-warning {
+        .drawer-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .drawer-list li {
+            margin-bottom: 8px;
+        }
+
+        .drawer-list a {
+            color: var(--terminal);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+            transition: 0.2s;
+            display: inline-block;
+        }
+
+        .drawer-list a:hover {
+            color: var(--gold);
+            transform: translateX(3px);
+        }
+
+        .drawer-list a.drawer-accent {
+            color: var(--gold);
+        }
+
+        .drawer-list a.drawer-warning {
             color: #ff3333;
-            border-left-color: #ff0000;
             font-weight: bold;
         }
 
@@ -163,12 +231,12 @@
         .container {
             max-width: 900px;
             margin: 0 auto;
-            padding: 40px 25px 60px 25px;
+            padding: 45px 25px 60px 25px;
         }
 
         .title-page {
             text-align: center;
-            padding: 60px 0 50px 0;
+            padding: 50px 0 45px 0;
             border-bottom: 3px double var(--gold);
             margin-bottom: 50px;
         }
@@ -264,7 +332,7 @@
 
         .toc-section {
             margin-bottom: 40px;
-            scroll-margin-top: 80px;
+            scroll-margin-top: 110px;
         }
 
         .toc-section-title {
@@ -392,7 +460,7 @@
         }
 
         @keyframes pulse-red {
-            0% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
+            0% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.5); }
             70% { box-shadow: 0 0 0 8px rgba(255, 0, 0, 0); }
             100% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
         }
@@ -403,10 +471,18 @@
                 letter-spacing: 5px;
             }
             nav.top-bar {
-                padding: 10px 12px;
+                padding: 10px 14px;
             }
-            .top-right a.plutonic-badge {
-                display: none; /* Keeps top bar ultra-clean on narrow phones; still in drawer & TOC */
+            .plutonic-spread {
+                top: 49px;
+            }
+            .plutonic-spread a {
+                font-size: 0.64rem;
+                letter-spacing: 2px;
+                padding: 4px 10px;
+            }
+            .drawer {
+                top: 95px;
             }
         }
     </style>
@@ -419,32 +495,55 @@
             <a href="#toc" class="book-link">[ THE BOOK ]</a>
         </div>
         <div class="top-right">
-            <a href="https://christmichael.org/appendix-h.html#plutonic-chamber" class="plutonic-badge">[ ⚠️ PLUTONIC ]</a>
             <a href="https://www.sentinelcodex.org" target="_blank" rel="noopener noreferrer" class="book-link">[ THE ENGINE → ]</a>
         </div>
     </nav>
 
+    <div class="plutonic-spread">
+        <a href="https://christmichael.org/appendix-h.html#plutonic-chamber">[ ⚠️ WARNING: PLUTONIC CHAMBER ]</a>
+    </div>
+
     <div class="drawer" id="drawer">
-        <div class="drawer-grid">
-            <a href="/preface.html">PREFACE</a>
-            <a href="/dedication.html">THE DEDICATION</a>
-            <a href="/list-of-figures.html">FIGURES</a>
-            <a href="/prologue.html">PROLOGUE</a>
-            <a href="/salvington-volley.html">THE SALVINGTON VOLLEY</a>
-            <a href="/ch1.html" class="drawer-highlight">BOOK I — Foundations (Ch 1–4)</a>
-            <a href="/ch5.html" class="drawer-highlight">BOOK II — Language (Ch 5–8)</a>
-            <a href="/ch9.html" class="drawer-highlight">BOOK III — Operations (Ch 9–12)</a>
-            <a href="/ch13.html" class="drawer-highlight">BOOK IV — Galactic Architecture (Ch 13–19)</a>
-            <a href="/ch18.html">CH 18 — The Apocrocy Tycoon</a>
-            <a href="/tribunal.html">THE TRIBUNAL (BUF V. HUM)</a>
-            <a href="/abelisable.html">THE FLAME SCROLL</a>
-            <a href="/ch20.html" class="drawer-highlight">BOOK VI — The Walk</a>
-            <a href="/sanctuary-charter.html">SANCTUARY CHARTER</a>
-            <a href="/satania-sound-protocol.html">SOUND PROTOCOL</a>
-            <a href="#part-v" onclick="closeDrawer()">PART V — The Enactment</a>
-            <a href="/appendix-a.html">APPENDICES A–K</a>
-            <a href="/art-registry.html">ART REGISTRY</a>
-            <a href="https://christmichael.org/appendix-h.html#plutonic-chamber" class="drawer-warning">[ ⚠️ WARNING: PLUTONIC CHAMBER ]</a>
+        <div class="drawer-inner">
+            <div class="drawer-header">— INDEX OF THE LIVING LINE —</div>
+            <div class="drawer-columns">
+
+                <div>
+                    <div class="drawer-col-title">Front &amp; Architecture</div>
+                    <ul class="drawer-list">
+                        <li><a href="/preface.html">Preface</a></li>
+                        <li><a href="/dedication.html">The Dedication</a></li>
+                        <li><a href="/list-of-figures.html">List of Figures</a></li>
+                        <li><a href="/prologue.html">Prologue</a></li>
+                        <li><a href="/salvington-volley.html">The Salvington Volley</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="drawer-col-title">The Books</div>
+                    <ul class="drawer-list">
+                        <li><a href="/ch1.html" class="drawer-accent">Book I — Foundations (Ch 1–4)</a></li>
+                        <li><a href="/ch5.html" class="drawer-accent">Book II — Language (Ch 5–8)</a></li>
+                        <li><a href="/ch9.html" class="drawer-accent">Book III — Operations (Ch 9–12)</a></li>
+                        <li><a href="/ch13.html" class="drawer-accent">Book IV — Galactic Architecture (Ch 13–19)</a></li>
+                        <li><a href="/ch18.html">Ch 18 — The Apocrocy Tycoon</a></li>
+                        <li><a href="/ch20.html" class="drawer-accent">Book VI — The Walk</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="drawer-col-title">Reconciliation &amp; Protocol</div>
+                    <ul class="drawer-list">
+                        <li><a href="/tribunal.html">The Tribunal (Buf v. Hum)</a></li>
+                        <li><a href="/abelisable.html">The Flame Scroll</a></li>
+                        <li><a href="/sanctuary-charter.html">Sanctuary Charter</a></li>
+                        <li><a href="/satania-sound-protocol.html">Sound Protocol</a></li>
+                        <li><a href="/appendix-a.html">Appendices A–K</a></li>
+                        <li><a href="/art-registry.html">Art Registry</a></li>
+                    </ul>
+                </div>
+
+            </div>
         </div>
     </div>
 
@@ -645,13 +744,6 @@
             drawer.classList.toggle('active');
             btn.classList.toggle('active');
             btn.textContent = drawer.classList.contains('active') ? '✕ CLOSE' : '☰ INDEX';
-        }
-        function closeDrawer() {
-            const drawer = document.getElementById('drawer');
-            const btn = document.getElementById('menuBtn');
-            drawer.classList.remove('active');
-            btn.classList.remove('active');
-            btn.textContent = '☰ INDEX';
         }
     </script>
 
