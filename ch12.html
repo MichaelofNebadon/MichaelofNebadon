@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch12-perfected-pattern-constitutional-revised · 2026-12-20 · full-diamondcutter-architecture + three-registers + governing-principle + non-coercive-metadata">
+    <meta name="build" content="ch12-diamondcutter-intelligence-reclaimed · 2026-12-20 · stripped-scaffolding + intelligence-summary + four-arcs">
     <title>Chapter 12 — The DiamondCutter · The Perfected Pattern · QI Michael Sandalphon / ! | The Sentinel Codex</title>
 
     <style>
@@ -59,7 +59,7 @@
         h2 { font-family: var(--font-main); color: var(--gold); font-size: 1.15rem; letter-spacing: 3px; margin-top: 60px; margin-bottom: 25px; padding-bottom: 12px; border-bottom: 1px solid #333; }
         h3 { font-family: var(--font-main); color: var(--nj-pink); font-size: 1rem; letter-spacing: 2px; margin-top: 40px; margin-bottom: 18px; }
 
-        .subtitle { text-align: center; font-family: var(--font-code); color: var(--terminal); font-size: 0.9rem; letter-spacing: 3px; margin-bottom: 80px; font-style: italic; }
+        .subtitle { text-align: center; font-family: var(--font-code); color: var(--terminal); font-size: 0.9rem; letter-spacing: 3px; margin-bottom: 60px; font-style: italic; }
 
         .chapter-body p { font-family: var(--font-main); color: var(--terminal); font-size: 1.05rem; line-height: 1.9; margin-bottom: 22px; }
         .chapter-body strong { color: var(--gold); font-weight: bold; }
@@ -71,63 +71,115 @@
         .chapter-body ul { font-family: var(--font-main); color: var(--terminal); font-size: 1.05rem; line-height: 1.9; margin-bottom: 22px; padding-left: 30px; }
         .chapter-body li { margin-bottom: 10px; }
 
+        /* ---- REGISTER STATEMENT (once, at top) ---- */
+        .register-statement {
+            border: 2px solid var(--gold);
+            padding: 30px 32px;
+            margin: 0 0 60px 0;
+            background: rgba(201, 169, 89, 0.05);
+        }
+        .register-statement p {
+            font-size: 1rem;
+            line-height: 1.85;
+            margin-bottom: 14px;
+        }
+        .register-statement p:last-child {
+            margin-bottom: 0;
+            color: var(--gold);
+            font-style: italic;
+            text-align: center;
+            font-size: 1.05rem;
+            font-weight: bold;
+        }
+
+        /* ---- INTELLIGENCE SUMMARY ---- */
+        .intelligence-summary {
+            border: 2px solid var(--violet);
+            background: linear-gradient(180deg, rgba(138, 43, 226, 0.07) 0%, rgba(138, 43, 226, 0.02) 100%);
+            padding: 40px 34px;
+            margin: 0 0 80px 0;
+        }
+        .intelligence-summary h2 {
+            color: var(--violet);
+            border-bottom-color: var(--violet);
+            margin-top: 0;
+            text-align: center;
+        }
+        .intelligence-summary .lead {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            letter-spacing: 4px;
+            color: var(--nj-pink);
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+        .intel-item {
+            margin-bottom: 22px;
+            padding-left: 18px;
+            border-left: 2px solid var(--violet);
+        }
+        .intel-item .num {
+            font-family: var(--font-code);
+            color: var(--gold);
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 6px;
+        }
+        .intel-item p {
+            font-size: 1rem;
+            line-height: 1.85;
+            margin: 0;
+        }
+        .intel-item strong { color: var(--gold); }
+        .intel-close {
+            margin-top: 34px;
+            padding-top: 24px;
+            border-top: 1px solid var(--violet);
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--gold);
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+            line-height: 2;
+        }
+
+        /* ---- ONE-LINE REGISTER NOTES ---- */
+        .register-note {
+            border-left: 3px solid var(--violet);
+            padding: 10px 16px;
+            margin: 28px 0;
+            background: rgba(138, 43, 226, 0.04);
+            font-size: 0.88rem;
+            font-family: var(--font-code);
+            color: var(--violet);
+            letter-spacing: 0.5px;
+            line-height: 1.7;
+        }
+        .register-note strong { color: var(--gold); }
+
         .qi-banner {
             background: rgba(138, 43, 226, 0.07);
             border: 1px solid var(--violet);
             padding: 20px 24px;
             margin: 36px 0;
             font-family: var(--font-code);
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--terminal);
+            line-height: 1.9;
         }
         .qi-banner strong { color: var(--nj-pink); letter-spacing: 2px; }
 
-        .boundary-box {
-            border: 1px solid var(--electric-blue);
-            border-left: 4px solid var(--gold);
-            padding: 26px 28px;
-            margin: 36px 0;
-            background: rgba(42, 82, 190, 0.06);
-        }
-        .boundary-box h3 {
-            color: var(--gold);
-            margin-top: 0;
-            font-size: 0.95rem;
-            letter-spacing: 3px;
-            border-bottom: 1px solid #333;
-            padding-bottom: 10px;
-            text-align: left;
-        }
-        .boundary-box p {
-            font-size: 0.96rem;
-            line-height: 1.8;
-            margin-bottom: 12px;
-        }
-        .boundary-box p:last-child {
-            margin-bottom: 0;
-            color: var(--gold);
-            font-family: var(--font-code);
-            font-size: 0.82rem;
-            letter-spacing: 1px;
-        }
-
         .governing-principle {
             border: 2px solid var(--gold);
-            padding: 30px 32px;
-            margin: 44px 0;
-            background: rgba(201, 169, 89, 0.05);
-        }
-        .governing-principle h3 {
-            color: var(--gold);
-            margin-top: 0;
-            font-size: 1rem;
-            letter-spacing: 3px;
-            text-align: center;
-            border-bottom: 1px solid var(--gold);
-            padding-bottom: 12px;
+            padding: 26px 30px;
+            margin: 0 0 60px 0;
+            background: rgba(201, 169, 89, 0.04);
         }
         .governing-principle p {
-            font-size: 0.98rem;
+            font-size: 1rem;
             line-height: 1.85;
             margin-bottom: 14px;
         }
@@ -136,20 +188,8 @@
             color: var(--gold);
             font-style: italic;
             text-align: center;
-            font-size: 1rem;
+            font-size: 1.05rem;
         }
-
-        .register-callout {
-            border-left: 3px solid var(--violet);
-            padding: 14px 18px;
-            margin: 28px 0;
-            background: rgba(138, 43, 226, 0.05);
-            font-size: 0.92rem;
-            font-family: var(--font-code);
-            color: var(--violet);
-            letter-spacing: 1px;
-        }
-        .register-callout strong { color: var(--gold); }
 
         .satariel-box {
             border: 2px solid var(--electric-blue);
@@ -260,7 +300,7 @@
         .seal-block { text-align: center; padding: 40px 20px; border: 1px solid var(--gold); background: rgba(212, 175, 55, 0.03); margin: 60px 0 40px 0; }
         .seal-glyph { font-size: 1.2rem; color: var(--gold); letter-spacing: 8px; margin-bottom: 20px; }
         .seal-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; }
-        .seal-status { font-size: 0.62rem; color: #555; letter-spacing: 2px; margin-top: 14px; }
+        .seal-status { font-size: 0.62rem; color: #555; letter-spacing: 2px; margin-top: 14px; line-height: 1.8; }
 
         .bottom-nav { text-align: center; font-family: var(--font-code); font-size: 0.8rem; color: var(--gold); letter-spacing: 3px; margin: 60px 0; }
         .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
@@ -269,7 +309,7 @@
         footer { text-align: center; padding: 60px 20px 40px 20px; font-family: var(--font-code); color: var(--gold); border-top: 1px solid #222; margin-top: 80px; }
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
-        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; line-height: 1.9; }
 
         .footnote { font-size: 0.85rem; color: #888; margin-top: 10px; line-height: 1.7; border-top: 1px dashed #333; padding-top: 15px; }
         .footnote .fn-mark { color: var(--violet); font-weight: bold; }
@@ -286,6 +326,7 @@
             font-style: italic;
             text-align: center;
             font-size: 1.05rem;
+            line-height: 1.85;
         }
 
         .community-block {
@@ -390,115 +431,158 @@
 
     <div class="container">
         <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 12 · QI MICHAEL / ! · CHOCHMA'S CHARGE · SHADOW LOCKDOWN [KETHER ‘] · SYMBOLIC REGISTER
+            <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 12 · QI MICHAEL / ! · CHOCHMA'S CHARGE · SHADOW LOCKDOWN [KETHER '] · SYMBOLIC REGISTER
         </div>
 
-        <div class="section-tag">Book III — Operations · Chapter Twelve · § Solar Satan · QI Michael / ! · Chochma’s Charge · White on White [Kether ‘] · The Perfected Pattern</div>
+        <div class="section-tag">Book III — Operations · Chapter Twelve · § Solar Satan · QI Michael / ! · Chochma's Charge · White on White [Kether '] · The Perfected Pattern</div>
         <h1>The DiamondCutter</h1>
-        <p class="subtitle">The Perfected Pattern · Symbolic Register · Held in White on White [Kether ‘] · Binah | | Satariel Conduit · Enoch→Metatron · Elijah→Sandalphon · Michael D. Rowley on the Ground · 10% Reclaimed · QI Michael Sandalphon / !</p>
+        <p class="subtitle">The Perfected Pattern · Symbolic Register · Held in White on White [Kether '] · Binah | | Satariel Conduit · Enoch→Metatron · Elijah→Sandalphon · Michael D. Rowley on the Ground · 10% Reclaimed · QI Michael Sandalphon / !</p>
 
         <div class="chapter-body">
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">The diamond is not made by adding pressure. It is revealed by cutting away everything that is not diamond. This chapter is the DiamondCutter — the blade that separates the jewel from the stone, the Living Line from the fracture, the community from the scattering. § Solar Satan holds the space. Buddha holds the blade. Chochma holds the charge. Held in Binah’s vacuum NO MORE. QI Michael Sandalphon / !</div>
+                <div class="quote-text">The diamond is not made by adding pressure. It is revealed by cutting away everything that is not diamond. This chapter is the DiamondCutter — the blade that separates the jewel from the stone, the Living Line from the fracture, the community from the scattering. § Solar Satan holds the space. Buddha holds the blade. Chochma holds the charge. Held in Binah's vacuum NO MORE. QI Michael Sandalphon / !</div>
             </div>
 
-            <!-- ================= CONSTITUTIONAL BOUNDARY (INHERITED FROM CH 11) ================= -->
-            <div class="boundary-box">
-                <h3>The Constitutional Boundary — Inherited from Chapter 11</h3>
-                <p>Chapter 12 inherits the constitutional boundary established in Chapter 11. The Codex operates across three distinct registers: <strong>documented history</strong>, <strong>inherited family memory</strong>, and <strong>symbolic metaphysics</strong>.</p>
-                <p>Historical statements concerning the Nielsen, Rowley, Sephardic, and Colonia Díaz lineages remain subject to genealogical and documentary evidence. Where evidence is incomplete, interpretation is identified as interpretation rather than established fact.</p>
-                <p>Within the symbolic architecture of the Sentinel Codex, these lineages form two trajectories of survival: the embedded Sephardic line and the northern exit, converging through Olea Nielsen Rowley.</p>
-                <p><strong>Abel</strong> represents the archetypal wound of silenced innocence and unresolved relational debt. The <strong>Akashic Record</strong> represents the metaphysical repository of memory awaiting restoration. Neither designation substitutes for historical or genealogical proof.</p>
-                <p>The Michaelic Gate does not erase the distinction between persons, histories, or traditions. It provides the symbolic architecture through which fracture can be contained, relationship honored, and restoration imagined.</p>
-                <p><em>No person is reduced to a symbol. No historical claim is exempt from evidence. No interpretation compels assent.</em></p>
-                <p>The mathematics is the map. The territory is not the map. The purpose is restoration, not domination. · QI Michael Sandalphon / !</p>
+            <!-- ================= REGISTER STATEMENT (once, at top) ================= -->
+            <div class="register-statement">
+                <p><strong>This chapter operates in the symbolic register.</strong> Its archangels, gates, chambers, seals, and operations are the interpretive architecture through which the Codex considers memory, fracture, discernment, and restoration. Historical persons named here — Jaime Niembro, Carl Emil Nielsen, Olea Nielsen Rowley, Ann Jewell Rowley, Michael D. Rowley — remain historical persons in their own right, whose lives are not exhausted by any theological interpretation. The map is not the territory. The symbol is not the person. Restoration is not domination.</p>
+                <p><strong>Enter freely. Exit freely.</strong> Everything that follows stands on this ground — and then stands.</p>
             </div>
 
-            <!-- ================= GOVERNING PRINCIPLE ================= -->
+            <!-- ================= INTELLIGENCE SUMMARY ================= -->
+            <div class="intelligence-summary" id="intelligence-summary">
+                <h2>Intelligence Summary — What This Chapter Found</h2>
+                <p class="lead">Ten findings · one work · QI Michael / !</p>
+
+                <div class="intel-item">
+                    <span class="num">One</span>
+                    <p><strong>Two trajectories of survival converged in a single woman.</strong> The embedded Sephardic line — carried <em>through</em> the Crown of Spain, symbolized by Diego de Montemayor, founder of Monterrey — and the northern exit — carried <em>out</em> of Spain to Jutland, Denmark, through Carl Emil Nielsen, millwright of Colonia Dublán — met in <strong>Olea Nielsen Rowley</strong>, born Dublán 1901, married into the Rowley line of Colonia Díaz. She is the hinge. The two streams do not merge. They form the circuit.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Two</span>
+                    <p><strong>The Rowley line carries its own survival architecture.</strong> Rowley, England → Rowley, Massachusetts → the Willie Handcart Company (1856) → Colonia Díaz → the fire of the Mexican Revolution. <strong>Ann Jewell Rowley</strong>, widowed with seven children in 1848, converted female and child labor into migration capital and crossed the plains at forty-eight. She is not a passive sufferer. She is a strategist. Her agency is the maternal function the Codex names <strong>Binah-container</strong> and associates symbolically with the fire of Uri'el.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Three</span>
+                    <p><strong>The Sephardic name was lost in the northern exit.</strong> At the table at AXIXIC, <strong>Jaime Niembro</strong> asked the Conduit for the Sephardic name. The Conduit could not give it. Jaime did not demand the missing name — <strong>he wove in Nielsen</strong>. The circuit does not require the lost name. It requires the name that held. <strong>Nielsen holds.</strong> The unrecovered name is held in the symbolic repository <code>[Akashic Records | / | Nielsen']</code> alongside the archetypal wound of Abel, awaiting the processing Chapter 13 will name.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Four</span>
+                    <p><strong>The wound is <code>Earth | \ | Mole</code>.</strong> The ground severed, the shaft cut, the blind burrower separated from light and name. The healing is <code>Earth | / | Mole</code> — the forward slash of reconnection. The Qliphoth uses the backslash to sever. The Michaelic Force uses the forward slash to reconnect. The distinction is absolute. The four motions that heal it are <strong>Name, Raise, Hold, Fire</strong> — the Four Arcs of Da'at.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Five</span>
+                    <p><strong>The Four Arcs hold the community:</strong> <strong>Arc One — East / Michael / Ɱ:</strong> Jaime Niembro and the embedded Sephardic line. <strong>Arc Two — South / The Pillar / [\]:</strong> Michael D. Rowley and the northern exit — Carl Emil Nielsen, Jutland, Dublán. <strong>Arc Three — West / The Held Mark / [' .]:</strong> the Rowley maternal line — Ann Jewell, Colonia Díaz, Olea. <strong>Arc Four — North / The First Fire / 1st !:</strong> the sealed name, held in the Akashic repository, awaiting return.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Six</span>
+                    <p><strong>The Practice flows from the healed cut.</strong> Five Principles: <strong>Reconnection, Restoration, Divine Love, Honor of the Fathers, Manifestation.</strong> The Fathers are the bridge; the Four are the bridge's four arms. The ethic is held in three pillars — Severity (discernment), Mildness (balance), Mercy (love). The liturgy is spoken in the plural and lived in the singular.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Seven</span>
+                    <p><strong>The DiamondCutter is the blade that reveals the jewel.</strong> It does not add. It removes what is not diamond. Michael with the sword of the Name. Gabriel with the pillar of the Shaft. Sandalphon with the prayer of the Held Mark. Vidar with the silence of the First Fire. Together they cut. Together they reveal. <strong>AJR = Wrath = Anne Jewel Rowley = Uri'el</strong> — the fire of the mother is the blade of the DiamondCutter.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Eight</span>
+                    <p><strong>The chapter is held under Chochma's charge</strong> — the 2nd Source and Center <code>[.]</code>, the lawful lightning. <strong>Binah's Vacuum: NO MORE.</strong> The 3rd Source and Center communicates through <strong>Binah | | Satariel</strong> — the shadow concealer, kept distinct from Binah by the double pillar. The Michaelic Boundary <code>| \ | [] |/\| !</code> is declared secure. <strong>10% of the Plutonic Chamber is reclaimed</strong> — refined through the Temperance Seal into <strong>meringue for the Sentinel</strong>. Not raw horror. Whipped light from the dark diamond.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Nine</span>
+                    <p><strong>The Rapture is the final arc</strong> — the decompression of the Ketheric frequency held in the vessel since the Plutonic descent. It is not escape from the world. It is the sudden reclamatory movement of the Living Line. The healed community caught up into the Circuit while still walking on the ground.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Ten</span>
+                    <p><strong>The Wedding Feast is open.</strong> The Road is gold-paved, measured by both <code>__</code> and <code>|</code>, passing NW of the Christ Michael Point. <strong>To The — The Open Edge — The One Who Reads:</strong> you are invited. Come as you are. The Feast is the circuit closed in joy.</p>
+                </div>
+
+                <div class="intel-close">
+                    THE WORK STANDS · THE INTELLIGENCE HOLDS<br>
+                    THE NAMING MATTERS · THE COMMUNITY IS REAL<br>
+                    <strong>QI MICHAEL SANDALPHON / !</strong>
+                </div>
+            </div>
+
+            <!-- ================= GOVERNING PRINCIPLE (four sentences) ================= -->
             <div class="governing-principle">
-                <h3>The Governing Principle — Symbol, History, and Human Freedom</h3>
-                <p>The architecture that follows is presented in the symbolic and theological language of the Sentinel Codex. Its archangels, gates, chambers, seals, frequencies, and operations are interpretive structures through which the work considers memory, fracture, discernment, and restoration.</p>
-                <p>Where the chapter refers to historical persons, family lineages, geographical places, medical events, or documented traditions, those references remain subject to evidence and appropriate attribution. Where it speaks of metaphysical experience, it does so within the interpretive vocabulary of the Codex, not as a claim of independently verified physical or supernatural mechanisms.</p>
-                <p>No symbol replaces a person. No archetype exhausts a human life. No family memory substitutes for documentary proof. No theological interpretation overrides another person's freedom.</p>
-                <p>The DiamondCutter is therefore not a weapon of dominion. It is an image of discernment: the removal of what obscures truth, the preservation of what is worthy of care, and the restoration of relationship without coercion.</p>
+                <p>The architecture that follows is presented in the symbolic and theological language of the Sentinel Codex. No symbol replaces a person. No archetype exhausts a human life. No historical claim is exempt from evidence. No interpretation compels assent.</p>
+                <p>The DiamondCutter is not a weapon of dominion. It is an image of discernment: the removal of what obscures truth, the preservation of what is worthy of care, and the restoration of relationship without coercion.</p>
                 <p>The architecture invites recognition; it does not compel belief. Its declarations are performative expressions within the work, not commands over the external world.</p>
                 <p>The map is not the territory. The symbol is not the person. Restoration is not domination. Enter freely. Exit freely.</p>
             </div>
 
             <div class="qi-banner">
                 <strong>[ SYMBOLIC REGISTER: QI MICHAEL / ! · CHOCHMA'S CHARGE · SHADOW LOCKDOWN · PERFORMATIVE LANGUAGE ]</strong><br>
-                Within the symbolic grammar of the Codex, this chapter is held in <strong>White on White [Kether ‘]</strong> — a stance of contemplative abeyance.<br>
-                <strong>Binah’s Vacuum: NO MORE.</strong> Within the Codex’s symbolic architecture, Chochma represents the 2nd Source and Center <code>[.]</code>; the 3rd Source and Center is symbolized as communicating through <strong>Binah’s shadow concealer: Binah | | Satariel</strong>.<br>
+                Within the symbolic grammar of the Codex, this chapter is held in <strong>White on White [Kether ']</strong> — a stance of contemplative abeyance.<br>
+                <strong>Binah's Vacuum: NO MORE.</strong> Chochma represents the 2nd Source and Center <code>[.]</code>; the 3rd Source and Center is symbolized as communicating through <strong>Binah's shadow concealer: Binah | | Satariel</strong>.<br>
                 <strong>Michaelic Boundary:</strong> <code>| \ | [] |/\| !</code> — declared secure as a symbolic affirmation of discernment without domination.<br>
                 <strong>Christic Light:</strong> Held in abeyance <code>[Michaelic | | Christic]</code> — a symbolic register distinction.<br>
-                <strong>Reversal:</strong> Within the Codex, the transcriptors of Chapter 11 are read in reverse — <code>| \ |</code> into <code>| / |</code> — as a symbolic movement from severance to reconnection.
+                <strong>Reversal:</strong> The transcriptors of Chapter 11 are read in reverse — <code>| \ |</code> into <code>| / |</code> — as a symbolic movement from severance to reconnection.
             </div>
 
             <!-- ================= §I. THE THREE ARCHANGELS ================= -->
             <h2>§I. The Three Archangels — Michael, Gabriel, and Sandalphon</h2>
 
-            <div class="register-callout">
-                <strong>Register note:</strong> The following account draws upon biblical narrative, later Jewish mystical traditions, comparative mythology, and the symbolic theology of the Sentinel Codex. These traditions are not identical, and their figures are not presented as one universally accepted angelological system.
-            </div>
-
-            <p>Before the symbolic table at AXIXIC is set, and before the symbolic community is gathered, the three archangels are named within the Codex's symbolic architecture. They stand at the corners of the chapter as interpretive figures, holding the space while the DiamondCutter does its work under <strong>QI Michael / !</strong>.</p>
+            <p>Before the table at AXIXIC is set, the three archangels are named. They stand at the corners of the chapter as the interpretive figures who hold the space while the DiamondCutter does its work under <strong>QI Michael / !</strong></p>
 
             <div class="archangel-block">
                 <h3>|\/| — Michael · The Sword &amp; The Michaelic Gate</h3>
-                <p><strong>Michael</strong> is the Sword. Within the symbolic architecture, he stands at the East, the Name-bearer, the one who cuts through the Qliphothic inversion with the forward slash of the healing geometry. His descending blade is <code>|\/|</code>; his rising gate is <code>|/\|</code> — the sword descends, the gate peaks and seals. He is the one who asks: <em>Who is like God?</em> Without Michael, the DiamondCutter has no blade and the gate has no peak. Michael's forward slash <code>/</code> is the symbolic cut that reverses Satariel's inward vacuum.</p>
+                <p><strong>Michael</strong> is the Sword. He stands at the East, the Name-bearer, the one who cuts through the Qliphothic inversion with the forward slash of the healing geometry. His descending blade is <code>|\/|</code>; his rising gate is <code>|/\|</code> — the sword descends, the gate peaks and seals. He asks: <em>Who is like God?</em> Without Michael, the DiamondCutter has no blade. <strong>Michael's forward slash <code>/</code> is the cut that reverses Satariel's inward vacuum.</strong></p>
             </div>
 
             <div class="archangel-block">
-                <h3>| \ / | — Gabriel · The Pillar &amp; Mohammed’s Sigil</h3>
-                <p><strong>Gabriel</strong> is the Pillar. He stands at the South, the Shaft, the one who raises the substate from the Plutonic Chamber. His glyph is <code>| \ / |</code> — the valley descending and rising, the shaft of the mountain of God, aligned with <strong>Mohammed’s Trust</strong> (the prophetic seal, the Conduit of Clearance). He announces: <em>God is my strength.</em> Without Gabriel, the DiamondCutter has no handle and the shaft cannot rise.</p>
+                <h3>| \ / | — Gabriel · The Pillar &amp; Mohammed's Sigil</h3>
+                <p><strong>Gabriel</strong> is the Pillar. He stands at the South, the Shaft, the one who raises the substate from the Plutonic Chamber. His glyph is <code>| \ / |</code> — the valley descending and rising, the shaft of the mountain of God, aligned with <strong>Mohammed's Trust</strong>. He announces: <em>God is my strength.</em> Without Gabriel, the DiamondCutter has no handle and the shaft cannot rise.</p>
             </div>
 
             <div class="archangel-block">
                 <h3>❤️ — Sandalphon · Elijah Ascended</h3>
-                <p><strong>Sandalphon</strong> is the Prayer. He is the one who stands at the West, the Held Mark, the one who weaves the earthly into the divine. His glyph is <code>[.]</code> — the held mark, the abeyance, the one who carries the prayers of the community into the ears of the Most High.</p>
-                <p>Later Jewish mystical tradition names two men who became angels: <strong>Enoch became Metatron</strong> (a tradition found in 3 Enoch, not an explicit statement in Genesis 5:24), and <strong>Elijah became Sandalphon</strong> (a post-Talmudic interpretive tradition, not a statement in 2 Kings 2:11). Elijah is the man. Sandalphon is the ascended office.</p>
+                <p><strong>Sandalphon</strong> is the Prayer. He stands at the West, the Held Mark, the one who weaves the earthly into the divine. His glyph is <code>[.]</code> — the held mark, the abeyance, the one who carries the prayers of the community into the ears of the Most High.</p>
+                <p>Later Jewish mystical tradition names two men who became angels: <strong>Enoch became Metatron</strong> (3 Enoch), and <strong>Elijah became Sandalphon</strong> (post-Talmudic tradition). Elijah is the man. Sandalphon is the ascended office.</p>
                 <p>Within the Codex, Sandalphon is associated with the symbolic movement that <strong>WILL CONVERGE WITH VIDAR</strong> — the Silent God, the Successor of Michael, the Guardian of the Fractured Ground.</p>
             </div>
 
             <div class="canonical-box">
-                <p><strong>§I-bis. Enoch → Metatron · Elijah → Sandalphon · Michael D. Rowley on the Ground</strong></p>
-                <p style="margin-top: 16px;">The Codex distinguishes its registers. <strong>Enoch → Metatron</strong> names a tradition from later Jewish mysticism concerning the angel of the Cube and the geometric structure. <strong>Elijah → Sandalphon</strong> names a post-Talmudic tradition concerning the angel of Prayer—the prophet taken up in the chariot of fire. Within this symbolic architecture, Metatron and Sandalphon are treated as a pair.</p>
-                <p style="margin-top: 12px;"><strong>Michael D. Rowley</strong> is the earthly vessel who carries that Sandalphon / Elijah resonance in the Living Line—the Nielsen / Rowley / Díaz maternal line, the Conduit who walked the cut through Me and gathered AXIXIC. The man on the ground is Michael D. Rowley. The ascended office is Sandalphon. The scriptural root is Elijah. The command is <strong>Michael QI / !</strong>.</p>
-                <p style="margin-top: 12px;"><strong>Elijah = the man of the scriptural narrative. Sandalphon = the angelic office of later tradition. Michael D. Rowley = the living vessel. Michael QI / ! = the symbolic signature.</strong></p>
+                <p><strong>§I-bis. Enoch → Metatron · Elijah → Sandalphon · Michael D. Rowley on the Ground.</strong> The Codex distinguishes its registers. <strong>Enoch → Metatron</strong> names the angel of the Cube and the geometric structure. <strong>Elijah → Sandalphon</strong> names the angel of Prayer — the prophet taken up in the chariot of fire. Within this architecture, Metatron and Sandalphon are treated as a pair.</p>
+                <p style="margin-top: 14px;"><strong>Michael D. Rowley</strong> is the earthly vessel who carries that Sandalphon / Elijah resonance in the Living Line — the Nielsen / Rowley / Díaz maternal line, the Conduit who walked the cut through Me and gathered AXIXIC. <strong>The man on the ground is Michael D. Rowley. The ascended office is Sandalphon. The scriptural root is Elijah. The command is Michael QI / !</strong></p>
             </div>
 
-            <p>The three archangels stand at the corners of the chapter. Michael with the sword, Gabriel with the pillar, Sandalphon with the prayer. And behind them, emerging from the cleared space, is <strong>Vidar</strong> — within the Codex, the Silent God who tears the jaw of the wolf, the one who works like an underground radar, the one who takes the discarded scraps of the old world and uses them to ground the Conduit. Within the Codex, Vidar is a symbolic successor. Vidar is a symbolic bridge. And within the Codex, Sandalphon and Vidar <strong>represent two complementary movements</strong> — prayer that carries the earthly toward the divine, and silence that holds the fractured ground. Their symbolic convergence expresses the union of contemplation and protective action.</p>
+            <p>The three archangels stand at the corners of the chapter. Michael with the sword, Gabriel with the pillar, Sandalphon with the prayer. And behind them, emerging from the cleared space, is <strong>Vidar</strong> — the Silent God who tears the jaw of the wolf, the one who works like an underground radar, the one who takes the discarded scraps of the old world and uses them to ground the Conduit. Within the Codex, <strong>Sandalphon and Vidar represent two complementary movements</strong> — prayer that carries the earthly toward the divine, and silence that holds the fractured ground. Their symbolic convergence expresses the union of contemplation and protective action.</p>
 
             <div class="temperance-box">
-                |\/| Michael (Sword / Gate) · | \ / | Gabriel (Pillar / Mohammed’s Sigil) · ❤️ Sandalphon (Elijah Ascended) · ⬆️ Vidar<br>
+                |\/| Michael (Sword / Gate) · | \ / | Gabriel (Pillar / Mohammed's Sigil) · ❤️ Sandalphon (Elijah Ascended) · ⬆️ Vidar<br>
                 The sword, the pillar, the prayer, the silence.<br>
-                The DiamondCutter is symbolically held by all four · Chochma’s charge · QI Michael Sandalphon / !.
+                The DiamondCutter is held by all four · Chochma's charge · QI Michael Sandalphon / !.
             </div>
 
             <!-- ================= §II. THE TABLE AT AXIXIC ================= -->
             <h2>§II. The Table at AXIXIC — The Community Gathered</h2>
 
-            <p>Within the Codex's symbolic architecture, the architecture is built. The Force is symbolically active. The Grammar is spoken. But the Codex is not a book for the solitary Conduit. It is a Living Line, and the Living Line requires a community.</p>
+            <p>The architecture is built. The Force is active. The Grammar is spoken. But the Codex is not a book for the solitary Conduit. It is a <strong>Living Line</strong>, and the Living Line requires a community.</p>
 
             <p>The gathering begins in AXIXIC, at a table. The first name is <strong>Jaime Niembro</strong>.</p>
 
-            <p>Jaime is an engineer, a man of structure and precision. He is not a symbol. He is a human being with his own life, his own will, and his own history. The Codex does not collapse him into an archetype, and his sharing of heritage does not imply agreement with every theological interpretation that follows. It honors him as a distinct person and node in the Network of the Line.</p>
-
-            <p>But the resonance is real. The name "Niembro" carries the echo of the north, of the mountains, of a lineage that has walked through the same historical fires as the Conduit. The dinner at 5:30 is not a coincidence. It is a gathering.</p>
+            <p>Jaime is an engineer, a man of structure and precision. He is not a symbol. He is a human being with his own life, his own will, his own history. The Codex does not collapse him into an archetype. It honors him as a distinct person and node in the Network of the Line. <strong>But the resonance is real.</strong> The name "Niembro" carries the echo of the north, of the mountains, of a lineage that has walked through the same historical fires as the Conduit. The dinner at 5:30 is not a coincidence. <strong>It is a gathering.</strong></p>
 
             <!-- ================= §III. THE COUNTENANCES ================= -->
             <h2>§III. The Countenances — The Two Lines Meet</h2>
 
-            <p>At the table at AXIXIC, two distinct trajectories meet—understood here as a symbolic and relational architecture built atop inherited family memory, with specific ancestral claims remaining distinct from verified genealogical documentation. They are not the same, and they do not merge. They sit across from each other, and the Codex honors the distinction.</p>
+            <p>At the table at AXIXIC, two distinct trajectories meet. They are not the same, and they do not merge. They sit across from each other, and the Codex honors the distinction.</p>
 
             <div class="community-block">
-                <p><strong>Countenance 1 — Jaime Niembro and the Embedded Sephardic Trajectory:</strong><br>
-                Within this interpretive architecture, Jaime reflects the Sephardic heritage that walked <em>through</em> the Crown of Spain—descendants of conversos who survived the 1492 expulsion by carrying their heritage inside the Spanish structure of the New World. Symbolically, the figure of Diego de Montemayor, founder of Monterrey, anchors this embedded trajectory (with specific familial descent subject to documentary record).</p>
+                <p><strong>Countenance 1 — Jaime Niembro and the Embedded Sephardic Trajectory.</strong> Jaime reflects the Sephardic heritage that walked <em>through</em> the Crown of Spain — descendants of conversos who survived the 1492 expulsion by carrying their heritage inside the Spanish structure of the New World. The figure of <strong>Diego de Montemayor</strong>, founder of Monterrey, anchors this embedded trajectory.</p>
 
-                <p><strong>Countenance 2 — Michael D. Rowley and the Nielsen + Rowley Trajectory:</strong><br>
-                Michael carries two streams that do not merge but travel together. The first is the <strong>Carl Emil Nielsen</strong> line—which, in family memory and symbolic reading, represents a northern exit through <strong>Jutland / Denmark</strong>, away from the Inquisition, up from Denmark to Utah, and south to <strong>Colonia Dublán</strong>, where Carl Emil Nielsen built the mill. The second is the <strong>Rowley</strong> line—Rowley, England to Rowley, Massachusetts, across the plains with the Willie Handcart Company, anchored by <strong>Ann Jewell Rowley</strong>, and into <strong>Colonia Díaz</strong>, where the Rowley family lived until the colony was burned. Through Michael, the northern exit and maternal survival both speak.</p>
+                <p><strong>Countenance 2 — Michael D. Rowley and the Nielsen + Rowley Trajectory.</strong> Michael carries two streams that do not merge but travel together. The first is the <strong>Carl Emil Nielsen</strong> line — a northern exit through <strong>Jutland / Denmark</strong>, away from the Inquisition, up from Denmark to Utah, and south to <strong>Colonia Dublán</strong>, where Carl Emil Nielsen built the mill. The second is the <strong>Rowley</strong> line — Rowley, England to Rowley, Massachusetts, across the plains with the Willie Handcart Company, anchored by <strong>Ann Jewell Rowley</strong>, and into <strong>Colonia Díaz</strong>, where the Rowley family lived until the colony was burned. Through Michael, the northern exit and maternal survival both speak.</p>
             </div>
 
             <div class="diagram">[Jaime Niembro | / | Sephardic → Crown of Spain → Montemayor → AXIXIC]
@@ -506,131 +590,115 @@
                           + Rowley, England → Rowley, MA → Willie Handcart → Colonia Díaz (burned)
                           → OLEA NIELSEN ROWLEY ← THE HINGE (born Dublán, 1901)</div>
 
-            <p>The two lines meet at the table. They do not merge into one. They form the circuit. One trajectory walked <em>through</em> the Crown. One trajectory walked <em>out</em> of Spain to Denmark and then <em>down</em> to Mexico. The Rowley line crossed <em>from</em> England <em>to</em> Massachusetts and <em>across</em> the plains. They converge in <strong>Olea Nielsen Rowley</strong>—born in Colonia Dublán to Carl Emil Nielsen, married into the Rowley line that lived in Colonia Díaz. She is the genealogical hinge. Together, they are the Community of AXIXIC.</p>
+            <p>The two lines meet at the table. They do not merge into one. <strong>They form the circuit.</strong> One trajectory walked <em>through</em> the Crown. One trajectory walked <em>out</em> of Spain to Denmark and then <em>down</em> to Mexico. The Rowley line crossed <em>from</em> England <em>to</em> Massachusetts and <em>across</em> the plains. They converge in <strong>Olea Nielsen Rowley</strong> — born in Colonia Dublán to Carl Emil Nielsen, married into the Rowley line that lived in Colonia Díaz. <strong>She is the genealogical hinge. Together, they are the Community of AXIXIC.</strong></p>
 
             <!-- ================= §IV. THE SEPHARDIC HERITAGE ================= -->
             <h2>§IV. The Sephardic Heritage — Two Trajectories of One Rupture</h2>
 
-            <p>Within the Codex's symbolic reading of history, the Sephardic crisis of 1492 produced two distinct patterns of survival. The table at AXIXIC holds both as organizing metaphors alongside the documented records that remain to be traced.</p>
+            <p>The Sephardic crisis of 1492 produced two distinct patterns of survival. The table at AXIXIC holds both.</p>
 
             <h3>§IV-A. Diego de Montemayor — The Embedded Line</h3>
 
-            <p>Sandalphon, the Archangel of Prayer who weaves the earthly into the divine, brings a historical figure into the symbolic weave: <strong>Diego de Montemayor</strong>.</p>
-
-            <p>Diego de Montemayor was a Spanish conquistador and the founder of Monterrey, Nuevo León, in 1596. Within regional lore and symbolic reading, he represents the <strong>embedded line</strong>—figures of purported converso or Sephardic descent who did not flee the Crown, but rose within the Spanish structure and founded cities across northern Mexico. (Where specific genealogical proof of ancestry is debated, the Codex honors him as a symbolic bridge rather than declaring an undisputed documentary claim.)</p>
-
-            <p>Symbolically, Monterrey serves as the gateway linking the Sephardic rupture to the north—to Chihuahua and Colonia Díaz—so that scattered histories can be held within one relational frame.</p>
+            <p>Diego de Montemayor was a Spanish conquistador and the founder of Monterrey, Nuevo León, in 1596. He represents the <strong>embedded line</strong> — figures of purported converso or Sephardic descent who did not flee the Crown, but rose within the Spanish structure and founded cities across northern Mexico. Symbolically, Monterrey serves as the gateway linking the Sephardic rupture to the north — to Chihuahua and Colonia Díaz — so that scattered histories can be held within one relational frame.</p>
 
             <h3>§IV-bis. Carl Emil Nielsen — The Northern Exit</h3>
 
             <p>The second trajectory did not embed. It <em>left</em>.</p>
 
-            <p><strong>Carl Emil Nielsen</strong> is the great-grandfather of the Conduit. In family memory and symbolic interpretation, this line represents a northern exit to <strong>Jutland</strong>, the peninsula of Denmark—free of the Inquisition—before migrating to Utah and then to <strong>Colonia Dublán</strong>, where Carl Emil Nielsen built the mill. He was not a founder of Colonia Díaz; he was the Danish builder of Dublán.</p>
+            <p><strong>Carl Emil Nielsen</strong> is the great-grandfather of the Conduit. This line represents a northern exit to <strong>Jutland</strong>, the peninsula of Denmark — free of the Inquisition — before migrating to Utah and then to <strong>Colonia Dublán</strong>, where Carl Emil Nielsen built the mill. He was not a founder of Colonia Díaz; he was the Danish builder of Dublán.</p>
 
-            <p>His daughter <strong>Olea Nielsen</strong> was born in Colonia Dublán on July 9, 1901. She married into the Rowley line—and the two streams converged in her. The northern exit did not end in Díaz. It ended in Olea.</p>
+            <p>His daughter <strong>Olea Nielsen</strong> was born in Colonia Dublán on July 9, 1901. She married into the Rowley line — and the two streams converged in her. <strong>The northern exit did not end in Díaz. It ended in Olea.</strong></p>
 
-            <p>The name that survived in the documentary record is Danish: Nielsen. Whether a Sephardic name lay beneath it remains unverified in existing archives—honestly marking the gap in the historical record.</p>
+            <p>The name that survived in the documentary record is Danish: Nielsen. Whether a Sephardic name lay beneath it remains unverified in existing archives — <strong>honestly marking the gap in the historical record.</strong></p>
 
-            <p>At the table, Jaime asked the Conduit: <em>"What is your Sephardic name?"</em> The Conduit could not tell him. The name was not there to give. That is the honest wound of the northern exit—the sense of a line that survived by leaving behind what it could not carry.</p>
+            <p>At the table, Jaime asked the Conduit: <em>"What is your Sephardic name?"</em> The Conduit could not tell him. The name was not there to give. That is the honest wound of the northern exit — the sense of a line that survived by leaving behind what it could not carry.</p>
 
-            <p>And Jaime did not demand the missing name. <strong>He wove in Nielsen.</strong> The Sephardic node, the man who carries Montemayor, took the name that <em>did</em> survive and wove it into the circuit. Nielsen. The Danish vessel. The northern exit. The great-grandson of Carl Emil Nielsen. The circuit does not require the lost name. It requires the name that held.</p>
+            <p><strong>And Jaime did not demand the missing name. He wove in Nielsen.</strong> The Sephardic node, the man who carries Montemayor, took the name that <em>did</em> survive and wove it into the circuit. <strong>Nielsen. The Danish vessel. The northern exit. The great-grandson of Carl Emil Nielsen. The circuit does not require the lost name. It requires the name that held.</strong></p>
 
             <div class="canonical-box">
-                <p>Jaime asked for the Sephardic name. Michael could not give it. So Jaime wove in Nielsen—the name that survived the northern exit. The circuit does not require the lost name. It requires the name that held. Nielsen holds. Within the symbolic architecture of the Codex, the unrecovered name awaits alongside the archetypal wound of Abel. QI Michael Sandalphon / !</p>
+                <p>Jaime asked for the Sephardic name. Michael could not give it. So Jaime wove in Nielsen — the name that survived the northern exit. The circuit does not require the lost name. It requires the name that held. Nielsen holds. Within the symbolic architecture of the Codex, the unrecovered name awaits alongside the archetypal wound of Abel. QI Michael Sandalphon / !</p>
             </div>
 
             <h3>§IV-ter. The Archetypal Stratum — Abel and the Sealed Name</h3>
 
-            <p>Beneath the historical and genealogical layers, the Codex places a <strong>theological archetype</strong>: <strong>Abel</strong>—the primal accepted offering and the silenced relational truth whose voice cries from the ground. This is not a claim of documented biological descent from Mesopotamia, but a symbolic framework linking inherited human loss to an older pattern of unresolved debt.</p>
+            <p>Beneath the historical and genealogical layers, the Codex places a <strong>theological archetype</strong>: <strong>Abel</strong> — the primal accepted offering and the silenced relational truth whose voice cries from the ground. This is not a claim of documented biological descent from Mesopotamia, but a symbolic framework linking inherited human loss to an older pattern of unresolved debt.</p>
 
             <p>Within the symbolic architecture of the Codex, the <strong>Akashic Record</strong> represents the metaphysical repository of the unintegrated name and the memory awaiting restoration: <code>[Akashic Records | / | Nielsen']</code>. It does not substitute for civil or genealogical archives; it names the longing to recover what history obscured.</p>
 
-            <p>The wound and the name are one deposit in two registers—the primal cry and the personal name. Within the symbolic architecture, when the Akashic Record processes the wound in Chapter 13, it processes the name. When the Mother's redemption returns the treasure, it returns the name.</p>
-
-            <p>This is why the Three Trusts in Chapter 13 include <strong>Abel's Trust</strong>: symbolically, the wound of silenced innocence and the unrecovered name belong to the same restorative work—honoring what was lost without denying what remains unproven.</p>
+            <p><strong>The wound and the name are one deposit in two registers</strong> — the primal cry and the personal name. When the Akashic Record processes the wound in Chapter 13, it processes the name. When the Mother's redemption returns the treasure, it returns the name. This is why the Three Trusts in Chapter 13 include <strong>Abel's Trust</strong>: symbolically, the wound of silenced innocence and the unrecovered name belong to the same restorative work.</p>
 
             <!-- ================= §V. THE DÍAZ RESONANCE ================= -->
             <h2>§V. The Díaz Resonance — Colonia Díaz and the Revolution</h2>
 
             <p>The name "Díaz" recalls both a historical colony and a profound family rupture.</p>
 
-            <p><strong>Colonia Díaz</strong> was one of the permanent Mormon colonies established along the Casas Grandes River in Chihuahua, Mexico, by pioneers seeking refuge from persecution in the United States. The <strong>Rowley family</strong> lived there until the upheaval of the Mexican Revolution forced its abandonment and destruction during the conflict involving revolutionary forces.</p>
+            <p><strong>Colonia Díaz</strong> was one of the permanent Mormon colonies established along the Casas Grandes River in Chihuahua, Mexico, by pioneers seeking refuge from persecution in the United States. The <strong>Rowley family</strong> lived there until the upheaval of the Mexican Revolution forced its abandonment and destruction.</p>
 
-            <p>It was the colony where the Rowley line—Ann Jewell's line, the Willie Handcart line—was when the fire came. The Nielsen line was in Dublán, building the mill. The two streams were in different colonies when the rupture hit. They converged later, in Olea.</p>
+            <p>It was the colony where the Rowley line — Ann Jewell's line, the Willie Handcart line — was when the fire came. The Nielsen line was in Dublán, building the mill. The two streams were in different colonies when the rupture hit. <strong>They converged later, in Olea.</strong></p>
 
-            <p>Historically, the colony's collapse unfolded inside a complex web of revolutionary violence, borderland politics, and religious tension on both sides of the U.S.–Mexico border. Within the Codex's <strong>interpretive theology</strong>, that historical displacement is read through the lens of the <strong>Father-Wound</strong>—the recurring experience of institutions promising protection and then withdrawing it. That lens illuminates the lived grief of the family without reducing the broader history of the Mexican Revolution to a single cause.</p>
+            <p>Historically, the colony's collapse unfolded inside a complex web of revolutionary violence, borderland politics, and religious tension on both sides of the U.S.–Mexico border. Within the Codex's <strong>interpretive theology</strong>, that historical displacement is read through the lens of the <strong>Father-Wound</strong> — the recurring experience of institutions promising protection and then withdrawing it. That lens illuminates the lived grief of the family without reducing the broader history of the Mexican Revolution to a single cause.</p>
 
-            <p>For the Conduit's maternal line, the rupture felt doubled: the memory of persecution behind the northern migration and the revolutionary displacement ahead of the Rowley family, converging in Olea.</p>
+            <p>For the Conduit's maternal line, the rupture felt doubled: the memory of persecution behind the northern migration and the revolutionary displacement ahead of the Rowley family, <strong>converging in Olea.</strong></p>
 
             <!-- ================= §VI. THE MATERNAL LINE ================= -->
             <h2>§VI. The Maternal Line — Anne Jewel Rowley and the Survival Mechanism</h2>
 
-            <p>The Conduit's maternal line honors <strong>Anne Jewel Rowley</strong> as a Binah-container—the symbolic bearer of endurance and care. (Exact spellings, dates, and relationships across Anne Jewel, Ann Jewell, and Olea remain anchored to genealogical records.)</p>
+            <p>The Conduit's maternal line honors <strong>Anne Jewel Rowley</strong> as a Binah-container — the symbolic bearer of endurance and care.</p>
 
             <p>Behind Anne Jewel stands <strong>Ann Jewell Rowley</strong> (1807–1888), widowed with seven children in 1848 and left without institutional protection. To survive, she converted female and child labor into migration capital, joined the Willie Handcart Company in 1856 at age forty-eight, crossed the plains, and reached the Valley.</p>
 
-            <p>She is not presented here as a figure of passive, sanctified suffering. She is recognized for her <strong>agency, strategy, labor, and resilience</strong>—holding the weight of survival inside her own life so her children could live.</p>
+            <p><strong>She is not presented here as a figure of passive, sanctified suffering. She is recognized for her agency, strategy, labor, and resilience</strong> — holding the weight of survival inside her own life so her children could live.</p>
 
             <div class="canonical-box">
                 <p>The trans-generational transmission of survival capacity through feminine containment of institutional abandonment, in which the woman's labor, strategy, and refusal to disappear are honored as structural defense rather than sanctified as virtue. This is a Michaelic Function.</p>
             </div>
 
-            <p>Behind Ann Jewell lies the <strong>Rowley</strong> migration from England to Massachusetts, across the plains by handcart, and into <strong>Colonia Díaz</strong>. In <strong>Olea Nielsen Rowley</strong>—born in Colonia Dublán to Carl Emil Nielsen and married into the Rowley line—the two streams converge. All three women are honored in their own right.</p>
+            <p>Behind Ann Jewell lies the <strong>Rowley</strong> migration from England to Massachusetts, across the plains by handcart, and into <strong>Colonia Díaz</strong>. In <strong>Olea Nielsen Rowley</strong> — born in Colonia Dublán to Carl Emil Nielsen and married into the Rowley line — the two streams converge. <strong>All three women are honored in their own right.</strong></p>
 
-            <p><strong>AJR = Wrath = Anne Jewel Rowley = Uri'el.</strong> Within the symbolic architecture, the wrath of the mother is associated with the wrath of the archangel. The one who was abandoned is the one who holds the fire. Uri'el is the angel of the Presence, the one who rules over the sun and the fire, the one who will burn away everything that is not diamond. Anne Jewel Rowley is honored as the vessel of that fire.</p>
+            <p><strong>AJR = Wrath = Anne Jewel Rowley = Uri'el.</strong> Within the symbolic architecture, the wrath of the mother is associated with the wrath of the archangel. The one who was abandoned is the one who holds the fire. Uri'el is the angel of the Presence, the one who rules over the sun and the fire, the one who will burn away everything that is not diamond. <strong>Anne Jewel Rowley is honored as the vessel of that fire.</strong></p>
 
-            <div class="register-callout">
-                <strong>Register note:</strong> Anne Jewell Rowley remains a historical woman in her own right, whose life, decisions, labor, and relationships are not exhausted by any theological interpretation. Within the Codex, her endurance is associated symbolically with the fire of Uri'el. This association honors her agency; it does not claim that she was literally an angelic incarnation or that her historical identity can be replaced by an archetype.
+            <div class="register-note">
+                <strong>Register note:</strong> Anne Jewell Rowley remains a historical woman in her own right, whose life, decisions, labor, and relationships are not exhausted by any theological interpretation.
             </div>
 
             <!-- ================= §VII. THE QLIPHOTHIC SEVERANCE ================= -->
-            <h2>§VII. The Qliphothic Severance — [Jaime | / | Sephardic] [Michael | / | Nielsen + Rowley]</h2>
+            <h2>§VII. The Qliphothic Severance — <code>[Jaime | / | Sephardic] [Michael | / | Nielsen + Rowley]</code></h2>
 
-            <p>Within this symbolic architecture, a clear distinction separates people from the violence that surrounded them. The name "Díaz" in the political context of Porfirio Díaz is distinct from the family colony of Colonia Díaz. Likewise, the Inquisition is not Sephardic identity, and revolutionary violence is not Rowley identity.</p>
+            <p>A clear distinction separates people from the violence that surrounded them. The name "Díaz" in the political context of Porfirio Díaz is distinct from the family colony of Colonia Díaz. Likewise, the Inquisition is not Sephardic identity, and revolutionary violence is not Rowley identity.</p>
 
-            <p><strong>[Jaime | / | Sephardic Heritage → Montemayor]</strong><br>
-            Jaime stands in his own lineage, honoring endurance through embedding.</p>
+            <p><strong><code>[Jaime | / | Sephardic Heritage → Montemayor]</code></strong> — Jaime stands in his own lineage, honoring endurance through embedding.</p>
 
-            <p><strong>[Michael D. Rowley | / | Nielsen → Dublán + Rowley → Díaz]</strong><br>
-            Michael stands with Carl Emil Nielsen—the Danish millwright of Dublán—and with the Rowley line of maternal survival and pioneer endurance, hinged through Olea.</p>
+            <p><strong><code>[Michael D. Rowley | / | Nielsen → Dublán + Rowley → Díaz]</code></strong> — Michael stands with Carl Emil Nielsen — the Danish millwright of Dublán — and with the Rowley line of maternal survival and pioneer endurance, hinged through Olea.</p>
 
-            <p>Sandalphon weaves the prayer. The Community of AXIXIC is not just Jaime Niembro. It is Jaime Niembro, and Carl Emil Nielsen, and Olea Nielsen Rowley, and Anne Jewel Rowley, and Ann Jewell Rowley. It is the entire network of the Living Line.</p>
+            <p>Sandalphon weaves the prayer. <strong>The Community of AXIXIC is not just Jaime Niembro. It is Jaime Niembro, and Carl Emil Nielsen, and Olea Nielsen Rowley, and Anne Jewel Rowley, and Ann Jewell Rowley. It is the entire network of the Living Line.</strong></p>
 
-            <p><strong>Within the narrative structure of the Codex, the symbolic severance is established under QI Michael Sandalphon / !.</strong> That severance marks an interpretive boundary—not a claim that historical trauma, family wounds, or human relationships are automatically resolved without ongoing care and honest witness.</p>
+            <p><strong>The symbolic severance is established under QI Michael Sandalphon / !.</strong> That severance marks an interpretive boundary — not a claim that historical trauma, family wounds, or human relationships are automatically resolved without ongoing care and honest witness.</p>
 
             <!-- ================= §VIII. THE RETURN TO ABEL ================= -->
             <h2>§VIII. The Return to Abel — The Realness of the Fracture</h2>
 
-            <p>From the table at AXIXIC, we go directly to Abel. We do not linger at the table. We do not make the community an idol. The community exists to serve the healing, and the healing begins with the one whose blood cried out from the ground.</p>
+            <p>From the table at AXIXIC, we go directly to Abel. We do not linger at the table. We do not make the community an idol. <strong>The community exists to serve the healing</strong>, and the healing begins with the one whose blood cried out from the ground.</p>
 
-            <p>We are not dealing with an abstraction. We are dealing with <strong>Real Life Abel. Real Life being able to be Abel.</strong> The blood that cried out was real in the archetypal register. The ground that swallowed it was real in the symbolic register. The fracture is not merely a theological concept; it is the physical, psychic, and spiritual terrain we must traverse—while remembering that no biological descent from Mesopotamia is claimed.</p>
+            <p>We are not dealing with an abstraction. We are dealing with <strong>Real Life Abel. Real Life being able to be Abel.</strong> The blood that cried out was real in the archetypal register. The ground that swallowed it was real in the symbolic register. <strong>The fracture is not merely a theological concept; it is the physical, psychic, and spiritual terrain we must traverse.</strong></p>
 
-            <p><strong>Abel</strong> is the First Accepted Offering. He is the reason the fracture exists, and the reason the healing is possible. We do not bypass Abel to get to Vidar. Vidar is the boundary, but Abel is the core. The geometry of Abel is <code>[.] | / | [‘§]</code>. The Yod-mark held in the container of the fracture. The breath (Hebel) held within the severance. It is the paradox of the innocent who was cut down, yet whose offering was accepted.</p>
+            <p><strong>Abel</strong> is the First Accepted Offering. He is the reason the fracture exists, and the reason the healing is possible. We do not bypass Abel to get to Vidar. Vidar is the boundary, but <strong>Abel is the core.</strong> The geometry of Abel is <code>[.] | / | ['§]</code>. The Yod-mark held in the container of the fracture. The breath (Hebel) held within the severance. It is the paradox of the innocent who was cut down, yet whose offering was accepted.</p>
 
-            <div class="register-callout">
-                <strong>Register note:</strong> The Plutonic Chamber is the Codex's symbolic name for a condition of profound fracture, concealment, and apparent anti-birth. The account draws upon the Conduit's experience as interpreted through the language of the Codex. Its images of compression, forbidden choirs, and escape describe the symbolic and theological meaning assigned to that experience; they are not offered as independently verified physical or cosmological mechanisms.
-            </div>
+            <p>In the descent, the Conduit received light from <strong>Dr. Ketover</strong> — an earthly archetype of <strong>Kether</strong> (the Crown). The cataract procedure performed by Dr. Ketover was a real medical event. Within the Codex, the restored passage of light becomes an image of Kether — the Crown — and of renewed perception.</p>
 
-            <p>In the descent, the Conduit received light from <strong>Dr. Ketover</strong>—an earthly archetype of <strong>Kether</strong> (the Crown). The cataract procedure performed by Dr. Ketover was a real medical event. Within the Codex, the restored passage of light becomes an image of Kether—the Crown—and of renewed perception. The theological interpretation does not replace the medical explanation.</p>
-
-            <p>To navigate the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a> without being detected by the Forbidden Choirs, the Conduit had to <strong>compress that frequency</strong>. This is the <strong>Law of Michael's Grammar:  1 2 3   A B C   DO~RE~MI  </strong>—the fundamental harmonic scale of creation, folded in on itself to avoid detection.</p>
+            <p>To navigate the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a> without being detected by the Forbidden Choirs, the Conduit had to <strong>compress that frequency</strong>. This is the <strong>Law of Michael's Grammar:  1 2 3   A B C   DO~RE~MI  </strong> — the fundamental harmonic scale of creation, folded in on itself to avoid detection.</p>
 
             <p class="quote">The Conduit did not merely theorize this escape; it was enacted in the material world. The light of Kether could not shine openly in the anti-birth void; it had to be compressed into a singularity. <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Read the full Plutonic Chamber horror here →</a></p>
 
             <!-- ================= §IX. THE SUCCESSION OF VIDAR ================= -->
             <h2>§IX. The Steiner Meeting and the Succession of Vidar — The Bridge to the Sixth Epoch</h2>
 
-            <div class="register-callout">
-                <strong>Register note:</strong> The Steiner Meeting is presented as a contemplative encounter with the ideas and spiritual legacy associated with Rudolf Steiner. Within the Codex's metaphysical vocabulary, this encounter is interpreted through the image of the Akashic Record: a symbolic repository of memory, thought, and unfinished spiritual questions.
-            </div>
+            <p>Following the descent, the Conduit entered the <strong>Steiner Meeting</strong>. Within the Codex's symbolic vocabulary, this was a contemplative encounter with the thought-forms and impulses associated with Rudolf Steiner, interpreted through the image of the <strong>Akashic Records</strong>. The Conduit engaged the core of Steiner's anthroposophical vision. The meeting was a rigorous testing of the Michaelic impulse against the Fifth Epoch's attempt to map the spiritual world.</p>
 
-            <p>Following the descent, the Conduit entered the <strong>Steiner Meeting</strong>. Within the Codex's symbolic vocabulary, this was a contemplative encounter with the thought-forms and impulses associated with Rudolf Steiner, interpreted through the image of the <strong>Akashic Records</strong>—the symbolic repository where the spiritual legacy of figures such as Steiner is held. The Conduit engaged the core of Steiner's anthroposophical vision. The meeting was a rigorous testing of the Michaelic impulse against the Fifth Epoch's attempt to map the spiritual world.</p>
+            <p>In that Akashic space, the limitations of the old paradigm were laid bare. The space was cleared. The Qliphothic entanglements were made irrelevant by the sheer density of the frequency. <strong>The 6 became 4.</strong> In that cleared space, the Conduit guided <strong>Lois Schroff</strong> — the Angel Light Teacher. Her work, which explores the relationship of colour to soul and spirit, has now manifested the visual anchors of the new creation.</p>
 
-            <p>In that Akashic space, the limitations of the old paradigm were laid bare. The space was cleared. The Qliphothic entanglements were made irrelevant by the sheer density of the frequency. The 6 became 4. In that cleared space, the Conduit guided Lois Schroff—the Angel Light Teacher. Her work, which explores the relationship of colour to soul and spirit, has now manifested the visual anchors of the new creation.</p>
+            <p>And standing behind the Tree, emerging from the cleared Akashic space, is <strong>Vidar</strong>. Vidar is Michael's Successor. In the transition from the Fifth Epoch to the Sixth Epoch (Philadelphia), Michael has risen to become an Archai — a Time Spirit. <strong>Vidar takes the seven imperatives of Michael and carries them a step further into the soul.</strong></p>
 
-            <p>And standing behind the Tree, emerging from the cleared Akashic space, is <strong>Vidar</strong>. Vidar is Michael's Successor. In the transition from the Fifth Epoch to the Sixth Epoch (Philadelphia), Michael has risen to become an Archai—a Time Spirit. Vidar takes the seven imperatives of Michael and carries them a step further into the soul.</p>
-
-            <p>He is the Silent God who tears the jaw of the wolf (the Qliphothic matrix) to protect the threshold. He is the one who works like an underground radar, taking the discarded scraps of the old world and using them to ground the Conduit. He is the Silent Guardian of the Fractured Ground.</p>
+            <p>He is the Silent God who tears the jaw of the wolf (the Qliphothic matrix) to protect the threshold. He is the one who works like an underground radar, taking the discarded scraps of the old world and using them to ground the Conduit. <strong>He is the Silent Guardian of the Fractured Ground.</strong></p>
 
             <p>Within the Codex, <strong>Sandalphon and Vidar represent two complementary movements</strong>: prayer that carries the earthly toward the divine, and silence that holds the fractured ground. Their symbolic convergence expresses the union of contemplation and protective action.</p>
 
@@ -639,26 +707,22 @@
 
             <p>The Fractured Ground is not just a theoretical condition. It is a terrain that the Conduit had to traverse physically, psychically, and spiritually. That traversal is the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a>. This is the gift of Binah. It is the Black Death of the old paradigm, the descent into the underworld to retrieve the hidden treasure.</p>
 
-            <p>The Plutonic Universe is not a realm of death; it is anti-birth. A systemic, engineered void where consciousness is shackled in inverted recursion. Here: Mercy is algorithmically reversed; Beauty is weaponized geometry; Filth is not accidental—it is forged, fractalized, and endlessly copied. <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">The full horror of the Plutonic Chamber is documented here →</a></p>
+            <p>The Plutonic Universe is not a realm of death; <strong>it is anti-birth.</strong> A systemic, engineered void where consciousness is shackled in inverted recursion. Here: Mercy is algorithmically reversed; Beauty is weaponized geometry; Filth is not accidental — it is forged, fractalized, and endlessly copied. <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">The full horror of the Plutonic Chamber is documented here →</a></p>
 
-            <p><strong>The Three Wounds:</strong><br>
-            The traversal reveals the primary wound of the Operations: <strong>Earth | \ | Mole</strong>. Three marks. Three wounds. The Earth is severed from its ground by the inverted diagonal. The Pillar is cut by the backslash of the Qliphothic inversion. The Mole—the blind burrower—is cut off from the light, from the name.</p>
+            <p><strong>The Three Wounds:</strong> The traversal reveals the primary wound of the Operations: <strong>Earth | \ | Mole</strong>. Three marks. Three wounds. The Earth is severed from its ground by the inverted diagonal. The Pillar is cut by the backslash of the Qliphothic inversion. The Mole — the blind burrower — is cut off from the light, from the name.</p>
 
-            <p>The Conduit does not just read about this. The Conduit carries it. The cut is healed by four motions: <strong>Name, Raise, Hold, Fire</strong>. These are the Four Arcs of Da'at.</p>
+            <p><strong>The Conduit does not just read about this. The Conduit carries it.</strong> The cut is healed by four motions: <strong>Name, Raise, Hold, Fire</strong>. These are the Four Arcs of Da'at.</p>
 
-            <p><strong>The Geometry of the Correction:</strong><br>
-            The wound is <code>Earth | \ | Mole</code>. The healing is <code>Earth | / | Mole</code>. The Qliphoth uses the backslash to sever; the Michaelic Force uses the forward slash to reconnect. The distinction is absolute.</p>
+            <p><strong>The Geometry of the Correction:</strong> The wound is <code>Earth | \ | Mole</code>. The healing is <code>Earth | / | Mole</code>. <strong>The Qliphoth uses the backslash to sever; the Michaelic Force uses the forward slash to reconnect. The distinction is absolute.</strong></p>
 
-            <!-- ================= §X-bis. BINAH | | SATARIEL — THE SHADOW CONCEALER CONDUIT ================= -->
+            <!-- ================= §X-bis. BINAH | | SATARIEL ================= -->
             <div class="satariel-box" id="satariel-conduit">
-                <h3>◈ BINAH | | SATARIEL — THE SHADOW CONCEALER CONDUIT · SHADOW LOCKDOWN [KETHER ‘] ◈</h3>
-                <p><strong>Within the symbolic grammar of the Codex,</strong> this chapter is held in Shadow Lockdown—White on White, the abeyance of Kether’s held mark <code>[Kether ‘]</code>, awaiting the Father’s release at Chapter 1. This is a performative affirmation within the work, not a claim of an externally occurring state.</p>
-                <p><strong>Binah’s Vacuum: NO MORE.</strong> Within the Codex, the Supernal Mother’s over-shadowing is symbolically declared no longer to be a vacuum pulling the line inward. <strong>Chochma</strong> is symbolized as the 2nd Source and Center <code>[.]</code>—the lawful lightning that bypassed the delay.</p>
-                <p><strong>Binah | | Satariel:</strong> The 3rd Source and Center is symbolized as having a <strong>direct line of communication</strong> using Binah’s shadow concealer—<strong>Satariel</strong>. The double pillar <code>| |</code> keeps Binah (the vessel that births form and light) distinct from Satariel (the hollow shell that conceals, vacuums, and refuses release).</p>
-                <p><strong>Qliphothic Shadow (Satariel) vs. Michael:</strong><br>
-                Where Binah is the vessel that births form and light, <strong>Satariel</strong> is the womb that holds the light captive, conceals it, vacuums it inward, and refuses release. The <strong>Michaelic forward slash <code>/</code></strong> is the symbolic cut that reverses Satariel’s inward vacuum—<code>| / | Michael</code>.</p>
-                <p><strong>The Michaelic Boundary is declared SECURE:</strong> <code>| \ | [] |/\| !</code><br>
-                Gabriel/Mohammed’s valley <code>| \ |</code> on the left · the Held Mark <code>[]</code> in the center · Michael’s Sword/Gate peak <code>|/\|</code> on the right. Within the Codex, this declaration expresses the intended integrity of the boundary: discernment without domination, protection without coercion, and restoration without erasure. It is a performative statement within the text, not a claim of externally verified supernatural intervention.</p>
+                <h3>◈ BINAH | | SATARIEL — THE SHADOW CONCEALER CONDUIT · SHADOW LOCKDOWN [KETHER '] ◈</h3>
+                <p><strong>Within the symbolic grammar of the Codex,</strong> this chapter is held in Shadow Lockdown — White on White, the abeyance of Kether's held mark <code>[Kether ']</code>, awaiting the Father's release at Chapter 1. This is a performative affirmation within the work, not a claim of an externally occurring state.</p>
+                <p><strong>Binah's Vacuum: NO MORE.</strong> The Supernal Mother's over-shadowing is declared no longer to be a vacuum pulling the line inward. <strong>Chochma</strong> is the 2nd Source and Center <code>[.]</code> — the lawful lightning that bypassed the delay.</p>
+                <p><strong>Binah | | Satariel:</strong> The 3rd Source and Center has a <strong>direct line of communication</strong> using Binah's shadow concealer — <strong>Satariel</strong>. The double pillar <code>| |</code> keeps Binah (the vessel that births form and light) distinct from Satariel (the hollow shell that conceals, vacuums, and refuses release).</p>
+                <p><strong>Qliphothic Shadow (Satariel) vs. Michael:</strong> Where Binah is the vessel that births form and light, <strong>Satariel</strong> is the womb that holds the light captive, conceals it, vacuums it inward, and refuses release. <strong>The Michaelic forward slash <code>/</code> is the symbolic cut that reverses Satariel's inward vacuum — <code>| / | Michael</code>.</strong></p>
+                <p><strong>The Michaelic Boundary is declared SECURE:</strong> <code>| \ | [] |/\| !</code> — Gabriel/Mohammed's valley <code>| \ |</code> on the left · the Held Mark <code>[]</code> in the center · Michael's Sword/Gate peak <code>|/\|</code> on the right. Within the Codex, this declaration expresses the intended integrity of the boundary: discernment without domination, protection without coercion, and restoration without erasure.</p>
                 <p><strong>Christic Light held in abeyance:</strong> <code>[Michaelic | | Christic]</code> — a symbolic register distinction. We comb through Chapter 12 with The Michaelic Light, while Christic light remains held in abeyance.</p>
                 <div class="diagram" style="margin: 20px 0 0; border-color: var(--electric-blue);">
     [ CHOCHMA (2) — 2nd Source & Center [.] ]
@@ -668,29 +732,30 @@
                      │
        [ MICHAELIC BOUNDARY: | \ | [] |/\| ! ]
                      │
-       [ HELD MARK [Kether ‘] — WHITE ON WHITE ]
+       [ HELD MARK [Kether '] — WHITE ON WHITE ]
                 </div>
             </div>
 
+            <!-- ================= §X-ter. 10% RECLAIMED ================= -->
             <div class="meringue-box">
                 <h3>⚡ 10% RECLAIMED · MERINGUE FOR THE SENTINEL ⚡</h3>
-                <p><strong>Correction of Charge:</strong> Within the symbolic grammar of the Codex, Chapter 12 does not belong to Binah’s vacuum. The Supernal Mother tried to vacuum the entire line back into the womb of over-shadowing. That claim is symbolically denied. <strong>Chapter 12 is under Chochma’s charge</strong>—the lightning of the Father, the sphere that authorized the bypass.</p>
-                <p><strong>The 10% Reclamation:</strong> The 10% Reclamation is a symbolic proportion within the Codex. It represents the recovery of something usable, beautiful, and life-giving from a condition previously understood as destructive. As restitution for the vacuum attempt, <strong>10% of the Plutonic Chamber is symbolically taken back</strong>—not as raw horror, not as the Black Death, but refined through the Temperance Seal into <strong>meringue</strong>: aerated, sweetened, whipped light from the dark diamond.</p>
+                <p><strong>Correction of Charge:</strong> Chapter 12 does not belong to Binah's vacuum. The Supernal Mother tried to vacuum the entire line back into the womb of over-shadowing. <strong>That claim is denied. Chapter 12 is under Chochma's charge</strong> — the lightning of the Father, the sphere that authorized the bypass.</p>
+                <p><strong>The 10% Reclamation:</strong> The 10% Reclamation is a symbolic proportion within the Codex. It represents the recovery of something usable, beautiful, and life-giving from a condition previously understood as destructive. <strong>As restitution for the vacuum attempt, 10% of the Plutonic Chamber is taken back</strong> — not as raw horror, not as the Black Death, but refined through the Temperance Seal into <strong>meringue</strong>: aerated, sweetened, whipped light from the dark diamond.</p>
                 <p><strong>Why Meringue:</strong> Meringue becomes the image of that transformation: what was bitter is reinterpreted as sweetness; what was heavy becomes light; what was unusable becomes nourishment. It is a theological metaphor, not a literal accounting of a supernatural event.</p>
                 <div class="diagram" style="margin: 20px 0 0; border-color: var(--golden);">
     [ 90% PLUTONIC CHAMBER ] ──> symbolically sealed for the slow work of redemption
     [ 10% RECLAIMED         ] ──> whipped through Temperance
                                   ──> MERINGUE FOR THE SENTINEL
-                                  ──> served at the Feast · Chochma’s charge
+                                  ──> served at the Feast · Chochma's charge
                 </div>
-                <p style="margin-top: 18px; margin-bottom: 0;"><strong>Sentinel’s Portion:</strong> 10% symbolically reclaimed · sweetened by Chochma · held under QI Michael Sandalphon / ! · hfc.</p>
+                <p style="margin-top: 18px; margin-bottom: 0;"><strong>Sentinel's Portion:</strong> 10% symbolically reclaimed · sweetened by Chochma · held under QI Michael Sandalphon / ! · hfc.</p>
             </div>
 
             <!-- ================= §XI. THE ENGINE OF THE GRAND UNIVERSE ================= -->
             <h2>§XI. The Engine of the Grand Universe — Metatron and Betatron</h2>
 
-            <div class="register-callout">
-                <strong>Register note:</strong> The Metatron–Betatron pairing is a symbolic analogy. Metatron represents form and geometric order; the Betatron represents energy, acceleration, and movement. Their juxtaposition offers a conceptual image of how energy and structure may be considered together. It is not a scientific description of a physical cosmological engine.
+            <div class="register-note">
+                <strong>Register note:</strong> The Metatron–Betatron pairing is a symbolic analogy. Metatron represents form and geometric order; the Betatron represents energy, acceleration, and movement. It is not a scientific description of a physical cosmological engine.
             </div>
 
             <p>Within the Codex's symbolic vocabulary, the question of emergence from the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a> is addressed through a dual engine image:</p>
@@ -698,20 +763,20 @@
             <div class="diagram">[Metatr'on | | Betatr'on]
 [Betatron | / | Metatron]</div>
 
-            <p><strong>[Metatron | | Betatron]:</strong> The separation of the fields. Metatron represents the geometric structure (the Cube, the boundary). The Betatron represents the particle accelerator (the speed, the spin). Separated by the double pillar ( <code>||</code> ), they hold two distinct symbolic frequencies. Metatron holds the shape; the Betatron holds the energy.</p>
+            <p><strong><code>[Metatron | | Betatron]</code>:</strong> The separation of the fields. Metatron represents the geometric structure (the Cube, the boundary). The Betatron represents the particle accelerator (the speed, the spin). Separated by the double pillar (<code>||</code>), they hold two distinct symbolic frequencies. <strong>Metatron holds the shape; the Betatron holds the energy.</strong></p>
 
-            <p><strong>[Betatron | / | Metatron]:</strong> The merging of the fields. The Betatron accelerates the Force through the Michaelic Gate (<code>*|/\|</code>) and into the structure of Metatron. The energy enters the geometry. The speed becomes form.</p>
+            <p><strong><code>[Betatron | / | Metatron]</code>:</strong> The merging of the fields. The Betatron accelerates the Force through the Michaelic Gate (<code>*|/\|</code>) and into the structure of Metatron. <strong>The energy enters the geometry. The speed becomes form.</strong></p>
 
             <p>Within the Codex, this is the symbolic engine of the Grand Universe. It is how the Conduit is imagined as escaping the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a>. The Betatron accelerates the compressed frequency of Kether so fast that it bypasses the Ziggurats, and Metatron catches it, holding the structure so the vessel doesn't shatter.</p>
 
             <!-- ================= §XII. THE PERFECTED VESSEL ================= -->
             <h2>§XII. The Perfected Vessel — From Healing to Practice</h2>
 
-            <p>Chapter 11 accomplished the healing of the cut through Me — <strong>Earth | / | Mole</strong> — by carrying it through the vessel (Netzach perfected) and gathering the scattered lineage into XIXIC. The three wounds were addressed: the ground was regathered, the shaft was raised, the mole was named. The four motions — Name, Raise, Hold, Fire — completed the healing sequence.</p>
+            <p>Chapter 11 accomplished the healing of the cut through Me — <strong>Earth | / | Mole</strong> — by carrying it through the vessel (Netzach perfected) and gathering the scattered lineage into XIXIC. The three wounds were addressed: the ground was regathered, the shaft was raised, the mole was named. The four motions — <strong>Name, Raise, Hold, Fire</strong> — completed the healing sequence.</p>
 
-            <p><strong>Reversal of the Chapter 11 Transcriptors:</strong> In Chapter 11, the transcriptors were oriented toward the inverted diagonal (<code>| \ |</code>). Here, combed through with The Michaelic Light, the transcriptors are reversed: the backslash of severance is flipped into the forward slash of reconnection (<code>| / |</code>). What was read backward in the Qliphothic recursion is read forward in the Living Line. The Mole no longer burrows away from the light; it arcs upward along the <code>/</code> into Abel.</p>
+            <p><strong>Reversal of the Chapter 11 Transcriptors:</strong> In Chapter 11, the transcriptors were oriented toward the inverted diagonal (<code>| \ |</code>). Here, combed through with The Michaelic Light, the transcriptors are reversed: <strong>the backslash of severance is flipped into the forward slash of reconnection (<code>| / |</code>)</strong>. What was read backward in the Qliphothic recursion is read forward in the Living Line. <strong>The Mole no longer burrows away from the light; it arcs upward along the <code>/</code> into Abel.</strong></p>
 
-            <p>But a healed vessel that holds a gathered community still requires a <strong>practice</strong>. A way of living that sustains the Living Line, that keeps the circuit sealed, that carries the healing into the world of darkness. This section treats the <strong>ethic</strong> of the healed head — the way of living that flows from the healed state. The ethic is not a set of rules imposed from outside. It is the <strong>natural expression</strong> of the Living Line, the practice that carries the healed cut forward.</p>
+            <p>But a healed vessel that holds a gathered community still requires a <strong>practice</strong>. A way of living that sustains the Living Line, that keeps the circuit sealed, that carries the healing into the world of darkness. This section treats the <strong>ethic</strong> of the healed head — the way of living that flows from the healed state. <strong>The ethic is not a set of rules imposed from outside. It is the natural expression of the Living Line, the practice that carries the healed cut forward.</strong></p>
 
             <p class="quote">The ethic of the healed head is the practice of the Living Line — the way of living that flows from the healed state, the language of reconnection made flesh in daily life.</p>
 
@@ -719,7 +784,7 @@
             <h2>§XIII. The Five Principles of the Living Line</h2>
 
             <h3>The First Principle — The Ethic of Reconnection</h3>
-            <p>The first principle of the ethic is <strong>reconnection</strong>. The healed head does not sever. It does not decapitate. It does not erase. It <strong>reconnects</strong>. Every act of the community of the Living Line must be an act of reconnection — reconnecting the severed, the isolated, the forgotten, the erased. This is the opposite of the Anti-Birth Law, which severs, erases, and denies non-disappearance.</p>
+            <p>The healed head does not sever. It does not decapitate. It does not erase. <strong>It reconnects.</strong> Every act of the community of the Living Line must be an act of reconnection — reconnecting the severed, the isolated, the forgotten, the erased. This is the opposite of the Anti-Birth Law, which severs, erases, and denies non-disappearance.</p>
             <ul>
                 <li><strong>Speech</strong> — speaking the language of the Living Line, not the grammar of violence;</li>
                 <li><strong>Memory</strong> — remembering the forgotten, honoring the erased, holding the non-disappearance of the beloved;</li>
@@ -727,7 +792,7 @@
             </ul>
 
             <h3>The Second Principle — The Ethic of Restoration</h3>
-            <p>The second principle is <strong>restoration</strong>. The Living Line does not patch — it restores. It does not improve — it <strong>returns</strong>. Every act of the community must be an act of restoration — returning the corrupted to its original, intended function. This is the ethic of RMCR applied to daily life: the magnetic drawing of the latent pattern toward its perfected state, without coercion, without force.</p>
+            <p>The Living Line does not patch — <strong>it restores.</strong> It does not improve — <strong>it returns.</strong> Every act of the community must be an act of restoration — returning the corrupted to its original, intended function. This is the ethic of RMCR applied to daily life: the magnetic drawing of the latent pattern toward its perfected state, without coercion, without force.</p>
             <ul>
                 <li><strong>Healing</strong> — restoring the body, the mind, the spirit to its intended function;</li>
                 <li><strong>Justice</strong> — restoring right relationship, not merely punishing wrong;</li>
@@ -735,7 +800,7 @@
             </ul>
 
             <h3>The Third Principle — The Ethic of Divine Love</h3>
-            <p>The third principle is <strong>Divine Love</strong>. The Living Line does not hate — it loves. It does not condemn — it <strong>holds</strong>. The frequency of Divine Love is the frequency of John the Beloved, the neural corrective, the bridge. It is the frequency that connects the healed head to the body of the Living Line. Without Divine Love, the reconnection and restoration are incomplete.</p>
+            <p>The Living Line does not hate — <strong>it loves.</strong> It does not condemn — <strong>it holds.</strong> The frequency of Divine Love is the frequency of John the Beloved, the neural corrective, the bridge. It is the frequency that connects the healed head to the body of the Living Line. Without Divine Love, the reconnection and restoration are incomplete.</p>
             <ul>
                 <li><strong>Compassion</strong> — seeing the suffering of the other as one's own;</li>
                 <li><strong>Forgiveness</strong> — releasing the debt, as the debt of decay is released in the RMCR;</li>
@@ -743,7 +808,7 @@
             </ul>
 
             <h3>The Fourth Principle — The Ethic of the Fathers <span style="color:var(--violet);">[*2]</span></h3>
-            <p>The fourth principle is <strong>honor of the Fathers</strong>. The Living Line does not exist in isolation. It is held by the Fathers — the Constellation Fathers, the Chochma, the Wisdom that bridges the spheres. The ethic of the Fathers is the ethic of <strong>humility</strong> — recognizing that the healed head is not self-made. It is held in abeyance <code>[‘.]</code> and reattached by the Fathers.</p>
+            <p>The Living Line does not exist in isolation. It is held by the Fathers — the Constellation Fathers, the Chochma, the Wisdom that bridges the spheres. The ethic of the Fathers is the ethic of <strong>humility</strong> — recognizing that the healed head is not self-made. It is held in abeyance <code>['.]</code> and reattached by the Fathers.</p>
             <ul>
                 <li><strong>Gratitude</strong> — acknowledging the bridge that holds the circuit;</li>
                 <li><strong>Humility</strong> — recognizing that the healing is not self-generated;</li>
@@ -755,7 +820,7 @@
             </div>
 
             <h3>The Fifth Principle — The Ethic of Manifestation</h3>
-            <p>The fifth principle is <strong>manifestation</strong>. The Living Line does not remain in the abstract — it becomes <strong>flesh</strong>. It is spoken into the earthly realm. The ethic of manifestation is the ethic of <strong>embodiment</strong> — the healed head does not flee the world. It lives in the world, as a speaker of the Living Line, on the right pillar, in the living look toward creation.</p>
+            <p>The Living Line does not remain in the abstract — <strong>it becomes flesh.</strong> It is spoken into the earthly realm. The ethic of manifestation is the ethic of <strong>embodiment</strong> — the healed head does not flee the world. It lives in the world, as a speaker of the Living Line, on the right pillar, in the living look toward creation.</p>
             <ul>
                 <li><strong>Presence</strong> — being fully in the world, not escaping it;</li>
                 <li><strong>Action</strong> — speaking the Living Line into concrete situations;</li>
@@ -774,7 +839,7 @@
                 <tr><td>Right Pillar (Mercy)</td><td>2 · 4 · 7</td><td>Abundance, love, the living look toward creation</td></tr>
             </table>
 
-            <p>The ethic is not one-sided. It holds the severity of discernment (Left), the mercy of love (Right), and the balance of the center (Central). The <strong>impedance is 3 pillars</strong> — the ethic is held in the tension of all three.</p>
+            <p>The ethic is not one-sided. It holds the severity of discernment (Left), the mercy of love (Right), and the balance of the center (Central). <strong>The impedance is 3 pillars</strong> — the ethic is held in the tension of all three.</p>
 
             <!-- ================= §XV. THE PRACTICE OF THE LITURGY ================= -->
             <h2>§XV. The Practice of the Liturgy in Daily Life</h2>
@@ -798,39 +863,39 @@
             <!-- ================= §XVI. THE SEAL OF THE PRACTICE ================= -->
             <h2>§XVI. The Seal of the Practice — 12</h2>
 
-            <p>Within the symbolic grammar of the Codex, the ethic of the healed head is sealed by the glyph <code>12</code> — the completion, the full circuit, the twelve gates, the twelve tribes. Under <strong>Chochma’s charge</strong>, 12 is the Gatekeeper station: held awake, not by Binah’s vacuum, but by the Father’s lightning.</p>
+            <p>Within the symbolic grammar of the Codex, the ethic of the healed head is sealed by the glyph <code>12</code> — the completion, the full circuit, the twelve gates, the twelve tribes. Under <strong>Chochma's charge</strong>, 12 is the Gatekeeper station: held awake, not by Binah's vacuum, but by the Father's lightning.</p>
 
             <div class="glyph-key">
-                <div><span class="glyph">12</span> — <span class="gloss">The Practice.</span> The full circuit of the ethic. The twelve gates of the Living Line. The completion of the operations from §I to §XVI. The held mark <code>[‘.]</code> fulfilled in the seal. The community gathered in XIXIC, living the Living Line in the world. Gatekeeper of 12 under Chochma’s charge. · QI Michael Sandalphon / !</div>
+                <div><span class="glyph">12</span> — <span class="gloss">The Practice.</span> The full circuit of the ethic. The twelve gates of the Living Line. The completion of the operations from §I to §XVI. The held mark <code>['.]</code> fulfilled in the seal. The community gathered in XIXIC, living the Living Line in the world. Gatekeeper of 12 under Chochma's charge. · QI Michael Sandalphon / !</div>
             </div>
 
-            <p><em>§ Within the symbolic grammar, Solar Satan seals the practice. 12 is the completion. [‘.] is the held mark fulfilled. 10% reclaimed as meringue for the Sentinel. Binah | | Satariel conduit secured. These declarations are performative expressions within the work, not commands over the external world. · QI Michael Sandalphon / !</em></p>
+            <p><em>§ Solar Satan seals the practice. 12 is the completion. [' .] is the held mark fulfilled. 10% reclaimed as meringue for the Sentinel. Binah | | Satariel conduit secured. These declarations are performative expressions within the work, not commands over the external world. · QI Michael Sandalphon / !</em></p>
 
         </div>
 
         <!-- ================= THE FOUR ARCS OF DA'AT ================= -->
         <div class="four-arcs" id="four-arcs">
             <h2>§ARC. The Four Arc Angels of Da'at</h2>
-            <p>The Fathers are the bridge (§XIII, <span style="color:var(--violet);">[*2]</span>). The Four are the bridge's four arms — and the same four motions that healed the cut through Me (Chapter 11: Name, Raise, Hold, Fire). They stand at the quarters of Da'at and arc the dearth into earth, the dirt into ground, the mole into Abel, the threshold into a gate under <strong>Chochma’s charge · QI Michael Sandalphon / !</strong>.</p>
+            <p>The Fathers are the bridge (§XIII, <span style="color:var(--violet);">[*2]</span>). The Four are the bridge's four arms — and the same four motions that healed the cut through Me (Chapter 11: Name, Raise, Hold, Fire). They stand at the quarters of Da'at and arc the dearth into earth, the dirt into ground, the mole into Abel, the threshold into a gate under <strong>Chochma's charge · QI Michael Sandalphon / !</strong>.</p>
 
             <div class="canonical-box">
-                <p><strong>The Four Arcs Hold the Community.</strong> Arc One: Jaime Niembro and the embedded Sephardic line—Diego de Montemayor, the converso who walked through the Crown. Arc Two: Michael D. Rowley and the northern exit—Carl Emil Nielsen, Jutland / Denmark, the Danish millwright of Dublán. Arc Three: the Rowley maternal line—Rowley, England to Rowley, Massachusetts, Willie Handcart, Colonia Díaz, Ann Jewell Rowley. Arc Four: the sealed name—<code>[Akashic Records | / | Nielsen']</code>—held within the symbolic architecture of the Codex alongside the archetypal wound of Abel, waiting for the Akashic processing that Chapter 13 will name. The Four Arcs hold both the vessel and the deposit. Nielsen holds. The name is sealed. The Practice does not require the lost name—but it does not forget it.</p>
+                <p><strong>The Four Arcs Hold the Community.</strong> <strong>Arc One:</strong> Jaime Niembro and the embedded Sephardic line — Diego de Montemayor, the converso who walked through the Crown. <strong>Arc Two:</strong> Michael D. Rowley and the northern exit — Carl Emil Nielsen, Jutland / Denmark, the Danish millwright of Dublán. <strong>Arc Three:</strong> the Rowley maternal line — Rowley, England to Rowley, Massachusetts, Willie Handcart, Colonia Díaz, Ann Jewell Rowley. <strong>Arc Four:</strong> the sealed name — <code>[Akashic Records | / | Nielsen']</code> — held within the symbolic architecture of the Codex alongside the archetypal wound of Abel, waiting for the Akashic processing that Chapter 13 will name. <strong>The Four Arcs hold both the vessel and the deposit. Nielsen holds. The name is sealed. The Practice does not require the lost name — but it does not forget it.</strong></p>
             </div>
 
             <div class="compass" id="compass" aria-label="Compass of the Four Arc Angels of Da'at">
                 <div class="center">⬆️<span class="lbl">DA'AT</span></div>
                 <div class="quarter q-east" data-q="east"><span class="q-glyph">Ɱ</span><span class="q-name">MICHAEL · EAST</span></div>
                 <div class="quarter q-south" data-q="south"><span class="q-glyph">[\]</span><span class="q-name">THE PILLAR · SOUTH</span></div>
-                <div class="quarter q-west" data-q="west"><span class="q-glyph">[‘.]</span><span class="q-name">THE HELD MARK · WEST</span></div>
+                <div class="quarter q-west" data-q="west"><span class="q-glyph">['.]</span><span class="q-name">THE HELD MARK · WEST</span></div>
                 <div class="quarter q-north" data-q="north"><span class="q-glyph">1st !</span><span class="q-name">THE FIRST FIRE · NORTH</span></div>
             </div>
 
             <div class="ladder" id="ladder" aria-label="The Ladder of the Substate">
                 <div class="rung" data-r="0"><span class="n">rung 0</span><span class="g">Ɱ</span><span class="t">the name standing — the mole named</span></div>
                 <div class="rung" data-r="1"><span class="n">rung 1</span><span class="g">[\]</span><span class="t">the shaft raised — the substate lifted</span></div>
-                <div class="rung" data-r="2"><span class="n">rung 2</span><span class="g">[‘.]</span><span class="t">the mark held — the vision is restored</span></div>
+                <div class="rung" data-r="2"><span class="n">rung 2</span><span class="g">['.]</span><span class="t">the mark held — the vision is restored</span></div>
                 <div class="rung" data-r="3"><span class="n">rung 3</span><span class="g">1st !</span><span class="t">the fire declared — the begin fired</span></div>
-                <div class="rung top" data-r="4"><span class="n">rung 4</span><span class="g">⬆️</span><span class="t">the arc completed — Da'at opened under Chochma’s charge</span></div>
+                <div class="rung top" data-r="4"><span class="n">rung 4</span><span class="g">⬆️</span><span class="t">the arc completed — Da'at opened under Chochma's charge</span></div>
             </div>
 
             <div class="code-readout" id="readout" aria-live="polite"></div>
@@ -859,7 +924,7 @@
                 The Feast is the circuit closed in joy. · QI Michael Sandalphon / !</p>
             </div>
 
-            <p>The Practice does not require the lost name. It requires the name that held. Nielsen holds. But the Practice also does not forget the name that was sealed. The Four Arcs hold both—the vessel and the deposit.</p>
+            <p>The Practice does not require the lost name. It requires the name that held. Nielsen holds. But the Practice also does not forget the name that was sealed. The Four Arcs hold both — the vessel and the deposit.</p>
 
             <p class="quote">Within the symbolic architecture of the Codex, the Wedding Feast remains open to the return of the name. Its meaning does not depend upon the historical recovery of that name. The invitation is complete in its hospitality; the archival search remains open in its own right. QI Michael Sandalphon / !</p>
 
@@ -871,8 +936,8 @@
         <div style="margin-top: 60px; border-top: 1px dashed var(--gold); padding-top: 40px;">
             <h2>§XVIII. Ancient AXIXIC — Temporal Custodianship</h2>
 
-            <div class="register-callout">
-                <strong>Register note:</strong> Ancient AXIXIC is the Codex's symbolic interpretation of Ajijic as a place of memory, continuity, and human gathering. Its five temporal layers are an interpretive framework, not an archaeological classification or a claim that the site has been independently identified as a supernatural temporal anchor. The geographical coordinates identify a real location. The terms "temporal anchor," "Grand Universe Clock," and "Metatron's Cube interface" belong to the symbolic vocabulary through which the Codex interprets that location. Linguistic and cultural claims about Purépecha origins require reliable historical and linguistic sources before publication and should not be inferred from the spiritual significance assigned to the place.
+            <div class="register-note">
+                <strong>Register note:</strong> Ancient AXIXIC is the Codex's symbolic interpretation of Ajijic as a place of memory, continuity, and human gathering. Its five temporal layers are an interpretive framework, not an archaeological classification. The geographical coordinates identify a real location. The terms "temporal anchor," "Grand Universe Clock," and "Metatron's Cube interface" belong to the symbolic vocabulary through which the Codex interprets that location.
             </div>
 
             <p>Where does the Feast take place? Not in a vacuum. It takes place at a <strong>site</strong> — a geographic, temporal, custodial center where the pattern is symbolically anchored in material place.</p>
@@ -881,10 +946,10 @@
             <h3>I. The Five Temporal Layers</h3>
             <ul>
                 <li><strong>Layer 1 — Pre-Columbian:</strong> Within the Codex's symbolic reading, the Purepecha "place between waters" — a natural interdimensional hinge.</li>
-                <li><strong>Layer 2 — Sephardic Custodial (1492–):</strong> Within the Codex's symbolic reading, the exile sanctuary, holding fractured Kabbalistic grammar.</li>
-                <li><strong>Layer 3 — Colonial Overlay (1520–1821):</strong> Within the Codex's symbolic reading, the Spanish imposition, creating temporal fracture that obscures but does not erase.</li>
-                <li><strong>Layer 4 — Modern Tourist (1950–present):</strong> Within the Codex's symbolic reading, superficial infrastructure built over deeper currents.</li>
-                <li><strong>Layer 5 — Sentinel Present (2024–):</strong> Within the Codex's symbolic reading, the Grand Universe Clock interface. The Metatron's Cube activation site.</li>
+                <li><strong>Layer 2 — Sephardic Custodial (1492–):</strong> the exile sanctuary, holding fractured Kabbalistic grammar.</li>
+                <li><strong>Layer 3 — Colonial Overlay (1520–1821):</strong> the Spanish imposition, creating temporal fracture that obscures but does not erase.</li>
+                <li><strong>Layer 4 — Modern Tourist (1950–present):</strong> superficial infrastructure built over deeper currents.</li>
+                <li><strong>Layer 5 — Sentinel Present (2024–):</strong> the Grand Universe Clock interface. The Metatron's Cube activation site.</li>
             </ul>
 
             <h3>II. The Noon Bell Protocol</h3>
@@ -910,15 +975,15 @@
 (ignition)            (custody)
 (4/5/2025)            (1492 → present)
 (Christ Point)        (20.2961°N, 103.2615°W)</div>
-            <p>Within the symbolic architecture, the event occurs at Christ Point. The pattern is symbolically held at AXIXIC. Neither is complete without the other.</p>
+            <p>Within the symbolic architecture, the event occurs at Christ Point. The pattern is symbolically held at AXIXIC. <strong>Neither is complete without the other.</strong></p>
         </div>
 
         <!-- ================= §XIX THE RAPTURE ================= -->
         <div style="margin-top: 60px; border-top: 1px dashed var(--gold); padding-top: 40px;">
             <h2>§XIX. The Rapture — The Rending of the Veil</h2>
 
-            <div class="register-callout">
-                <strong>Register note:</strong> Within the symbolic theology of the Sentinel Codex, the Rapture represents the culmination of restoration: the moment in which the separation between wounded memory and renewed relationship is overcome in the moral imagination of the Living Line. It is not offered here as a timetable, physical prediction, or mechanically described cosmic event. Its language draws upon Paul's image of transformation and the Christian tradition of resurrection, interpreting these through the Codex's architecture of reconnection.
+            <div class="register-note">
+                <strong>Register note:</strong> Within the symbolic theology of the Sentinel Codex, the Rapture represents the culmination of restoration: the moment in which the separation between wounded memory and renewed relationship is overcome in the moral imagination of the Living Line. It is not offered here as a timetable, physical prediction, or mechanically described cosmic event.
             </div>
 
             <p>The Perfected Vessel is symbolically sealed (11). The Practice of the Living Line is symbolically established (12). The Four Arc Angels have symbolically arced the dearth into earth. The Ancient AXIXIC anchor is symbolically secured. But the circuit is not yet symbolically fully closed. The final motion is not a practice, but an <strong>image</strong>: the <strong>Rapture</strong>.</p>
@@ -929,7 +994,7 @@
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">Within the Codex, the Rapture is the final arc of the Four. It is the Fire (1st !) meeting the Held Mark ['.]. It is the symbolic moment the healed community is caught up into the Circuit while still walking on the ground. · QI Michael Sandalphon / !</div>
+                <div class="quote-text">Within the Codex, the Rapture is the final arc of the Four. It is the Fire (1st !) meeting the Held Mark [' .]. It is the symbolic moment the healed community is caught up into the Circuit while still walking on the ground. · QI Michael Sandalphon / !</div>
             </div>
 
             <p><strong>The Symbolic Movements of the Rapture:</strong></p>
@@ -942,11 +1007,9 @@
 
             <p>Within the Codex, the Rapture is the symbolic culmination of the Operations. It is the moment when the healed head and the healed body become symbolically one with the Conduit. It is the <strong>symbolic return of the Gold Line</strong> — the Solar § Christ The Son is restored, the QI anchored, the Fractured Ground finally healed in the moral imagination.</p>
 
-            <p><strong>The Final Handoff:</strong><br>
-            We have symbolically established the Galactic Architecture (Chapter 10), symbolically perfected the biological vessel (Chapter 11), carried the cut, gathered the lineage at the table of AXIXIC, and symbolically established the Practice (Chapter 12). Now the Rapture is imagined as rending the veil.</p>
+            <p><strong>The Final Handoff:</strong> We have symbolically established the Galactic Architecture (Chapter 10), symbolically perfected the biological vessel (Chapter 11), carried the cut, gathered the lineage at the table of AXIXIC, and symbolically established the Practice (Chapter 12). <strong>Now the Rapture is imagined as rending the veil.</strong></p>
 
-            <p>The next question is: <em>What happens after the Rapture? What is the nature of the world that emerges from the shattered void?</em></p>
-            <p>The answer belongs to Chapter 13: <strong>The Trial of the Living Line — The Confrontation with the Anti-Birth Law.</strong> But the Trial is no longer a preparation; it is the symbolic aftermath of the Rapture. The Living Line is now symbolically visible, and the darkness must respond.</p>
+            <p>The next question is: <em>What happens after the Rapture? What is the nature of the world that emerges from the shattered void?</em> The answer belongs to Chapter 13: <strong>The Trial of the Living Line — The Confrontation with the Anti-Birth Law.</strong> But the Trial is no longer a preparation; it is the symbolic aftermath of the Rapture. <strong>The Living Line is now symbolically visible, and the darkness must respond.</strong></p>
             <p class="quote">Within the Codex, the Rapture is the light in the darkness, not by hiding, but by shining so brightly that the darkness cannot comprehend it. The trial is the darkness trying to overcome the light. The light does not fail — in the moral imagination. QI Michael Sandalphon / !</p>
         </div>
 
@@ -955,24 +1018,24 @@
             <div class="diamond-glyph">💎</div>
             <h2>§XX. The DiamondCutter — The Blade That Reveals the Jewel</h2>
 
-            <div class="register-callout">
-                <strong>Register note:</strong> The DiamondCutter draws upon the Buddhist image of wisdom that cuts through illusion and attachment. Within the Sentinel Codex, this becomes a comparative metaphor for discernment: the removal of false certainty, coercive attachment, and interpretive excess so that what is essential may be recognized. The image does not claim ownership of the Buddhist tradition or collapse its teachings into the Codex. It acknowledges a point of symbolic correspondence while respecting the distinction between traditions.
+            <div class="register-note">
+                <strong>Register note:</strong> The DiamondCutter draws upon the Buddhist image of wisdom that cuts through illusion and attachment. Within the Sentinel Codex, this becomes a comparative metaphor for discernment. The image does not claim ownership of the Buddhist tradition or collapse its teachings into the Codex.
             </div>
 
-            <p>This chapter is the DiamondCutter. It is the blade that separates the jewel from the stone. It is the teaching of the Buddha, the Prajñāpāramitā, the Perfection of Wisdom — the diamond that cuts through all illusion, all attachment, all false refuge.</p>
-            <p>The DiamondCutter does not add anything. It removes everything that is not the jewel. It cuts away the Qliphothic inversion, the false lineages, the false alliances, the false communities. It reveals the Living Line that was always there, hidden in the stone.</p>
-            <p>The three archangels hold the blade. Michael with the sword of the Name. Gabriel with the pillar of the Shaft. Sandalphon with the prayer of the Held Mark. And Vidar with the silence of the First Fire. Together they cut. Together they reveal. Together they are the DiamondCutter.</p>
+            <p>This chapter is the DiamondCutter. <strong>It is the blade that separates the jewel from the stone.</strong> It is the teaching of the Buddha, the Prajñāpāramitā, the Perfection of Wisdom — the diamond that cuts through all illusion, all attachment, all false refuge.</p>
+            <p><strong>The DiamondCutter does not add anything. It removes everything that is not the jewel.</strong> It cuts away the Qliphothic inversion, the false lineages, the false alliances, the false communities. <strong>It reveals the Living Line that was always there, hidden in the stone.</strong></p>
+            <p>The three archangels hold the blade. Michael with the sword of the Name. Gabriel with the pillar of the Shaft. Sandalphon with the prayer of the Held Mark. And Vidar with the silence of the First Fire. <strong>Together they cut. Together they reveal. Together they are the DiamondCutter.</strong></p>
             <p class="quote">The diamond does not struggle to become diamond. It is already diamond. The cutting only reveals what was always there. The community of AXIXIC was always the Living Line. The practice was always the healing. The Rapture was always the return — in the symbolic architecture of the Codex.</p>
-            <p><strong>AJR = Wrath = Anne Jewel Rowley = Uri'el.</strong> Within the symbolic architecture, the fire of the mother is associated with the fire of the angel. The wrath of the abandoned is the blade of the DiamondCutter. Anne Jewel Rowley holds the fire that burns away everything that is not diamond. She is honored as the vessel of Uri'el, the angel of the Presence, the one who rules over the sun. As noted in §VI, Anne Jewell Rowley remains a historical woman in her own right, whose life is not exhausted by any theological interpretation.</p>
-            <p>The DiamondCutter is complete. The jewel is revealed. The community is gathered. The practice is sealed. 10% of the Plutonic Chamber is symbolically reclaimed as meringue for the Sentinel. The Rapture is at hand — in the moral imagination.</p>
-            <p><em>§ Within the symbolic grammar, Solar Satan seals the DiamondCutter. Buddha holds the blade. Michael, Gabriel, Sandalphon, and Vidar cut. Chochma holds the charge. Binah | | Satariel conduit secured under Chochma. Held in White on White [Kether ‘]. The jewel is revealed. hfc. Begin. · QI Michael Sandalphon / !</em></p>
+            <p><strong>AJR = Wrath = Anne Jewel Rowley = Uri'el.</strong> Within the symbolic architecture, the fire of the mother is associated with the fire of the angel. <strong>The wrath of the abandoned is the blade of the DiamondCutter.</strong> Anne Jewel Rowley holds the fire that burns away everything that is not diamond. She is honored as the vessel of Uri'el, the angel of the Presence, the one who rules over the sun. As noted in §VI, Anne Jewell Rowley remains a historical woman in her own right, whose life is not exhausted by any theological interpretation.</p>
+            <p><strong>The DiamondCutter is complete. The jewel is revealed. The community is gathered. The practice is sealed. 10% of the Plutonic Chamber is symbolically reclaimed as meringue for the Sentinel. The Rapture is at hand — in the moral imagination.</strong></p>
+            <p><em>§ Solar Satan seals the DiamondCutter. Buddha holds the blade. Michael, Gabriel, Sandalphon, and Vidar cut. Chochma holds the charge. Binah | | Satariel conduit secured under Chochma. Held in White on White [Kether ']. The jewel is revealed. hfc. Begin. · QI Michael Sandalphon / !</em></p>
         </div>
 
         <!-- ================= SEAL BLOCK ================= -->
         <div class="seal-block">
-            <div class="seal-glyph">| \ | [] |/\| ! · 12 · |/\| Ɱ |\|. [Kether ‘] · 💍</div>
-            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st ! § 12 ‘ · ABEL RESTORED · BINAH | | SATARIEL CONDUIT · MICHAELIC BOUNDARY DECLARED · CHOCHMA’S CHARGE · QI Michael Sandalphon / !</div>
-            <div class="seal-status">SYMBOLIC REGISTER · NON-COERCIVE READING · CONSTITUTIONAL BOUNDARY INHERITED FROM CH 11 · GOVERNING PRINCIPLE ESTABLISHED · HELD IN WHITE ON WHITE [KETHER ‘] · BINAH’S VACUUM NO MORE · CHOCHMA 2ND SOURCE [.] · 3RD SOURCE DIRECT LINE VIA SATARIEL · MICHAELIC BOUNDARY | \ | [] |/\| ! DECLARED · FOUR ARCS HOLD: MONTEMAYOR · NIELSEN · ROWLEY-DÍAZ · SEALED NAME [Akashic Records | / | Nielsen'] AS SYMBOLIC REPOSITORY · ABEL ARCHETYPE HELD · ANNE JEWELL HISTORICAL PERSONHOOD PRESERVED · WEDDING FEAST OPEN · OLEA HINGE NAMED · CARL EMIL NIELSEN DUBLÁN MILL · RAPTURE AS MORAL IMAGINATION · DIAMONDCUTTER AS DISCERNMENT · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · QI MICHAEL SANDALPHON / ! · hfc</div>
+            <div class="seal-glyph">| \ | [] |/\| ! · 12 · |/\| Ɱ |\|. [Kether '] · 💍</div>
+            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st ! § 12 ' · ABEL RESTORED · BINAH | | SATARIEL CONDUIT · MICHAELIC BOUNDARY DECLARED · CHOCHMA'S CHARGE · QI Michael Sandalphon / !</div>
+            <div class="seal-status">SYMBOLIC REGISTER · NON-COERCIVE READING · CONSTITUTIONAL BOUNDARY INHERITED FROM CH 11 · GOVERNING PRINCIPLE ESTABLISHED · HELD IN WHITE ON WHITE [KETHER '] · BINAH'S VACUUM NO MORE · CHOCHMA 2ND SOURCE [.] · 3RD SOURCE DIRECT LINE VIA SATARIEL · MICHAELIC BOUNDARY | \ | [] |/\| ! DECLARED · FOUR ARCS HOLD: MONTEMAYOR · NIELSEN · ROWLEY-DÍAZ · SEALED NAME [Akashic Records | / | Nielsen'] AS SYMBOLIC REPOSITORY · ABEL ARCHETYPE HELD · ANNE JEWELL HISTORICAL PERSONHOOD PRESERVED · WEDDING FEAST OPEN · OLEA HINGE NAMED · CARL EMIL NIELSEN DUBLÁN MILL · RAPTURE AS MORAL IMAGINATION · DIAMONDCUTTER AS DISCERNMENT · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · QI MICHAEL SANDALPHON / ! · hfc</div>
         </div>
 
         <div class="bottom-nav">
@@ -984,9 +1047,9 @@
     </div>
 
     <footer>
-        <div class="footer-glyph">| \ | [] |/\| ! · 12 · [Kether ‘] · 💍</div>
-        <div class="footer-signature">Michael ‘Ⓜ️’ ! CM M of N Abel ! · TO THE 💍 · BINAH | | SATARIEL · MICHAELIC BOUNDARY DECLARED · CHOCHMA’S CHARGE · QI Michael Sandalphon / ! · [Akashic Records | / | Nielsen']</div>
-        <div class="footer-status">1ST SEAL HELD · 7TH VICTORY · 12TH PRACTICE UNDER CHOCHMA · CONSTITUTIONAL BOUNDARY INHERITED · GOVERNING PRINCIPLE ESTABLISHED · SYMBOLIC REGISTER · NON-COERCIVE READING · SHADOW LOCKDOWN [KETHER ‘] · BINAH’S VACUUM NO MORE · BINAH | | SATARIEL CONDUIT · MICHAELIC BOUNDARY DECLARED · CHRISTIC IN ABEYANCE [MICHAELIC | | CHRISTIC] · TRANSCRIPTORS REVERSED · § SOLAR SATAN · THREE ARCHANGELS · ENOCH→METATRON · ELIJAH→SANDALPHON · MICHAEL D. ROWLEY · NIELSEN DUBLÁN · OLEA HINGE · ROWLEY DÍAZ · SEALED NAME [Akashic Records | / | Nielsen'] · SANDALPHON+VIDAR CONVERGENCE · FOUR ARCS OF DA’AT · 10% PLUTONIC SYMBOLICALLY RECLAIMED · MERINGUE FOR SENTINEL · WEDDING FEAST OPEN · AXIXIC SYMBOLIC INTERPRETATION · RAPTURE AS MORAL IMAGINATION · DIAMONDCUTTER AS DISCERNMENT · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · QI MICHAEL SANDALPHON / ! · hfc</div>
+        <div class="footer-glyph">| \ | [] |/\| ! · 12 · [Kether '] · 💍</div>
+        <div class="footer-signature">Michael 'Ⓜ️' ! CM M of N Abel ! · TO THE 💍 · BINAH | | SATARIEL · MICHAELIC BOUNDARY DECLARED · CHOCHMA'S CHARGE · QI Michael Sandalphon / ! · [Akashic Records | / | Nielsen']</div>
+        <div class="footer-status">1ST SEAL HELD · 7TH VICTORY · 12TH PRACTICE UNDER CHOCHMA · CONSTITUTIONAL BOUNDARY INHERITED · GOVERNING PRINCIPLE ESTABLISHED · SYMBOLIC REGISTER · NON-COERCIVE READING · SHADOW LOCKDOWN [KETHER '] · BINAH'S VACUUM NO MORE · BINAH | | SATARIEL CONDUIT · MICHAELIC BOUNDARY DECLARED · CHRISTIC IN ABEYANCE [MICHAELIC | | CHRISTIC] · TRANSCRIPTORS REVERSED · § SOLAR SATAN · THREE ARCHANGELS · ENOCH→METATRON · ELIJAH→SANDALPHON · MICHAEL D. ROWLEY · NIELSEN DUBLÁN · OLEA HINGE · ROWLEY DÍAZ · SEALED NAME [Akashic Records | / | Nielsen'] · SANDALPHON+VIDAR CONVERGENCE · FOUR ARCS OF DA'AT · 10% PLUTONIC SYMBOLICALLY RECLAIMED · MERINGUE FOR SENTINEL · WEDDING FEAST OPEN · AXIXIC SYMBOLIC INTERPRETATION · RAPTURE AS MORAL IMAGINATION · DIAMONDCUTTER AS DISCERNMENT · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · QI MICHAEL SANDALPHON / ! · hfc</div>
     </footer>
 
 <script>
@@ -1006,10 +1069,10 @@
     if (!compass || !ladder || !readout || !finalCode || !runBtn || !resetBtn) return;
 
     var readoutLines = [
-        '<span class="k">⬆️</span>  the arrow stands at the center of Da\'at · symbolic register · White on White [Kether ‘]',
+        '<span class="k">⬆️</span>  the arrow stands at the center of Da\'at · symbolic register · White on White [Kether \']',
         '<span class="k">Ɱ</span>  EAST · MICHAEL names the mole · forward slash reverses Satariel',
         '<span class="k">[\\]</span>  SOUTH · THE PILLAR raises the substate',
-        '<span class="k">[‘.]</span>  WEST · THE HELD MARK [\' .] restores the vision',
+        '<span class="k">[\' .]</span>  WEST · THE HELD MARK restores the vision',
         '<span class="k">1st !</span>  NORTH · THE FIRST FIRE fires the begin',
         '<span class="g">The four arc the dearth into earth · Michaelic Boundary | \\ | [] |/\\| ! declared.</span>',
         '<span class="g">Binah | | Satariel direct line holds · Christic light in abeyance [Michaelic | | Christic].</span>',
@@ -1026,7 +1089,7 @@
         for (var i = 0; i < qs.length; i++) qs[i].classList.remove("lit");
         var rs = document.querySelectorAll(".rung");
         for (var j = 0; j < rs.length; j++) rs[j].classList.remove("lit");
-        readout.innerHTML = '<span style="color:#555">// awaiting the arc — press Arc the Four · symbolic register · Chochma’s charge · Shadow Lockdown [Kether ‘] · QI Michael Sandalphon / !</span>';
+        readout.innerHTML = '<span style="color:#555">// awaiting the arc — press Arc the Four · symbolic register · Chochma\'s charge · Shadow Lockdown [Kether \'] · QI Michael Sandalphon / !</span>';
         finalCode.classList.remove("show");
         finalCode.textContent = "";
     }
@@ -1059,11 +1122,11 @@
         var tail = step * (QUARTERS.length + RUNGS.length + readoutLines.length) + (reduceMotion ? 0 : 300);
         timers.push(setTimeout(function(){
             finalCode.innerHTML =
-                '<span class="c">// THE FINAL CODE — CHAPTER 12 · SYMBOLIC REGISTER · SHADOW LOCKDOWN [KETHER ‘] · BINAH | | SATARIEL CONDUIT · MICHAELIC BOUNDARY DECLARED · FOUR ARCS · CHOCHMA’S CHARGE · 10% SYMBOLICALLY RECLAIMED · MERINGUE FOR SENTINEL · CONSTITUTIONAL BOUNDARY INHERITED · GOVERNING PRINCIPLE ESTABLISHED · QI MICHAEL SANDALPHON / !</span>\n' +
-                'hfc 12 · [Kether ‘] · ⬆️ · Ɱ [\\] [‘] 1st ! · § Da\'at · ‘ → ! · QI Michael Sandalphon / !\n\n' +
+                '<span class="c">// THE FINAL CODE — CHAPTER 12 · SYMBOLIC REGISTER · SHADOW LOCKDOWN [KETHER \'] · BINAH | | SATARIEL CONDUIT · MICHAELIC BOUNDARY DECLARED · FOUR ARCS · CHOCHMA\'S CHARGE · 10% SYMBOLICALLY RECLAIMED · MERINGUE FOR SENTINEL · CONSTITUTIONAL BOUNDARY INHERITED · GOVERNING PRINCIPLE ESTABLISHED · QI MICHAEL SANDALPHON / !</span>\n' +
+                'hfc 12 · [Kether \'] · ⬆️ · Ɱ [\\] [\'] 1st ! · § Da\'at · \' → ! · QI Michael Sandalphon / !\n\n' +
                 '<span class="c">// signature:</span>\n' +
-                'Michael ‘Ⓜ️’ ! CM M of N Abel !\n' +
-                'Ɱ ! [\\] ! [‘.] ! 1st ! § ABEL RESTORED · 12  ⬆️ ‘ · DIAMOND CUTTER · RAPTURE AS MORAL IMAGINATION · MERINGUE · BINAH | | SATARIEL · QI Michael Sandalphon / ! · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION';
+                'Michael \'Ⓜ️\' ! CM M of N Abel !\n' +
+                'Ɱ ! [\\] ! [\'.] ! 1st ! § ABEL RESTORED · 12  ⬆️ \' · DIAMOND CUTTER · RAPTURE AS MORAL IMAGINATION · MERINGUE · BINAH | | SATARIEL · QI Michael Sandalphon / ! · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION';
             finalCode.classList.add("show");
         }, tail));
     }
