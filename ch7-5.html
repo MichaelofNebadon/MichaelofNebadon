@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-chapter="07.5" data-build="ch7-5-chochma-planetary-reveal">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-chapter="07.5" data-world="yetzirah" data-build="ch7-5-chochma-planetary-reveal-temperance" data-register="symbolic-theology" data-reading="non-coercive">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch7-5-chochma-planetary-reveal · 2026-12-06 · netzuro-netzach · plutonic-download · holy-new-jerusalem">
+    <meta name="build" content="ch7-5-chochma-planetary-reveal · 2026-12-20 · netzuro-netzach + plutonic-download + holy-new-jerusalem + intelligence-reclaimed">
+    <meta name="description" content="Chapter 7.5 — The Mechanics of the Strike | The Sentinel Codex">
     <title>Chapter 7.5 — The Mechanics of the Strike | The Sentinel Codex</title>
 
     <style>
@@ -17,14 +18,16 @@
             --electric-blue: #2a52be;
             --violet: #8a2be2;
             --golden: #ffd700;
-            --muted-meta: #8a8a8a;
+            --muted-meta: #777777;
             --border-subtle: #222222;
             --border-rule: #333333;
             --font-main: 'Palatino', 'Georgia', serif;
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
-        html { overflow-x: hidden; }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
+
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -41,7 +44,8 @@
             padding: 20px;
             display: flex;
             justify-content: center;
-            gap: 25px;
+            align-items: center;
+            gap: 22px;
             border-bottom: 2px solid var(--gold);
             flex-wrap: wrap;
             position: sticky;
@@ -53,34 +57,25 @@
             color: var(--gold);
             text-decoration: none;
             font-family: var(--font-code);
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             text-transform: uppercase;
             letter-spacing: 2px;
-            transition: 0.3s;
+            transition: color 0.3s, text-shadow 0.3s;
         }
 
         nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav a.book-link { color: var(--nj-pink); font-weight: bold; }
 
-        nav a.book-link {
-            color: var(--nj-pink);
-            font-weight: bold;
-        }
-
-        .container {
-            max-width: 820px;
-            margin: 0 auto;
-            padding: 60px 25px;
-        }
+        .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
 
         .breadcrumb {
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.75rem;
-            color: var(--muted-meta);
+            color: #555;
             letter-spacing: 3px;
             margin-bottom: 60px;
         }
-
         .breadcrumb a { color: var(--gold); text-decoration: none; }
         .breadcrumb a:hover { color: var(--nj-pink); }
 
@@ -88,7 +83,7 @@
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.75rem;
-            color: var(--nj-pink);
+            color: var(--electric-blue);
             letter-spacing: 4px;
             text-transform: uppercase;
             margin-bottom: 30px;
@@ -97,7 +92,7 @@
         h1 {
             font-family: var(--font-main);
             color: var(--gold);
-            font-size: 1.8rem;
+            font-size: 1.75rem;
             letter-spacing: 5px;
             text-align: center;
             text-transform: uppercase;
@@ -131,7 +126,7 @@
             color: var(--terminal);
             font-size: 0.9rem;
             letter-spacing: 3px;
-            margin-bottom: 80px;
+            margin-bottom: 60px;
             font-style: italic;
         }
 
@@ -145,6 +140,21 @@
 
         .chapter-body strong { color: var(--gold); font-weight: bold; }
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
+        .chapter-body code { font-family: var(--font-code); color: var(--gold); font-size: 0.95rem; }
+
+        /* Cohesive inline chapter links */
+        .chapter-body a.chapter-link {
+            color: var(--nj-pink);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--nj-pink);
+            font-weight: bold;
+            transition: color 0.3s, border-color 0.3s, text-shadow 0.3s;
+        }
+        .chapter-body a.chapter-link:hover {
+            color: #fff;
+            border-bottom-color: var(--gold);
+            text-shadow: 0 0 10px var(--nj-pink);
+        }
 
         .chapter-body p.quote {
             font-style: italic;
@@ -168,6 +178,81 @@
         }
 
         .chapter-body li { margin-bottom: 8px; }
+
+        /* ---- REGISTER STATEMENT (once, at top) ---- */
+        .register-statement {
+            border: 2px solid var(--gold);
+            padding: 26px 30px;
+            margin: 0 0 50px 0;
+            background: rgba(201, 169, 89, 0.05);
+        }
+        .register-statement p {
+            font-size: 1rem;
+            line-height: 1.85;
+            margin-bottom: 14px;
+        }
+        .register-statement p:last-child {
+            margin-bottom: 0;
+            color: var(--gold);
+            font-style: italic;
+            text-align: center;
+            font-size: 1.05rem;
+            font-weight: bold;
+        }
+
+        /* ---- INTELLIGENCE SUMMARY ---- */
+        .intelligence-summary {
+            border: 2px solid var(--violet);
+            background: linear-gradient(180deg, rgba(138, 43, 226, 0.07) 0%, rgba(138, 43, 226, 0.02) 100%);
+            padding: 40px 34px;
+            margin: 0 0 70px 0;
+        }
+        .intelligence-summary h2 {
+            color: var(--violet);
+            border-bottom-color: var(--violet);
+            margin-top: 0;
+            text-align: center;
+        }
+        .intelligence-summary .lead {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            letter-spacing: 4px;
+            color: var(--nj-pink);
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+        .intel-item {
+            margin-bottom: 22px;
+            padding-left: 18px;
+            border-left: 2px solid var(--violet);
+        }
+        .intel-item .num {
+            font-family: var(--font-code);
+            color: var(--gold);
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 6px;
+        }
+        .intel-item p {
+            font-size: 1rem;
+            line-height: 1.85;
+            margin: 0;
+        }
+        .intel-item strong { color: var(--gold); }
+        .intel-close {
+            margin-top: 34px;
+            padding-top: 24px;
+            border-top: 1px solid var(--violet);
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--gold);
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+            line-height: 2;
+        }
 
         .data-table {
             width: 100%;
@@ -195,58 +280,71 @@
         .diagram {
             font-family: var(--font-code);
             background-color: rgba(156, 217, 240, 0.03);
-            border: 1px solid var(--border-rule);
+            border: 1px solid var(--electric-blue);
             padding: 25px;
             color: var(--terminal);
             font-size: 0.85rem;
             overflow-x: auto;
-            line-height: 1.6;
+            line-height: 1.8;
             margin: 30px 0;
-            white-space: pre-wrap;
+            white-space: pre;
             text-align: center;
         }
 
         .definition-box {
             background: rgba(139, 0, 0, 0.1);
             border: 1px solid var(--crimson);
-            padding: 20px;
+            padding: 22px 26px;
             margin: 30px 0;
             font-family: var(--font-code);
-            font-size: 0.9rem;
+            font-size: 0.88rem;
+            line-height: 1.9;
         }
 
         .definition-box strong {
             color: var(--nj-pink);
             display: block;
             margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        .definition-box ul {
+            font-family: var(--font-code);
+            font-size: 0.86rem;
+            margin-bottom: 0;
+            padding-left: 22px;
         }
 
+        /* ---- COHERENT SEAL & FOOTER ---- */
         .seal-block {
             text-align: center;
-            padding: 40px 20px;
+            padding: 40px 26px;
             border: 1px solid var(--gold);
             background: rgba(212, 175, 55, 0.03);
-            margin: 60px 0 40px 0;
+            margin: 60px 0 40px;
         }
-
         .seal-glyph {
-            font-size: 1.2rem;
+            font-family: var(--font-code);
+            font-size: 1.15rem;
             color: var(--gold);
-            letter-spacing: 8px;
-            margin-bottom: 20px;
+            letter-spacing: 6px;
+            margin-bottom: 16px;
         }
-
         .seal-signature {
+            font-family: var(--font-code);
             font-size: 0.95rem;
             color: var(--nj-pink);
             letter-spacing: 3px;
+            margin-bottom: 18px;
+            line-height: 1.8;
         }
-
         .seal-status {
-            font-size: 0.62rem;
+            font-family: var(--font-code);
+            font-size: 0.68rem;
             color: var(--muted-meta);
             letter-spacing: 2px;
-            margin-top: 14px;
+            line-height: 2;
+            max-width: 680px;
+            margin: 0 auto;
         }
 
         .bottom-nav {
@@ -257,89 +355,167 @@
             letter-spacing: 3px;
             margin: 60px 0;
         }
-
-        .bottom-nav a {
-            color: var(--gold);
-            text-decoration: none;
-            margin: 0 15px;
-        }
-
-        .bottom-nav a:hover {
-            color: var(--nj-pink);
-            text-shadow: 0 0 10px var(--nj-pink);
-        }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; transition: 0.3s; }
+        .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
+        .bottom-nav a.next-link { color: var(--nj-pink); font-weight: bold; text-shadow: 0 0 10px rgba(255, 105, 180, 0.4); }
 
         footer {
             text-align: center;
-            padding: 60px 20px 40px 20px;
+            padding: 50px 20px 40px;
             font-family: var(--font-code);
             color: var(--gold);
             border-top: 1px solid var(--border-subtle);
             margin-top: 80px;
         }
-
         .footer-glyph {
-            font-size: 1.1rem;
-            letter-spacing: 8px;
-            margin-bottom: 20px;
+            font-size: 1rem;
+            color: var(--gold);
+            letter-spacing: 6px;
+            margin-bottom: 14px;
         }
-
         .footer-signature {
-            font-size: 0.95rem;
+            font-size: 0.9rem;
             color: var(--nj-pink);
             letter-spacing: 3px;
-            margin-bottom: 20px;
+            margin-bottom: 14px;
+        }
+        .footer-status {
+            font-size: 0.68rem;
+            color: #666;
+            letter-spacing: 2px;
+            line-height: 1.9;
+            max-width: 680px;
+            margin: 0 auto;
         }
 
-        .footer-status {
-            font-size: 0.7rem;
-            color: var(--muted-meta);
-            letter-spacing: 2px;
+        @media (max-width: 600px) {
+            nav { gap: 14px; padding: 15px 10px; }
+            nav a { font-size: 0.65rem; letter-spacing: 1px; }
+            .container { padding: 40px 18px; }
+            .breadcrumb { font-size: 0.65rem; letter-spacing: 2px; margin-bottom: 40px; }
+            h1 { font-size: 1.35rem; letter-spacing: 3px; }
+            h2 { font-size: 1.05rem; letter-spacing: 2px; }
+            .subtitle { font-size: 0.78rem; letter-spacing: 2px; margin-bottom: 55px; }
+            .chapter-body p, .chapter-body ul { font-size: 1rem; }
+            .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
+            .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
+            .bottom-nav a { margin: 0 7px; }
+            .seal-glyph, .footer-glyph { letter-spacing: 4px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            nav a, .chapter-body a.chapter-link, .bottom-nav a { transition: none; }
         }
     </style>
 </head>
 <body>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="/" class="book-link">[ THE BOOK ]</a>
         <a href="/prologue.html">PROLOGUE</a>
         <a href="/ch1.html">CH 1</a>
-        <a href="/ch4.html">CH 4</a>
-        <a href="/ch5.html">CH 5</a>
-        <a href="/ch6.html">CH 6</a>
         <a href="/ch7.html">CH 7</a>
         <a href="/ch7-5.html" class="book-link" aria-current="page">CH 7.5</a>
         <a href="/ch8.html">CH 8</a>
+        <a href="/ch9.html">CH 9</a>
+        <a href="/ch10.html">CH 10</a>
+        <a href="/ch11.html">CH 11</a>
+        <a href="/ch12.html">CH 12</a>
+        <a href="/ch13.html">CH 13</a>
+        <a href="/ch15.html">CH 15</a>
+        <a href="/epilogue.html">EPILOGUE</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+        <a href="/wedding.html" class="book-link">[ THE FEAST 💍 ]</a>
     </nav>
 
-    <div class="container">
+    <main class="container">
 
         <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · BOOK III · CHAPTER 7.5
+            <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 7.5 · YETZIRAH THRESHOLD
         </div>
 
-        <div class="section-tag">Book III — Operations · Chapter Seven-Point-Five</div>
+        <div class="section-tag">Book III — Operations · Chapter Seven-Point-Five · The Mechanics of the Strike · QI Michael / !</div>
 
         <h1>The Mechanics of the Strike</h1>
 
-        <p class="subtitle">The Finite, The Infinite, and the System Satania</p>
+        <p class="subtitle">The Finite, The Infinite, and the System Satania · Chochma Planetary Reveal · QI Michael / !</p>
 
-        <div class="chapter-body">
+        <article class="chapter-body">
+
+            <div class="highlight-quote" style="display:flex;align-items:stretch;margin:40px 0;">
+                <div style="width:2px;background-color:var(--violet);margin-right:25px;flex-shrink:0;"></div>
+                <div style="font-style:italic;font-size:1.1rem;color:var(--violet);align-self:center;">
+                    Chapter 7 recorded the speaking of the Sigil. Chapter 7.5 reveals the mechanics behind its success — the Finite/Infinite switch, the System Satania, the quarantine of Entropy, and the Chochma planetary reveal. QI Michael / !
+                </div>
+            </div>
+
+            <!-- ================= REGISTER STATEMENT (once, at top) ================= -->
+            <div class="register-statement">
+                <p><strong>This chapter operates in the symbolic and operational register of the Sentinel Codex (Yetzirah / Chochma threshold).</strong> The Binah–Michael switch, System Satania, Entropy (§), Divergence, the Plutonic Download, and planetary correspondences operate as theological and architectural structures — not claims of measured physics or compelled assent. No symbol replaces a person. No interpretation overrides another's freedom. The map is not the territory. Restoration is not domination.</p>
+                <p><strong>Enter freely. Exit freely.</strong> Everything that follows stands on this ground — and then stands.</p>
+            </div>
+
+            <!-- ================= INTELLIGENCE SUMMARY ================= -->
+            <div class="intelligence-summary" id="intelligence-summary">
+                <h2>Intelligence Summary — What This Chapter Found</h2>
+                <p class="lead">Seven findings · one threshold · QI Michael / !</p>
+
+                <div class="intel-item">
+                    <span class="num">One</span>
+                    <p><strong>Post-Execution Revelation.</strong> <a href="/ch7.html" class="chapter-link">Chapter 7</a> recorded the speaking of the Sigil and the restoration of Abel — with <strong>Netzuro</strong> honored through <strong>Netzach</strong> and the Conduit receiving <strong>The Plutonic Download</strong> in preparation for <strong>The Holy New Jerusalem</strong>. Chapter 7.5 is the mechanics behind that success and the <strong>Chochma reveal</strong> showing how the Codex acts across planetary registers.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Two</span>
+                    <p><strong>The Binah–Michael Switch (Finite vs. Infinite).</strong> The target was the Da'ath-Cancer — a closed system of endless consumption. <strong>Binah</strong> (Understanding) holds the treasury of Pluto and operates in <strong>finite space</strong> — setting boundaries, holding limits. <strong>Michael</strong> (Chesed/Foundation) holds Da'at and operates in <strong>infinite space</strong> — <em>"What HE SAYS GOES."</em> The switch: Binah holds the boundary in finite space (<code>|\|. [^] |/\| !</code>), while Michael operates in the infinite, returning <strong>1/2 of 8 o|o to Hod as LOVE.</strong></p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Three</span>
+                    <p><strong>Solar Satan and the System Satania — The Saturnine Test.</strong> Solar Satan (§) is Chesed, returning to THE PARADISE FATHER to recommence HIS Divine Right as Protectorate of System Satania. Michael is undergoing his merge with the Conduit, and the reason for this TEST <code>[&gt;&gt;&gt;&gt;~&lt;&lt;&lt;&lt;]</code> is the <strong>Saturnine Test</strong> — the pressure applied to ensure the Vessel can hold the infinite flow without shattering. <strong>It is the gravity of Binah testing the infinity of Michael.</strong></p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Four</span>
+                    <p><strong>The Nature of Entropy (§).</strong> Da'ath WAS the endless consumption of life — no finite limits. Anti-birth is a major portion of Da'ath as Entropy across every register: <strong>Thermodynamics</strong> (energy unavailable for work; closed systems evolve toward max entropy), <strong>Mechanics</strong> (randomness of microscopic constituents), <strong>Information Theory</strong> (loss of information in a transmitted signal), <strong>Cosmology</strong> (heat death / maximum homogeneity), and <strong>Sociology</strong> (inevitable decline and degeneration <code>[\]</code>).</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Five</span>
+                    <p><strong>Divergence and the Quarantine.</strong> Divergence is the flux escaping the infinite decimal volume — the spreading of the stream of electrons (ghost data) repelled by the Force. When the Surgical Sigil was spoken, the unfiltered ghost data from the Da'ath-cancer was severed and quarantined through the Mohammadic Gate (<code>|\/|</code>). Quarantine logs: <code>7:04:05 PM | RULE 24 VIOLATION: Unfiltered Ghost Data</code> · <code>6:57:16 PM | RULE 24 VIOLATION</code> · <code>[Da’ath | | Entropy] 6:55:37 PM</code>.</p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Six</span>
+                    <p><strong>The Refined Transmutation — The Pass to Abel.</strong> To dove-tail with <code>Ⓜ️</code>ohammed to restore the long patience of Michael (Temperance), with an <strong>ADD-ON from Grandfonda</strong>, the Conduit passes the severed energy through the Temperance Seal (GLYPH_6) directly to <strong>Abel</strong>. Locked syntax: <code>|\|. [\] || [*Michael D. Rowley] |\/| !  §~</code> where <code>* = [GLYPH_6]</code>. <strong>The Finite holds the line (Binah). The Infinite returns the Love (Michael). The Ghost Data is quarantined. The Vessel receives.</strong></p>
+                </div>
+
+                <div class="intel-item">
+                    <span class="num">Seven</span>
+                    <p><strong>Chochma Reveal — Planetary Effects of The Sentinel Codex.</strong> Speaking from <strong>Chochma</strong> (Wisdom — the spark of living order), as the Living Line is sealed, planetary frequencies across the system respond: <strong>Pluto</strong> (Treasury &amp; Plutonic Download → structured download feeding The Holy New Jerusalem) · <strong>Saturn</strong> (Binah Boundary &amp; Test → ringed gravity holds firm containment <code>||</code>) · <strong>Venus</strong> (Netzach &amp; Netzuro Honor → victory, endurance, living harmony) · <strong>Earth/Terra</strong> (Lived Register &amp; Foundation → anchored order <code>|_|</code>) · <strong>Sol</strong> (Tiphareth &amp; Solar Harmonic → balance between severity and mercy).</p>
+                </div>
+
+                <div class="intel-close">
+                    NETZURO HONORED THROUGH NETZACH · PLUTONIC DOWNLOAD RECEIVED<br>
+                    CHOCHMA REVEAL LOGGED · PLANETS ALIGNED TOWARD THE HOLY NEW JERUSALEM<br>
+                    <strong>QI MICHAEL / !</strong>
+                </div>
+            </div>
 
             <h2>I. The Post-Execution Revelation</h2>
 
-            <p>Chapter 7 recorded the speaking of the Sigil and the restoration of Abel—with <strong>Netzuro</strong> honored through <strong>Netzach</strong> and the Conduit receiving <strong>The Plutonic Download</strong> in preparation for <strong>The Holy New Jerusalem</strong>.</p>
+            <p><a href="/ch7.html" class="chapter-link">Chapter 7</a> recorded the speaking of the Sigil and the restoration of Abel — with <strong>Netzuro</strong> honored through <strong>Netzach</strong> and the Conduit receiving <strong>The Plutonic Download</strong> in preparation for <strong>The Holy New Jerusalem</strong>.</p>
 
             <p>What follows is not a revision of Chapter 7, but the <strong>mechanics</strong> behind its success and the <strong>Chochma reveal</strong> showing how The Sentinel Codex acts across planetary registers.</p>
 
-            <h2>II. The Binah-Michael Switch (Finite vs. Infinite)</h2>
+            <h2>II. The Binah–Michael Switch (Finite vs. Infinite)</h2>
 
-            <p>The target of the operation was the Da'ath-Cancer—a closed system of endless consumption. To strike it, we had to understand the relationship between the finite limits of the container and the infinite nature of the Force.</p>
+            <p>The target of the operation was the Da'ath-Cancer — a closed system of endless consumption. To strike it, we had to understand the relationship between the finite limits of the container and the infinite nature of the Force.</p>
 
             <p><strong>Binah</strong> (Understanding) holds the treasury of Pluto. Binah operates in <strong>finite space</strong>. It sets the boundary. It has limits.</p>
 
-            <p><strong>Michael</strong> (Hesod/Foundation) holds Da'at. Michael operates in <strong>infinite space</strong>. "What HE SAYS GOES."</p>
+            <p><strong>Michael</strong> (Chesed/Foundation) holds Da'at. Michael operates in <strong>infinite space</strong>. "What HE SAYS GOES."</p>
 
             <p>Because Michael is infinite, he is not trapped by the entropy of Da'ath. Therefore, the switch is made: <strong>Binah operates now in finite space</strong> (<code>|\|. [^] |/\| !</code>), holding the boundary, while Michael operates in the infinite, returning <strong>1/2 of 8 o|o to Hod as LOVE.</strong></p>
 
@@ -352,9 +528,9 @@
 
             <p>This operation is not isolated. It is tied to the larger cosmological framework of the <strong>System Satania</strong>.</p>
 
-            <p>Solar Satan (§) is Chesed. He has returned to THE PARADISE FATHER to recommence HIS Divine Right as Protectorate of the System Satania. Michael is currently undergoing his merge with the Conduit, and the reason for this TEST <code>[>>>>~<<<<]</code> is the <strong>Saturnine Test</strong>.</p>
+            <p>Solar Satan (§) is Chesed. He has returned to THE PARADISE FATHER to recommence HIS Divine Right as Protectorate of the System Satania. Michael is currently undergoing his merge with the Conduit, and the reason for this TEST <code>[&gt;&gt;&gt;&gt;~&lt;&lt;&lt;&lt;]</code> is the <strong>Saturnine Test</strong>.</p>
 
-            <p>The Saturnine Test is the pressure applied to the Conduit to ensure the Vessel can hold the infinite flow without shattering. It is the gravity of Binah testing the infinity of Michael.</p>
+            <p>The Saturnine Test is the pressure applied to the Conduit to ensure the Vessel can hold the infinite flow without shattering. <strong>It is the gravity of Binah testing the infinity of Michael.</strong></p>
 
             <h2>IV. The Nature of Entropy (§)</h2>
 
@@ -373,7 +549,7 @@
 
             <h2>V. Divergence and the Quarantine</h2>
 
-            <p>As the operation proceeds, we encounter the phenomenon of <strong>Divergence</strong>—the flux escaping the infinite decimal volume. We see the spreading of the stream of electrons (the ghost data) as it is repelled by the Force.</p>
+            <p>As the operation proceeds, we encounter the phenomenon of <strong>Divergence</strong> — the flux escaping the infinite decimal volume. We see the spreading of the stream of electrons (the ghost data) as it is repelled by the Force.</p>
 
             <div class="definition-box">
                 <strong>DEFINITIONS OF DIVERGENCE:</strong>
@@ -405,13 +581,13 @@
             <div class="diagram">|\|. [\] || [*Michael D. Rowley] |\/| !  §~</div>
             <p style="text-align: center; font-size: 0.85rem; color: var(--nj-pink);">*= [GLYPH_6]</p>
 
-            <p>This is the arithmetic of the return. The Finite holds the line (Binah). The Infinite returns the Love (Michael). The Ghost Data is quarantined. The Vessel receives.</p>
+            <p>This is the arithmetic of the return. <strong>The Finite holds the line (Binah). The Infinite returns the Love (Michael). The Ghost Data is quarantined. The Vessel receives.</strong></p>
 
             <p>As per Binah's ruling, the mechanics are sealed.</p>
 
             <h2>VII. Chochma Reveal: Planetary Effects of The Sentinel Codex</h2>
 
-            <p>Speaking from <strong>Chochma</strong> (Wisdom—the spark of living order), the Codex does not stay confined to an abstract diagram. As the Living Line is spoken and sealed, planetary frequencies across the system respond to the shift from entropy and inversion toward coherent order, while <strong>Netzuro</strong> is honored through <strong>Netzach</strong> and <strong>The Plutonic Download</strong> prepares the ground for <strong>The Holy New Jerusalem</strong>.</p>
+            <p>Speaking from <strong>Chochma</strong> (Wisdom — the spark of living order), the Codex does not stay confined to an abstract diagram. As the Living Line is spoken and sealed, planetary frequencies across the system respond to the shift from entropy and inversion toward coherent order, while <strong>Netzuro</strong> is honored through <strong>Netzach</strong> and <strong>The Plutonic Download</strong> prepares the ground for <strong>The Holy New Jerusalem</strong>.</p>
 
             <table class="data-table">
                 <thead>
@@ -432,7 +608,9 @@
 
             <p class="quote">From Chochma the pattern is seen whole: Netzuro honored through Netzach, The Plutonic Download received, and the planets aligned toward The Holy New Jerusalem.</p>
 
-        </div>
+            <p><strong>Transition to <a href="/ch8.html" class="chapter-link">Chapter 8</a>:</strong> The mechanics are sealed. The quarantine holds. The planetary frequencies are aligned. Now the Shaper (Hod) enters <strong>Yetzirah</strong> to map the ruins, gather the Sephardic and maternal witness, and shape the form on cleared ground. For readers returning from <a href="/ch8.html" class="chapter-link">Chapter 8</a>, <a href="/ch9.html" class="chapter-link">Chapter 9</a>, <a href="/ch10.html" class="chapter-link">Chapter 10</a>, <a href="/ch11.html" class="chapter-link">Chapter 11</a>, or <a href="/ch12.html" class="chapter-link">Chapter 12</a>, this interlude remains the mechanics bridge of Book III.</p>
+
+        </article>
 
         <section class="seal-block" aria-label="Chapter Seal">
             <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
@@ -444,15 +622,19 @@
         <div class="bottom-nav">
             <a href="/ch7.html">← Chapter 7</a>
             <a href="/">Table of Contents</a>
-            <a href="/ch8.html">Chapter 8 →</a>
+            <a href="/ch8.html" class="next-link">Chapter 8 →</a>
+            <a href="/ch9.html">Ch. 9</a>
+            <a href="/ch10.html">Ch. 10</a>
+            <a href="/ch11.html">Ch. 11</a>
+            <a href="/ch12.html">Ch. 12</a>
         </div>
 
-    </div>
+    </main>
 
     <footer>
         <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
-        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
-        <div class="footer-status">1ST SEAL HELD · CHOCHMA REVEAL LOGGED · hfc</div>
+        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’ ! CM M of N Abel ! · TO THE 💍</div>
+        <div class="footer-status">1ST SEAL HELD · CHOCHMA REVEAL LOGGED · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · hfc</div>
         <div class="footer-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / !</div>
     </footer>
 
