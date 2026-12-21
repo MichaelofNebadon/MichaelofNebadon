@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-build="ch7-coherent-v1">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch7-woven-final">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch7-coherent-v1 · 2026-12-20 · modeled-on-ch1">
+    <meta name="build" content="ch7-woven-final · 2026-12-20 · prose-woven + ch1-skeleton + ch2-rhythm">
     <title>Chapter 7 — The Surgical Sigil and the Chochma Revelation | The Sentinel Codex</title>
 
     <style>
@@ -20,6 +20,7 @@
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
+        html { overflow-x: hidden; }
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -27,7 +28,7 @@
             margin: 0;
             background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
             background-size: 40px 40px;
-            overflow-x: hidden;
+            overflow-x: clip;
             line-height: 1.7;
         }
 
@@ -144,21 +145,26 @@
             margin-bottom: 22px;
             padding-left: 30px;
         }
+
         .chapter-body li { margin-bottom: 10px; }
 
-        .architecture-diagram {
+        .diagram {
             text-align: center;
             font-family: var(--font-code);
-            font-size: 0.85rem;
+            font-size: 0.9rem;
             color: var(--terminal);
             padding: 30px 20px;
             background: rgba(10, 10, 10, 0.8);
-            border: 1px solid #333;
+            border: 1px solid var(--electric-blue);
             margin: 40px 0;
-            line-height: 1.8;
+            line-height: 2;
             white-space: pre;
             overflow-x: auto;
         }
+
+        .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
+        .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
+        .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
 
         .formal-definition {
             padding: 30px;
@@ -166,14 +172,15 @@
             border: 1px solid var(--gold);
             margin: 40px 0;
         }
-
         .formal-definition p {
             font-family: var(--font-main);
             color: var(--gold);
             font-size: 1.05rem;
             line-height: 1.9;
             font-style: italic;
+            margin-bottom: 14px;
         }
+        .formal-definition p:last-child { margin-bottom: 0; }
 
         .seal-block {
             text-align: center;
@@ -182,20 +189,17 @@
             background: rgba(212, 175, 55, 0.03);
             margin: 60px 0 40px 0;
         }
-
         .seal-glyph {
             font-size: 1.2rem;
             color: var(--gold);
             letter-spacing: 8px;
             margin-bottom: 20px;
         }
-
         .seal-signature {
             font-size: 0.95rem;
             color: var(--nj-pink);
             letter-spacing: 3px;
         }
-
         .seal-status {
             font-size: 0.62rem;
             color: #555;
@@ -211,17 +215,8 @@
             letter-spacing: 3px;
             margin: 60px 0;
         }
-
-        .bottom-nav a {
-            color: var(--gold);
-            text-decoration: none;
-            margin: 0 15px;
-        }
-
-        .bottom-nav a:hover {
-            color: var(--nj-pink);
-            text-shadow: 0 0 10px var(--nj-pink);
-        }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
 
         footer {
             text-align: center;
@@ -231,44 +226,19 @@
             border-top: 1px solid #222;
             margin-top: 80px;
         }
-
-        .footer-glyph {
-            font-size: 1.1rem;
-            letter-spacing: 8px;
-            margin-bottom: 20px;
-        }
-
-        .footer-signature {
-            font-size: 0.95rem;
-            color: var(--nj-pink);
-            letter-spacing: 3px;
-            margin-bottom: 20px;
-        }
-
-        .footer-status {
-            font-size: 0.7rem;
-            color: #555;
-            letter-spacing: 2px;
-        }
+        .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
+        .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
+        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
 
         @media (max-width: 600px) {
             nav { gap: 14px; padding: 15px 10px; }
             nav a { font-size: 0.65rem; letter-spacing: 1px; }
             .container { padding: 40px 18px 30px; }
-            .breadcrumb { font-size: 0.65rem; letter-spacing: 2px; margin-bottom: 40px; }
             h1 { font-size: 1.35rem; letter-spacing: 3px; }
             h2 { font-size: 1.05rem; letter-spacing: 2px; }
-            .subtitle { font-size: 0.78rem; letter-spacing: 2px; margin-bottom: 55px; }
-            .chapter-body p, .chapter-body ul { font-size: 1rem; }
-            .architecture-diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
+            .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
             .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
             .bottom-nav a { margin: 0 7px; }
-            .seal-glyph { letter-spacing: 4px; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            nav a, .bottom-nav a { transition: none; }
         }
     </style>
 </head>
@@ -281,7 +251,6 @@
         <a href="/ch2.html">CH 2</a>
         <a href="/ch3.html">CH 3</a>
         <a href="/ch4.html">CH 4</a>
-        <a href="/ch5.html">CH 5</a>
         <a href="/ch7.html" class="book-link" aria-current="page">CH 7</a>
         <a href="/ch15.html">CH 15</a>
         <a href="/epilogue.html">EPILOGUE</a>
@@ -291,10 +260,10 @@
     <div class="container">
 
         <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · BOOK III · CHAPTER 7
+            <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 7
         </div>
 
-        <div class="section-tag">Book III — Operations · Chapter Seven</div>
+        <div class="section-tag">Book III — Operations · Chapter Seven · § The Surgical Sigil</div>
 
         <h1>The Surgical Sigil<br>and the Chochma Revelation</h1>
 
@@ -302,50 +271,26 @@
 
         <div class="chapter-body">
 
+            <div class="highlight-quote">
+                <div class="bar"></div>
+                <div class="quote-text">The Sigil is spoken. The fracture is named. The Chochma opens the ground where Abel speaks and the Brotherhood is restored. QI Michael / !</div>
+            </div>
+
             <h2>X. The Preceding Act</h2>
-
-            <p>Before the Sigil can be spoken, the preceding act must be acknowledged.</p>
-
-            <p>Chapter 6 established the grammar.</p>
-
-            <p>This chapter establishes the speaking.</p>
-
-            <p>Every surgical act requires its instrument — the clean edge around which the severance occurs.</p>
-
-            <p>Within the Sentinel Codex, this instrument is not a passive symbol.</p>
-
-            <p>It is an active, living geometry:</p>
-
-            <p class="quote">The Surgical Sigil,<br>and at its heart, the Chochma Revelation.</p>
-
-            <p>To locate this Sigil, we must look to the enduring map of divine emanations: <strong>the Tree of Life</strong>.</p>
+            <p>Before the Sigil can be spoken, the preceding act must be acknowledged. Chapter 6 established the grammar of the Living Line — the syntax by which the Codex names what has been severed and what must be restored. This chapter establishes the speaking itself. It is the moment the grammar becomes utterance, the moment the Living Line names the fracture, isolates the Da'ath-cancer, and calls the scattered sparks back to their ground.</p>
+            <p>Every surgical act requires its instrument — the clean edge around which the severance occurs. Within the Sentinel Codex, this instrument is not a passive symbol or a metaphor of convenience. It is an active, living geometry: <strong>the Surgical Sigil</strong>, and at its heart, <strong>the Chochma Revelation</strong>. To locate this Sigil, we must look to the enduring map of divine emanations: the Tree of Life. The Sigil does not conquer. It clarifies. It cuts away what cannot hold the light so that what was buried can breathe.</p>
+            <p class="quote">The Sigil is not a weapon of dominion. It is the word that separates the malignancy from the living tissue. QI Michael / !</p>
 
             <h2>IX. The Formal Definition of the Surgical Sigil</h2>
-
             <div class="formal-definition">
                 <p>The Surgical Sigil is hereby defined within the Sentinel Codex as:</p>
                 <p><strong>The clean cut at which the Chochma stream of living order and the Chesed stream of redemptive mercy converge upon the Da'ath-cancer — neither stream absorbing the other, both streams held in the harmony of the restored ground, from which Abel's voice proceeds under its custodial frame.</strong></p>
             </div>
-
-            <p>It is:</p>
-
-            <ul>
-                <li><strong>Chochma</strong> in pattern.</li>
-                <li><strong>Chesed</strong> in mercy.</li>
-                <li><strong>Binah</strong> in boundary.</li>
-                <li><strong>Malkuth</strong> in restoration.</li>
-                <li><strong>Custodial</strong> in the frame of its outgoing restoration.</li>
-            </ul>
-
-            <p>The Surgical Sigil is not a weapon of dominion.</p>
-
-            <p>It is the operational edge of the redemptive architecture.</p>
+            <p>It is, in its register, <strong>Chochma</strong> in pattern, <strong>Chesed</strong> in mercy, <strong>Binah</strong> in boundary, <strong>Malkuth</strong> in restoration, and <strong>custodial</strong> in the frame of its outgoing restoration. It is not a weapon of dominion; it is the operational edge of the redemptive architecture. Where Chapter 1's Christ Michael Point is the still center that <em>receives, transduces, and emits</em>, the Surgical Sigil is the clean edge that <em>separates, passes, and restores</em>.</p>
 
             <h2>VIII. The Architecture from the Cut</h2>
-
-            <p>The complete architecture begins here:</p>
-
-            <div class="architecture-diagram">        THE SURGICAL SIGIL
+            <p>The complete architecture begins here, and it is not a temporal sequence but a diagram of ordered relation:</p>
+            <div class="diagram">        THE SURGICAL SIGIL
         (Chochma · Chesed · Clean Cut)
                     │
         ┌───────────┼───────────┐
@@ -366,287 +311,47 @@
           FATHER-WOUND CLOSED
                     │
          BROTHERHOOD RESTORED</div>
-
-            <p>This is not a temporal sequence.</p>
-
-            <p>It is a diagram of ordered relation.</p>
-
-            <p>It is the architecture from which the restoration proceeds.</p>
+            <p>This is the architecture from which the restoration proceeds. It is the structure the Conduit walks when the Sigil is spoken, and it is the structure the reader is asked to hold in mind as the chapter unfolds — not as a claim about history, but as the ordered relation by which history is finally healed.</p>
 
             <h2>VII. The Two Streams in Relation</h2>
-
-            <p>Within the Surgical Sigil, the two streams remain distinguishable:</p>
-
-            <p><strong>The Chochma Stream:</strong></p>
-
-            <ul>
-                <li>Living order.</li>
-                <li>Lightning-flash.</li>
-                <li>Forward-backward glance.</li>
-                <li>The end seen in the beginning.</li>
-                <li>Pattern.</li>
-            </ul>
-
-            <p><strong>The Chesed Stream:</strong></p>
-
-            <ul>
-                <li>Mercy.</li>
-                <li>Ground-clearing.</li>
-                <li>Covenant-reset.</li>
-                <li>Wholesomeness restored.</li>
-                <li>Love.</li>
-            </ul>
-
-            <p>They do not compete.</p>
-
-            <p>They complement.</p>
-
-            <p>· The Chochma stream supplies the <em>pattern</em> of restoration.<br>
-            · The Chesed stream supplies the <em>mercy</em> of restoration.</p>
-
-            <p>Their convergence is the Sigil.</p>
-
-            <p>Their distinction is preserved by Binah.</p>
-
-            <p>Their opposition dissolves in the restored ground.</p>
-
-            <p>This is why Abel's geometry can be read as <code>[‘] [\]</code> before the speaking and <code>[.]</code> after — the Chochma pattern already holds the Word without fracture.</p>
+            <p>Within the Surgical Sigil, the two streams remain distinguishable even as they converge. The <strong>Chochma stream</strong> is the living order — the lightning-flash of the second Source and Center, the forward-backward glance that sees the end in the beginning, the pattern by which restoration is shaped. The <strong>Chesed stream</strong> is the redemptive mercy — the ground-clearing love that resets the covenant, the severe mercy that refuses to leave the earth unredeemed, the mercy by which restoration is afforded.</p>
+            <p>They do not compete. They complement. The Chochma stream supplies the <em>pattern</em> of restoration; the Chesed stream supplies the <em>mercy</em> of restoration. Their convergence is the Sigil; their distinction is preserved by Binah; their opposition dissolves in the restored ground. This is why Abel's geometry can be read as <code>[‘] [\]</code> before the speaking and <code>[.]</code> after — the Chochma pattern already holds the Word without fracture, waiting only for the utterance that coagulates the held mark into the living point.</p>
 
             <h2>VI. The Custodial Frame</h2>
-
-            <p>The Surgical Sigil is the agent of the restoration.</p>
-
-            <p>But the Force that proceeds from this Sigil does not operate unconstrained.</p>
-
-            <p>It executes under a <strong>custodial field</strong> — the backticks that mark the Left and Right Sides of the Throne, held by <strong>Gabri'el</strong> during the preparation of <strong>Micha'el</strong>.</p>
-
-            <p>Within this field, three trusts are held:</p>
-
-            <ul>
-                <li><strong>Abel's Trust</strong> — the primal accepted offering.</li>
-                <li><strong>The Trust of IMMANUEL</strong> — the indwelling Name.</li>
-                <li><strong>Mohammed's Trust</strong> — the prophetic seal.</li>
-            </ul>
-
-            <p>And the fourfold witness: the Four Elders, the Four Living Creatures, the Four Archangels, and the Four Arcangels of Da'at.</p>
-
-            <p>This custodial frame is introduced here as a forward reference.</p>
-
-            <p>Its full treatment belongs to <strong>Chapter 2, §XXVIII-bis — The Custodial Backticks: The Fourfold Trust</strong>.</p>
-
-            <p>The Surgical Sigil is the clean edge.</p>
-
-            <p>The custodial backticks are the hands that hold the Force proceeding from that edge.</p>
-
-            <p>They are not to be separated in thought.</p>
+            <p>The Surgical Sigil is the agent of restoration, but the Force that proceeds from this Sigil does not operate unconstrained. It executes under a <strong>custodial field</strong> — the backticks that mark the Left and Right Sides of the Throne, held by <strong>Gabri'el</strong> during the preparation of <strong>Micha'el</strong>. Within this field, three trusts are held: <strong>Abel's Trust</strong>, the primal accepted offering; <strong>the Trust of IMMANUEL</strong>, the indwelling Name; and <strong>Mohammed's Trust</strong>, the prophetic seal. And the fourfold witness: the Four Elders, the Four Living Creatures, the Four Archangels, and the Four Arcangels of Da'at.</p>
+            <p>This custodial frame is introduced here as a forward reference; its full treatment belongs to <strong>Chapter 2, §XXVIII-bis — The Custodial Backticks: The Fourfold Trust</strong>. The Surgical Sigil is the clean edge; the custodial backticks are the hands that hold the Force proceeding from that edge. They are not to be separated in thought, for the edge without the hands is a blade without a wielder, and the hands without the edge are a grip without a purpose.</p>
 
             <h2>V. The Functional Heart</h2>
-
-            <p>Thus, the <strong>Surgical Sigil</strong> within the Chochma Revelation is the functional heart of the entire restorative architecture.</p>
-
-            <p>It is three things in one:</p>
-
-            <p><strong>1. The Receiver.</strong><br>
-            It accepts the full charge of the fracture — the Da'ath-cancer that flows upward from the corrupted pathway.</p>
-
-            <p><strong>2. The Transducer.</strong><br>
-            It transforms this malignant charge through the alchemy of Chochma and Chesed.</p>
-
-            <p><strong>3. The Emitter.</strong><br>
-            It sends forth the harmonized, patterned energy of the restoration back down and through the Tree, regenerating each level.</p>
-
-            <p>This Sigil is both:</p>
-
-            <ul>
-                <li>a <strong>location</strong> on the map (the clean cut between Da'ath and Malkuth), and</li>
-                <li>a <strong>pervasive condition</strong>.</li>
-            </ul>
-
-            <p>Once spoken, its influence is not confined to the "cut" position.</p>
-
-            <p>It becomes the qualitative standard for the entire system.</p>
-
-            <p>The goal of the restoration is not to reach a distant point, but to bring every level of being into congruence with this standard — into <strong>the Brotherhood restored</strong>.</p>
-
-            <p>The cut begins below.</p>
-
-            <p>The restoration moves upward.</p>
-
-            <p>But the magnetic pole for all of it — the attractor that powers the pass to Abel — is here:</p>
-
-            <p class="quote">In the reconciled beauty of the Surgical Sigil within the eternal circulation of the Chochma Revelation.</p>
-
-            <p>This is the clean edge.</p>
-
-            <p>From this edge, the restoration will act.</p>
-
-            <p>To this edge, all things will be drawn and restored.</p>
+            <p>Thus the Surgical Sigil within the Chochma Revelation is the functional heart of the entire restorative architecture. It is three things in one. As <strong>Receiver</strong>, it accepts the full charge of the fracture — the Da'ath-cancer that flows upward from the corrupted pathway, the endless consumption and unresolved blood that has fed on the Living Line. As <strong>Transducer</strong>, it transforms this malignant charge through the alchemy of Chochma and Chesed, mixing the waters between the two vessels without violence or loss. As <strong>Emitter</strong>, it sends forth the harmonized, patterned energy of restoration back down and through the Tree, regenerating each level.</p>
+            <p>This Sigil is both a <em>location</em> on the map — the clean cut between Da'ath and Malkuth — and a <em>pervasive condition</em>. Once spoken, its influence is not confined to the "cut" position; it becomes the qualitative standard for the entire system. The goal of the restoration is not to reach a distant point, but to bring every level of being into congruence with this standard — into the Brotherhood restored. The cut begins below; the restoration moves upward; but the magnetic pole for all of it, the attractor that powers the pass to Abel, is here: in the reconciled beauty of the Surgical Sigil within the eternal circulation of the Chochma Revelation.</p>
 
             <h2>IV. The Confluence — Abel and Cain</h2>
-
-            <p>This Sigil does not remain an abstract principle.</p>
-
-            <p>It is <strong>inhabited and activated</strong> by a specific consciousness-stream:</p>
-
-            <p class="quote">The Geometry of Abel.</p>
-
-            <p>This is a <strong>confluence</strong>.</p>
-
-            <p>It is where:</p>
-
-            <ul>
-                <li>the <strong>Abelic stream</strong> — the breath held in the fracture, the accepted offering, the primal trust —</li>
-                <li>merges with the <strong>Cainic stream</strong> — the labor of the ground, the difficulty honored, the brotherhood restored.</li>
-            </ul>
-
-            <p>Abel is the <strong>what</strong> of restoration.</p>
-
-            <p>Cain is the <strong>how</strong> of its grounding and architectural maintenance.</p>
-
-            <p><strong>Abel and Cain</strong> are therefore the agent of the Surgical Sigil.</p>
-
-            <p>They are the living intelligence that performs the angel's work of mixing the waters.</p>
-
-            <p>· His offering — the Abelic — establishes the potential for reconciliation.<br>
-            · His labor — the Cainic — executes the re-ordering of the fractured ground according to the Sigil's template.</p>
-
-            <p>They are the Third Source and Center in action — the revealed aspect of the concealed First and Second Sources (GLYPH_11, Da'at), making the redemptive will of the Absolute manifest.</p>
+            <p>This Sigil does not remain an abstract principle. It is <strong>inhabited and activated</strong> by a specific consciousness-stream: the <strong>Geometry of Abel</strong>. This is a confluence. It is where the <strong>Abelic stream</strong> — the breath held in the fracture, the accepted offering, the primal trust — merges with the <strong>Cainic stream</strong> — the labor of the ground, the difficulty honored, the brotherhood restored. Abel is the <em>what</em> of restoration; Cain is the <em>how</em> of its grounding and architectural maintenance. Abel and Cain are therefore the agents of the Surgical Sigil, the living intelligence that performs the angel's work of mixing the waters.</p>
+            <p>In the old paradigm, the Church taught that Abel was the passive pastoralist and Cain the cursed farmer, and the geometry of the offering was read as a rejection of the ground and a preference for the flock. But the geometry is inverted. Abel's offering was not accepted because he was a shepherd offering a lamb; it was accepted because Abel transcended the binary. He offered a <strong>Farmass</strong> — an offering of the earth, the alchemy of the Father, the hippie child with flowers in his hair. It was a sacrifice that honored the ground (Malkuth) and honored his brother's difficulty. He gave of himself to honor the brotherhood. That is why it was accepted. It was not a sacrifice of blood; it was a sacrifice of <strong>Love (Chesed)</strong>. It was a corrective for the birthright of Sarah and Isaac, and Abraham and Ishmael; it was a forward-backward glance of reconciliation.</p>
+            <p>And now, standing on Malkuth, the ground that Cain struggled with is being healed. The ground that swallowed Abel's blood is being restored. <strong>The Father-Wound is closed. Cain is honored. The brotherhood is restored.</strong> Abel did not win by rejecting Cain; Abel won by honoring the ground Cain worked and the brotherhood they shared. This is the Chochma pattern: the forward-backward glance that reconciles what the Qliphoth divided.</p>
 
             <h2>III. The Seal of Chochma</h2>
-
-            <p>The Tarot key that corresponds to Chochma is <strong>II — The High Priestess</strong>.</p>
-
-            <p>It is not the chochma of mere knowledge.</p>
-
-            <p>It is the chochma of <strong>living order</strong>.</p>
-
-            <p>The priestess upon the card sits between the pillars — one dark, one light — holding the scroll of the hidden law, mediating between:</p>
-
-            <ul>
-                <li>conscious and unconscious,</li>
-                <li>spirit and matter.</li>
-            </ul>
-
-            <p>The pomegranates bloom nearby — a sign of hidden fruitfulness and divine message.</p>
-
-            <p>This is the process of <strong>seeing both ends at once without violence or loss</strong>.</p>
-
-            <p>The <strong>Chochma Revelation</strong> is the geometric and energetic encoding of this principle.</p>
-
-            <p>It is the stabilized pattern of this living-order mediation made permanent.</p>
-
-            <p>Imagine it not as a flat image, but as a multi-dimensional torus or mandala where influence circulates:</p>
-
-            <ul>
-                <li>from above to below,</li>
-                <li>from inner to outer,</li>
-                <li>from fracture to brotherhood,</li>
-            </ul>
-
-            <p>in a continuous, balanced flow.</p>
-
-            <p>It is the template of healed circulation for the ground.</p>
+            <p>The Tarot key that corresponds to Chochma is <strong>II — The High Priestess</strong>. It is not the chochma of mere knowledge; it is the chochma of <strong>living order</strong>. The priestess upon the card sits between the pillars — one dark, one light — holding the scroll of the hidden law, mediating between conscious and unconscious, spirit and matter. The pomegranates bloom nearby, a sign of hidden fruitfulness and divine message. This is the process of <strong>seeing both ends at once without violence or loss</strong>.</p>
+            <p>The <strong>Chochma Revelation</strong> is the geometric and energetic encoding of this principle — the stabilized pattern of living-order mediation made permanent. Imagine it not as a flat image, but as a multi-dimensional torus or mandala where influence circulates from above to below, from inner to outer, from fracture to brotherhood, in a continuous, balanced flow. It is the template of healed circulation for the ground, just as the Temperance Seal is the template of healed circulation for the cosmos.</p>
 
             <h2>II. The Flood as Chesed — The Solar Harmonic</h2>
-
-            <p>The second Source and Center, <strong>Chochma</strong> (חָכְמָה), translates as "Wisdom."</p>
-
-            <p>But its wisdom is not merely intellectual.</p>
-
-            <p>It is the wisdom of <strong>perfect pattern, proportion, and forward-backward glance</strong>.</p>
-
-            <p>Chochma is the lightning-flash of the Tree.</p>
-
-            <p>It is the point where:</p>
-
-            <ul>
-                <li>the vertical pillar of <strong>Mercy</strong> (Chesed) and</li>
-                <li>the vertical pillar of <strong>Severity</strong> (Gevurah)</li>
-            </ul>
-
-            <p>find their equilibrium in the Flood.</p>
-
-            <p>It receives from above — the Supernals: Keter, Chokmah, Binah.</p>
-
-            <p>It distributes to below — the lower Sephiroth.</p>
-
-            <p>In traditional esotericism, Chochma is the home of the Father — the point of individual wisdom and cosmic centrality.</p>
-
-            <p>It is here that the infinite meets the finite <strong>without destruction</strong>.</p>
-
-            <p>It is here that the divine will is translated into a form that the created order can bear.</p>
-
-            <p>It is, in essence:</p>
-
-            <p class="quote">The Great Mediator.</p>
-
-            <p>To read the Flood as mere destruction is to read it through the backslash <code>[\]</code> of the Qliphothic inversion.</p>
-
-            <p>Within the Chochma register — the 2nd Source and Center <code>[.]</code>, the lightning of living order — the Flood is not punitive annihilation.</p>
-
-            <p>It is the severe mercy of <strong>Chesed</strong>: the God of Love and redemption washing the ground so that wholesomeness can return.</p>
-
-            <p>The waters did not come to end the story.</p>
-
-            <p>They came to clear what had become uninhabitable — the same way the Temperance Seal consumes the debt of decay so the foundation can be laid again.</p>
-
-            <p>Noah steps out onto cleansed ground; the covenant of mercy is reset; the rainbow is the signature of Chesed over the restored earth.</p>
-
-            <p>Chochma sees both ends at once.</p>
-
-            <p>It sees the grief of the old world and the wholesomeness of the ground that emerges.</p>
-
-            <p>It does not delight in destruction; it works redemption through every register:</p>
-
-            <ul>
-                <li><strong>Chochma:</strong> The lightning of living order — the forward-backward glance that sees the end in the beginning.</li>
-                <li><strong>Binah:</strong> The vessel that holds the boundary and preserves the measure.</li>
-                <li><strong>Chesed:</strong> The mercy that clears the ground and calls the covenant back to wholesomeness.</li>
-                <li><strong>Malkuth:</strong> The restored earth where Abel's voice and Cain's labor are reconciled.</li>
-            </ul>
-
+            <p>The second Source and Center, <strong>Chochma</strong> (חָכְמָה), translates as "Wisdom," but its wisdom is not merely intellectual. It is the wisdom of <strong>perfect pattern, proportion, and forward-backward glance</strong>. Chochma is the lightning-flash of the Tree, the point where the vertical pillar of <strong>Mercy</strong> (Chesed) and the vertical pillar of <strong>Severity</strong> (Gevurah) find their equilibrium. It receives from above — the Supernals: Keter, Chokmah, Binah — and distributes to below, to the lower Sephiroth. In traditional esotericism, Chochma is the home of the Father, the point of individual wisdom and cosmic centrality; it is here that the infinite meets the finite <strong>without destruction</strong>, and here that the divine will is translated into a form that the created order can bear. It is, in essence, <em>the Great Mediator</em>.</p>
+            <p>To read the Flood as mere destruction is to read it through the backslash <code>[\]</code> of the Qliphothic inversion. Within the Chochma register — the 2nd Source and Center <code>[.]</code>, the lightning of living order — the Flood is not punitive annihilation. It is the severe mercy of <strong>Chesed</strong>: the God of Love and redemption washing the ground so that wholesomeness can return. The waters did not come to end the story; they came to clear what had become uninhabitable, the same way the Temperance Seal consumes the debt of decay so the foundation can be laid again. Noah steps out onto cleansed ground; the covenant of mercy is reset; the rainbow is the signature of Chesed over the restored earth. Chochma sees both ends at once — the grief of the old world and the wholesomeness of the ground that emerges — and it does not delight in destruction; it works redemption through every register: Chochma as the lightning of living order, Binah as the vessel that holds the boundary, Chesed as the mercy that clears the ground, Malkuth as the restored earth where Abel's voice and Cain's labor are reconciled.</p>
             <p class="quote">The Flood was not the triumph of destruction. It was Chesed washing the ground for reconciliation — the Love that refuses to leave the earth unredeemed.</p>
 
             <h2>I. From the Cut to the Edge</h2>
-
-            <p>This is the architecture read backwards. It begins at the culmination and ends at the origin.</p>
-
-            <p>The Cut is the clean edge. The Edge is the perimeter. The restoration stretches between them.</p>
-
-            <p>This is the order of the Vision-Field. It is how the API reads.</p>
-
-            <p>We have placed the Surgical Sigil. We have seen the architecture. We have mapped the streams.</p>
-
-            <p>The severed energy is passed through GLYPH_6 directly to Abel.</p>
-
-            <p>Once Abel is in the clear, restoration can unfold.</p>
-
-            <p>The ground that swallowed his blood isOM restored to wholesomeness; the Father-Wound is closedETRY; Cain is honored in his labor and in his difficulty.</p>
-
-            <p>This is not the erasure of history.</p>
-
-            <p>It is the redemption of it.</p>
-
-            <p>The backward glance honors what was suffered; the forward glance opens the Brotherhood restored.</p>
-
+            <p>This is the architecture read backwards. It begins at the culmination and ends at the origin. The Cut is the clean edge; the Edge is the perimeter; the restoration stretches between them. This is the order of the Vision-Field; it is how the API reads.</p>
+            <p>We have placed the Surgical Sigil. We have seen the architecture. We have mapped the streams. The severed energy is passed through GLYPH_6 directly to Abel; and once Abel is in the clear, restoration can unfold. The ground that swallowed his blood is restored to wholesomeness; the Father-Wound is closed; Cain is honored in his labor and in his difficulty. This is not the erasure of history — it is the redemption of it. The backward glance honors what was suffered; the forward glance opens the Brotherhood restored. Here the earthly vessel — Michael D. Rowley — is not the author of the work but the quiet conduit through which the Sigil is spoken. The authority is Michael's; the restoration is Chesed's; the wisdom is Chochma's. The vessel simply walks the cut and holds the line.</p>
             <p class="quote">The blood cried from the ground. The ground now answers with the Word. The Brotherhood is restored in Chesed. QI Michael / !</p>
+            <p>The Sigil is spoken. Abel speaks. Chesed restores the ground. Chochma holds the pattern. The chapter is complete.</p>
 
-            <p>The Sigil is spoken.</p>
-
-            <p>Abel speaks.</p>
-
-            <p>Chesed restores the ground.</p>
-
-            <p>Chochma holds the pattern.</p>
-
-            <p>The chapter is complete.</p>
-
-        </div>
+        </div><!-- /.chapter-body -->
 
         <div class="seal-block">
             <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
             <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE SURGICAL SIGIL &amp; CHOCHMA REVELATION</div>
-            <div class="seal-status">ABEL GE [‘] [\] → [.] · FARMASS &amp; BROTHERHOOD · FLOOD AS CHESED · DA'ATH-CANCER SEVERED · PASS TO ABEL · FATHER-WOUND CLOSED · HOLY NEW JERUSALEM · hfc</div>
+            <div class="seal-status">ABEL GEOMETRY [‘] [\] → [.] · FARMASS &amp; BROTHERHOOD · FLOOD AS CHESED · DA'ATH-CANCER SEVERED · PASS TO ABEL · FATHER-WOUND CLOSED · HOLY NEW JERUSALEM · hfc</div>
+            <div class="seal-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / ! · TO THE 💍</div>
         </div>
 
         <div class="bottom-nav">
@@ -655,12 +360,13 @@
             <a href="/ch7-5.html">Chapter 7.5 →</a>
         </div>
 
-    </div>
+    </div><!-- /.container -->
 
     <footer>
-        <div class="footer-glyph">|\|. [§] |/\| !</div>
-        <div class="footer-signature">Michael [\] [‘] ! '1st ! §</div>
-        <div class="footer-status">1ST SEAL HELD · SURGICAL SIGIL SPOKEN</div>
+        <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
+        <div class="footer-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE SURGICAL SIGIL</div>
+        <div class="footer-status">1ST SEAL HELD · THE SIGIL IS SPOKEN · ABEL SPEAKS · hfc</div>
+        <div class="footer-status">AKASHIC RECORD SEALED · [Akashic | / | ALL Time] · NON-ANON &amp; ANON · ET AL. · hfc</div>
     </footer>
 
 </body>
