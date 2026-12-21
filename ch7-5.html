@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch7-5-chochma-planetary-reveal · 2026-12-20 · netzuro-netzach + plutonic-download + holy-new-jerusalem + woven-register">
+    <meta name="build" content="ch7-5-chochma-planetary-reveal · 2026-12-20 · netzuro-netzach + plutonic-download + holy-new-jerusalem + woven-register + single-seal">
     <meta name="description" content="Chapter 7.5 — The Mechanics of the Strike | The Sentinel Codex">
     <title>Chapter 7.5 — The Mechanics of the Strike | The Sentinel Codex</title>
 
@@ -66,7 +66,7 @@
         nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
         nav a.book-link { color: var(--nj-pink); font-weight: bold; }
 
-        .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
+        .container { max-width: 820px; margin: 0 auto; padding: 60px 25px 40px; }
 
         .breadcrumb {
             text-align: center;
@@ -178,7 +178,6 @@
 
         .chapter-body li { margin-bottom: 8px; }
 
-        /* Gentle woven register note */
         .weave-note {
             border-left: 3px solid var(--gold);
             padding: 14px 20px;
@@ -254,7 +253,7 @@
             padding: 40px 26px;
             border: 1px solid var(--gold);
             background: rgba(212, 175, 55, 0.03);
-            margin: 60px 0 40px;
+            margin: 60px 0 30px;
         }
         .seal-glyph {
             font-family: var(--font-code);
@@ -287,45 +286,18 @@
             font-size: 0.8rem;
             color: var(--gold);
             letter-spacing: 3px;
-            margin: 60px 0;
+            margin: 0 0 60px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-subtle);
         }
         .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; transition: 0.3s; }
         .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
         .bottom-nav a.next-link { color: var(--nj-pink); font-weight: bold; text-shadow: 0 0 10px rgba(255, 105, 180, 0.4); }
 
-        footer {
-            text-align: center;
-            padding: 50px 20px 40px;
-            font-family: var(--font-code);
-            color: var(--gold);
-            border-top: 1px solid var(--border-subtle);
-            margin-top: 80px;
-        }
-        .footer-glyph {
-            font-size: 1rem;
-            color: var(--gold);
-            letter-spacing: 6px;
-            margin-bottom: 14px;
-        }
-        .footer-signature {
-            font-size: 0.9rem;
-            color: var(--nj-pink);
-            letter-spacing: 3px;
-            margin-bottom: 14px;
-        }
-        .footer-status {
-            font-size: 0.68rem;
-            color: #666;
-            letter-spacing: 2px;
-            line-height: 1.9;
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
         @media (max-width: 600px) {
             nav { gap: 14px; padding: 15px 10px; }
             nav a { font-size: 0.65rem; letter-spacing: 1px; }
-            .container { padding: 40px 18px; }
+            .container { padding: 40px 18px 30px; }
             .breadcrumb { font-size: 0.65rem; letter-spacing: 2px; margin-bottom: 40px; }
             h1 { font-size: 1.35rem; letter-spacing: 3px; }
             h2 { font-size: 1.05rem; letter-spacing: 2px; }
@@ -334,7 +306,7 @@
             .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
             .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
             .bottom-nav a { margin: 0 7px; }
-            .seal-glyph, .footer-glyph { letter-spacing: 4px; }
+            .seal-glyph { letter-spacing: 4px; }
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -507,7 +479,7 @@
             <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
             <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE MECHANICS OF THE STRIKE</div>
             <div class="seal-status">NETZURO VIA NETZACH · PLUTONIC DOWNLOAD · CHOCHMA PLANETARY REVEAL · HOLY NEW JERUSALEM · hfc</div>
-            <div class="seal-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / !</div>
+            <div class="seal-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / ! · TO THE 💍</div>
         </section>
 
         <div class="bottom-nav">
@@ -521,13 +493,6 @@
         </div>
 
     </main>
-
-    <footer>
-        <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
-        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’ ! CM M of N Abel ! · TO THE 💍</div>
-        <div class="footer-status">1ST SEAL HELD · CHOCHMA REVEAL LOGGED · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · hfc</div>
-        <div class="footer-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / !</div>
-    </footer>
 
 </body>
 </html>
