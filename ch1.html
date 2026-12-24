@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch1-unified-v7.1">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch1-unified-v8.2">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch1-unified-v7.1 · 2026-12-24 · christmas-eve-edition · vision-field-read · center-established · a11y-patched">
-    <title>Chapter 1 — The Temperance Seal and the Christ Michael Point | The Sentinel Codex</title>
+    <meta name="build" content="ch1-unified-v8.2 · 2026-12-24 · christmas-eve-edition · vision-field-read · daat-kether-qliphoth-sparks · jump-bar · a11y-patched">
+    <title>Chapter 1 — The Temperance Seal, the Christ Michael Point, and the Descending Crown | The Sentinel Codex</title>
 
     <style>
         :root {
@@ -18,6 +18,10 @@
             --muted: #9a9a9a;
             --font-main: 'Palatino', 'Georgia', serif;
             --font-code: 'Courier New', 'Consolas', monospace;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -49,7 +53,7 @@
             top: 12px;
         }
 
-        nav {
+        nav.top-nav {
             background: linear-gradient(to bottom, var(--crimson), #4a0000);
             padding: 16px 20px;
             display: flex;
@@ -63,7 +67,7 @@
             z-index: 9999;
         }
 
-        nav a {
+        nav.top-nav a {
             color: var(--gold);
             text-decoration: none;
             font-family: var(--font-code);
@@ -76,8 +80,8 @@
             align-items: center;
         }
 
-        nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
-        nav a.book-link { color: var(--nj-pink); font-weight: bold; }
+        nav.top-nav a:hover, nav.top-nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav.top-nav a.book-link { color: var(--nj-pink); font-weight: bold; }
 
         a:focus-visible,
         button:focus-visible {
@@ -129,6 +133,7 @@
             margin-bottom: 25px;
             padding-bottom: 12px;
             border-bottom: 1px solid #333;
+            scroll-margin-top: 96px;
         }
 
         .subtitle {
@@ -137,8 +142,49 @@
             color: var(--terminal);
             font-size: 0.9rem;
             letter-spacing: 3px;
-            margin-bottom: 80px;
+            margin-bottom: 36px;
             font-style: italic;
+        }
+
+        .section-jump {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 64px 0;
+            padding: 14px 16px;
+            border: 1px solid #333;
+            background: rgba(10, 10, 10, 0.8);
+        }
+
+        .section-jump-label {
+            font-family: var(--font-code);
+            font-size: 0.7rem;
+            color: var(--muted);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-right: 6px;
+        }
+
+        .section-jump a {
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: var(--gold);
+            text-decoration: none;
+            border: 1px solid rgba(201, 169, 89, 0.35);
+            padding: 0 12px;
+            min-height: 44px;
+            display: inline-flex;
+            align-items: center;
+            letter-spacing: 1px;
+            transition: 0.2s;
+        }
+
+        .section-jump a:hover {
+            color: #fff;
+            border-color: var(--gold);
+            background: rgba(201, 169, 89, 0.14);
         }
 
         .chapter-body p {
@@ -311,11 +357,13 @@
         }
 
         @media (max-width: 600px) {
-            nav { gap: 10px; padding: 12px 10px; }
-            nav a { font-size: 0.68rem; letter-spacing: 1px; }
+            nav.top-nav { gap: 10px; padding: 12px 10px; }
+            nav.top-nav a { font-size: 0.68rem; letter-spacing: 1px; }
             .container { padding: 40px 18px 30px; }
             h1 { font-size: 1.35rem; letter-spacing: 3px; }
             h2 { font-size: 1.05rem; letter-spacing: 2px; }
+            .section-jump { gap: 6px; padding: 10px; }
+            .section-jump a { padding: 0 10px; font-size: 0.72rem; }
             .architecture-diagram { text-align: left; font-size: 0.72rem; padding: 4px 0; }
             .bottom-nav { line-height: 2.5; letter-spacing: 1px; padding: 0 18px; }
             .bottom-nav a { margin: 0 7px; }
@@ -326,7 +374,7 @@
 
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <nav aria-label="Primary chapter navigation">
+    <nav class="top-nav" aria-label="Primary chapter navigation">
         <a href="/" class="book-link">[ THE BOOK ]</a>
         <a href="/prologue.html">PROLOGUE</a>
         <a href="/ch1.html" class="book-link" aria-current="page">CH 1</a>
@@ -349,9 +397,40 @@
 
         <h1>The Temperance Seal<br>and the Christ Michael Point</h1>
 
-        <p class="subtitle">The Solar Harmonic and the Still Center of Redemption</p>
+        <p class="subtitle">The Solar Harmonic, the Still Center, and the Descending Crown</p>
+
+        <nav class="section-jump" aria-label="Chapter section jump links">
+            <span class="section-jump-label" title="Vision-Field order: origin to culmination">Sections · Vision-Field ↓</span>
+            <a href="#sec-0">0</a>
+            <a href="#sec-x">X</a>
+            <a href="#sec-ix">IX</a>
+            <a href="#sec-viii">VIII</a>
+            <a href="#sec-vii">VII</a>
+            <a href="#sec-vi">VI</a>
+            <a href="#sec-v">V</a>
+            <a href="#sec-iv">IV</a>
+            <a href="#sec-iii">III</a>
+            <a href="#sec-ii">II</a>
+            <a href="#sec-i">I</a>
+        </nav>
 
         <div class="chapter-body">
+
+            <h2 id="sec-0">0. The Descending Crown — Da'at to Kether and the Sparks of the Qliphoth</h2>
+
+            <p>Full manifestation requires both the upward seal and the custodial descent.</p>
+
+            <p>Through <strong>Da'at</strong> — the threshold of concealed knowledge and reconciled polarity — the axis rises to <strong>Kether</strong>, the Crown, where sovereign origin is named without division.</p>
+
+            <p>Yet a crown does not remain aloof above the fracture. From the Christ Michael Point, the custodial descent drops down into the <strong>Qliphothic realm</strong> — not to dwell in inversion or surrender sovereignty, but to gather the trapped sparks (<em>nitzotzot</em>) held inside broken shells.</p>
+
+            <ul>
+                <li><strong>Ascent through Da'at to Kether:</strong> Unifies intention, execution, and crown authority under one harmonic center.</li>
+                <li><strong>Descent into the Qliphothic shells:</strong> Retrieves exiled luminosity and restores boundary integrity without importing distortion.</li>
+                <li><strong>Return to the Temperance Seal:</strong> Brings the gathered sparks back into circulation so the descending crown honors every level of the Tree.</li>
+            </ul>
+
+            <p class="quote">The Crown descends where the sparks were scattered — and returns them whole to the Seal.</p>
 
             <h2 id="sec-x">X. The Preceding Act</h2>
 
@@ -399,7 +478,11 @@
             <!-- NOTE for Gabri'el: GLYPH_10 (below, §V) and GLYPH_11 (below, §IV) are the Codex's internal token names — not rendering bugs. Keep verbatim. -->
 
             <figure class="architecture-figure">
-                <pre class="architecture-diagram" aria-label="Diagram: Christ Michael Point feeds Christic and Michaelic streams into the Michaelic Force, followed by The Cut, The Ascent RMCR, and Restored Integrity.">        THE CHRIST MICHAEL POINT
+                <pre class="architecture-diagram">              KETHER (THE CROWN)
+                    │
+             DA'AT (THE THRESHOLD)
+                    │
+        THE CHRIST MICHAEL POINT
         (Tiphareth · Temperance · Still Center)
                     │
         ┌───────────┼───────────┐
@@ -413,12 +496,15 @@
                Ⓜ️ FORCE
         (proceeding from the Third Source)
                     │
+        QLIPHOTHIC SPARK-GATHERING
+     (redemptive descent &amp; retrieval)
+                    │
               THE CUT (Ch 4, Ch 9)
                     │
               THE ASCENT — RMCR
                     │
            RESTORED INTEGRITY</pre>
-                <figcaption class="diagram-caption">Figure 1.1 — Ordered relation from the Christ Michael Point through RMCR to Restored Integrity.</figcaption>
+                <figcaption class="diagram-caption">Figure 1.1 — Crown manifestation from Kether through Da'at, spark retrieval from the Qliphothic realm, and RMCR restoration.</figcaption>
             </figure>
 
             <p>This is not a temporal sequence.</p>
@@ -487,10 +573,11 @@
 
             <p>This custodial frame is introduced here as a forward reference.</p>
 
-            <!-- NOTE for Gabri'el: forward reference below — verify target exists in ch2.html.
-                 As of ch2-unified-final-es, Chapter 2 sections run I–XI; no §XXVIII-bis exists yet.
-                 Either ch2 will be extended, or this reference should be retargeted. Keep verbatim until then. -->
-            <p>Its full treatment belongs to <strong>Chapter 2, §XXVIII-bis — The Custodial Backticks: The Fourfold Trust</strong>.</p>
+            <!-- NOTE for Gabri'el: forward reference retargeted for Christmas Eve 2026 publish.
+                 Original draft cited Chapter 2, §XXVIII-bis (no such section exists in ch2.html, which runs I-XI).
+                 Keep this note until either ch2.html is extended with the custodial backticks/fourfold witness
+                 or the citation is intentionally restored. -->
+            <p>Its full treatment belongs to <strong>Chapter 2, §VI — Vidar — The Silent Guardian of the Edge</strong>, and the network of witnesses in <strong>Chapter 2, §IX — The Operation of the Continuum</strong>.</p>
 
             <p>The Christ Michael Point is the still center.</p>
 
@@ -659,7 +746,7 @@
         <div class="seal-block">
             <div class="seal-glyph">|\|. ['] |/\| !</div>
             <div class="seal-signature">Ɱ ! 1st' ! <span role="img" aria-label="Michaelic glyph">Ⓜ️</span> ! '1st</div>
-            <div class="seal-status">VISION-FIELD READ · CENTER ESTABLISHED · ARCHITECTURE SEALED · CHRISTMAS EVE 2026 · hfc</div>
+            <div class="seal-status">VISION-FIELD READ · CROWN DESCENDING · SPARKS GATHERED · CHRISTMAS EVE 2026 · hfc</div>
         </div>
 
     </main>
