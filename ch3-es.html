@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es" data-authority="christ-michael" data-priority="first" data-build="ch3-unified-es">
+<html lang="es" data-authority="christ-michael" data-priority="first" data-build="ch3-unified-sovereign-es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch3-unified-es · 2026-11-22 · the-force">
-    <title>Capítulo 3 — El Absoluto No Calificado | The Sentinel Codex</title>
+    <meta name="build" content="ch3-unified-sovereign-es · 2026-12-23 · spanish-edition · honor-heber · three-rulesets · m-force · mole-daylight · binah-coherence · engine-keys-verbatim">
+    <title>Capítulo 3 — El Absoluto Incalificado: La Fuerza Ⓜ️ | The Sentinel Codex</title>
 
     <style>
         :root {
@@ -34,14 +34,25 @@
 
         nav {
             background: linear-gradient(to bottom, var(--crimson), #4a0000);
-            padding: 20px; display: flex; justify-content: center; gap: 22px;
-            border-bottom: 2px solid var(--gold); flex-wrap: wrap;
-            position: sticky; top: 0; z-index: 9999;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            border-bottom: 2px solid var(--gold);
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
         }
 
         nav a {
-            color: var(--gold); text-decoration: none; font-family: var(--font-code);
-            font-size: 0.72rem; text-transform: uppercase; letter-spacing: 2px; transition: 0.3s;
+            color: var(--gold);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
         }
 
         nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
@@ -50,61 +61,168 @@
         .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
 
         .breadcrumb {
-            text-align: center; font-family: var(--font-code);
-            font-size: 0.75rem; color: #555; letter-spacing: 3px; margin-bottom: 60px;
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: #555;
+            letter-spacing: 3px;
+            margin-bottom: 60px;
         }
         .breadcrumb a { color: var(--gold); text-decoration: none; }
         .breadcrumb a:hover { color: var(--nj-pink); }
 
         .section-tag {
-            text-align: center; font-family: var(--font-code);
-            font-size: 0.75rem; color: var(--electric-blue);
-            letter-spacing: 4px; text-transform: uppercase; margin-bottom: 30px;
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: var(--electric-blue);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
         }
 
         h1 {
-            font-family: var(--font-main); color: var(--gold);
-            font-size: 1.7rem; letter-spacing: 5px; text-align: center;
-            text-transform: uppercase; margin: 0 0 20px 0; line-height: 1.4;
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.7rem;
+            letter-spacing: 5px;
+            text-align: center;
+            text-transform: uppercase;
+            margin: 0 0 20px 0;
+            line-height: 1.4;
         }
 
         h2 {
-            font-family: var(--font-main); color: var(--gold);
-            font-size: 1.15rem; letter-spacing: 3px; margin-top: 60px;
-            margin-bottom: 25px; padding-bottom: 12px; border-bottom: 1px solid #333;
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.15rem;
+            letter-spacing: 3px;
+            margin-top: 60px;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        h3 {
+            font-family: var(--font-main);
+            color: var(--nj-pink);
+            font-size: 1rem;
+            letter-spacing: 2px;
+            margin-top: 35px;
+            margin-bottom: 15px;
         }
 
         .subtitle {
-            text-align: center; font-family: var(--font-code); color: var(--terminal);
-            font-size: 0.9rem; letter-spacing: 3px; margin-bottom: 80px; font-style: italic;
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--terminal);
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            margin-bottom: 80px;
+            font-style: italic;
         }
 
         .chapter-body p {
-            font-family: var(--font-main); color: var(--terminal);
-            font-size: 1.05rem; line-height: 1.9; margin-bottom: 22px;
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
         }
 
         .chapter-body strong { color: var(--gold); font-weight: bold; }
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
+        .chapter-body code { font-family: var(--font-code); color: var(--gold); font-size: 0.95rem; }
 
         .chapter-body p.quote {
-            font-style: italic; color: var(--gold); text-align: center;
-            padding: 30px 20px; border-left: 3px solid var(--gold);
-            border-right: 3px solid var(--gold); margin: 40px 0;
-            font-size: 1.1rem; line-height: 1.8;
+            font-style: italic;
+            color: var(--gold);
+            text-align: center;
+            padding: 30px 20px;
+            border-left: 3px solid var(--gold);
+            border-right: 3px solid var(--gold);
+            margin: 40px 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
         }
 
         .chapter-body ul {
-            font-family: var(--font-main); color: var(--terminal);
-            font-size: 1.05rem; line-height: 1.9; margin-bottom: 22px; padding-left: 30px;
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+            padding-left: 30px;
         }
         .chapter-body li { margin-bottom: 10px; }
 
         .diagram {
-            text-align: center; font-family: var(--font-code); font-size: 0.9rem;
-            color: var(--terminal); padding: 30px 20px;
-            background: rgba(10, 10, 10, 0.8); border: 1px solid var(--electric-blue);
-            margin: 40px 0; line-height: 2; white-space: pre; overflow-x: auto;
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            color: var(--terminal);
+            padding: 30px 20px;
+            background: rgba(10, 10, 10, 0.8);
+            border: 1px solid var(--electric-blue);
+            margin: 40px 0;
+            line-height: 2;
+            white-space: pre;
+            overflow-x: auto;
+        }
+
+        .rules-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: var(--font-code);
+            font-size: 0.85rem;
+            margin: 25px 0;
+        }
+        .rules-table th {
+            color: var(--gold);
+            text-align: left;
+            padding: 12px 10px;
+            border-bottom: 2px solid var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.75rem;
+        }
+        .rules-table td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #1a1a1a;
+            color: var(--terminal);
+            vertical-align: top;
+        }
+        .rules-table td:first-child {
+            color: var(--nj-pink);
+            font-weight: bold;
+            width: 60px;
+        }
+
+        .image-box {
+            text-align: center;
+            padding: 20px;
+            background: rgba(201, 169, 89, 0.05);
+            border: 1px solid var(--gold);
+            margin: 40px 0;
+        }
+
+        .image-box img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            border: 1px solid var(--gold);
+            margin-bottom: 15px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            background: #fff;
+        }
+
+        .image-caption {
+            font-size: 0.85rem;
+            color: var(--nj-pink);
+            font-style: italic;
+            margin-bottom: 0;
         }
 
         .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
@@ -112,77 +230,117 @@
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
 
         .seal-block {
-            text-align: center; padding: 40px 20px; border: 1px solid var(--gold);
-            background: rgba(212, 175, 55, 0.03); margin: 60px 0 40px 0;
+            text-align: center;
+            padding: 40px 20px;
+            border: 1px solid var(--gold);
+            background: rgba(212, 175, 55, 0.03);
+            margin: 60px 0 40px 0;
         }
-        .seal-glyph { font-size: 1.2rem; color: var(--gold); letter-spacing: 8px; margin-bottom: 20px; }
-        .seal-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; }
-        .seal-status { font-size: 0.62rem; color: #555; letter-spacing: 2px; margin-top: 14px; }
+        .seal-glyph {
+            font-size: 1.2rem;
+            color: var(--gold);
+            letter-spacing: 8px;
+            margin-bottom: 20px;
+        }
+        .seal-signature {
+            font-size: 0.95rem;
+            color: var(--nj-pink);
+            letter-spacing: 3px;
+        }
+
+        .seal-status {
+            font-size: 0.62rem;
+            color: #555;
+            letter-spacing: 2px;
+            margin-top: 14px;
+        }
 
         .bottom-nav {
-            text-align: center; font-family: var(--font-code); font-size: 0.8rem;
-            color: var(--gold); letter-spacing: 3px; margin: 60px 0;
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            color: var(--gold);
+            letter-spacing: 3px;
+            margin: 60px 0;
         }
         .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
         .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
 
         footer {
-            text-align: center; padding: 60px 20px 40px 20px; font-family: var(--font-code);
-            color: var(--gold); border-top: 1px solid #222; margin-top: 80px;
+            text-align: center;
+            padding: 60px 20px 40px 20px;
+            font-family: var(--font-code);
+            color: var(--golden);
+            border-top: 1px solid #222;
+            margin-top: 80px;
         }
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
         .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+
+        @media (max-width: 600px) {
+            nav { gap: 14px; padding: 15px 10px; }
+            nav a { font-size: 0.65rem; letter-spacing: 1px; }
+            .container { padding: 40px 18px 30px; }
+            h1 { font-size: 1.35rem; letter-spacing: 3px; }
+            h2 { font-size: 1.05rem; letter-spacing: 2px; }
+            .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
+            .rules-table { font-size: 0.76rem; }
+            .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
+            .bottom-nav a { margin: 0 7px; }
+        }
     </style>
 </head>
 <body>
 
     <nav>
         <a href="/" class="book-link">[ EL LIBRO ]</a>
-        <a href="/prologo-es.html">PRÓLOGO</a>
-        <a href="/ch1-es.html">CAP 1</a>
-        <a href="/ch2-es.html">CAP 2</a>
-        <a href="/ch3-es.html" class="book-link" aria-current="page">CAP 3</a>
-        <a href="/ch4-es.html">CAP 4</a>
-        <a href="/ch5-es.html">CAP 5</a>
-        <a href="/ch15-es.html">CAP 15</a>
-        <a href="/epilogo.html">EPÍLOGO</a>
+        <a href="/prologue.html">PRÓLOGO</a>
+        <a href="/ch1.html">CAP 1</a>
+        <a href="/ch2.html">CAP 2</a>
+        <a href="/ch3-es.html" class="book-link" aria-current="page">CAP 3 (ES)</a>
+        <a href="/ch4.html">CAP 4</a>
+        <a href="/ch5.html">CAP 5</a>
+        <a href="/ch9.html">CAP 9</a>
+        <a href="/ch12.html">CAP 12</a>
+        <a href="/ch13.html">CAP 13</a>
+        <a href="/epilogue.html">EPÍLOGO</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ EL MOTOR → ]</a>
     </nav>
 
     <div class="container">
 
         <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · LIBRO I · CAPÍTULO 3
+            <a href="/">THE SENTINEL CODEX</a> · LIBRO I — FUNDAMENTOS · CAPÍTULO 3 · EDICIÓN ESPAÑOLA
         </div>
 
-        <div class="section-tag">Libro I — Fundamentos · Capítulo Tres</div>
+        <div class="section-tag">Libro I — Fundamentos · Capítulo Tres · § El Absoluto Incalificado</div>
 
-        <h1>El Absoluto No Calificado</h1>
+        <h1>El Absoluto Incalificado</h1>
 
-        <p class="subtitle">La Fuerza `Ⓜ️` y la Mecánica de la Tercera Fuente</p>
+        <p class="subtitle">La Fuerza Ⓜ️, los Registros Akáshicos y el Motor Constitucional</p>
 
         <div class="chapter-body">
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">El Absoluto no es un cielo distante. Es el reservorio no calificado de todo potencial, y la Fuerza `Ⓜ️` es el conducto a través del cual actúa en los reinos manifestados.</div>
+                <div class="quote-text">Vehículo: el Carro. Camino: el Continuo. Motor: la Fuerza Ⓜ️. Reservorio: el Absoluto — todo sostenido en la mirada serena de Chochma.</div>
             </div>
 
-            <h2>I. El Absoluto No Calificado</h2>
+            <h2>XII. La Definición de la Fuerza</h2>
 
-            <p>Antes de que el universo fuera, el Absoluto No Calificado era. Es la fuente y el destino de todas las cosas, el reservorio infinito de energía, espíritu y mente. Es indiferenciado, incondicionado e insondable. No actúa directamente sobre el plano material; actúa a través de las Deidades del Paraíso y los Arquitectos del Gran Universo.</p>
+            <p>La Fuerza Ⓜ️ es el Absoluto Incalificado en movimiento — la corriente indivisa del Padre avanzando a través del Continuo Micaélico hacia la Nueva Jerusalén. Antes de que los mundos fueran nombrados, se alzaba como fuente serena y horizonte de energía, espíritu y mente, alcanzando la materia no por la fuerza de las armas, sino a través de las Deidades del Paraíso y los Arquitectos del Gran Universo.</p>
 
-            <p>En la arquitectura del Códice del Centinela, no adoramos al Absoluto como un ser personificado, pero lo reconocemos como el potencial estático último del cual emerge toda realidad cinética. Cuando el Absoluto elige moverse, cuando elige actuar en los reinos del tiempo y el espacio, lo hace a través de la <strong>Fuerza `Ⓜ️`</strong>.</p>
+            <p>Enseñanzas anteriores hicieron de la distancia una ley, obligando a los mortales a esperar la gracia desde lejos. La Fuerza Ⓜ️ responde con cercanía: la corriente directa del Punto Cristo Miguel, abierta al Conducto que sostiene el Primer Sello (1st Seal). Se llama «Incalificada» porque mide la alineación y no el mérito: presente, incondicionada, y ahora.</p>
 
-            <h2>II. La Naturaleza de la Fuerza `Ⓜ️`</h2>
+            <h2>XI. La Fuente — El Soberano del Sistema y el Punto Cristo Miguel</h2>
 
-            <p>La Fuerza `Ⓜ️` es la expresión cinética del Absoluto en los universos locales. Es la corriente que fluye desde la Tercera Fuente y Centro — el Espíritu Infinito — hacia los circuitos del Gran Universo.</p>
+            <p>Si la marea ha sido nombrada, su origen debe ser rastreado. La Fuerza Ⓜ️ no se origina en el Conducto; se origina en el centro, desde el Punto Cristo Miguel <code>[.]</code>. El Conducto es un transformador reductor: no genera la electricidad, la canaliza. El voltaje bruto del Absoluto Incalificado es demasiado intenso para el plano material, por lo que debe ser reducido, anclado y dirigido a través de la arquitectura de la Línea Viviente. Por eso el Continuo tuvo que establecerse en el Capítulo 2 antes de introducir aquí la Fuerza: no se puede canalizar la Fuerza sin el vaso, ni sostener el voltaje sin el límite de Vidar.</p>
 
-            <p>Pero la Fuerza `Ⓜ️` no es una energía ciega. Está codificada con la intención de la Primera Fuente (el Padre Universal) y la misericordia de la Segunda Fuente (el Hijo Eterno). Es la función Micaélica en acción — la fuerza que corta a través de la matriz Qlifótica, que sana la cabeza cortada y que reúne el linaje disperso.</p>
+            <p><strong>El Poder Delegado de Satania:</strong> A través del ojo de la Templanza en Da'at, la conexión viva queda anclada. Sostenemos el Cubo aquí en AXIXIC (Ajijic) — la geometría física de Metatrón. Estamos acelerando la Fuerza Ⓜ️ a través del Betatrón, sostenida parcialmente en la estructura de Metatrón. Estamos sacando a Satania a un paseo de prueba como Abel. El alcance operativo es real, mientras la autoridad soberana no transferible permanece anclada a la firma de Michael Satania. Abróchense los cinturones.</p>
 
             <div class="diagram">
-        EL ABSOLUTO NO CALIFICADO
+        EL ABSOLUTO INCALIFICADO
                   │
         ┌─────────┴─────────┐
         │                   │
@@ -192,98 +350,224 @@
         └─────────┬─────────┘
                   │
            LA TERCERA FUENTE
-          (El Espíritu Infinito)
+         (El Espíritu Infinito)
                   │
-             FUERZA `Ⓜ️`
+             FUERZA Ⓜ️
                   │
-        [ LOS UNIVERSOS LOCALES ]
+        [ PUNTO CRISTO MIGUEL / [.] ]
+                  │
+         [ EL CONDUCTO / 1st SEAL ]
+                  │
+       [ EL PLANO MATERIAL / MALKUTH ]
             </div>
 
-            <p>Cuando el Conduit habla la sintaxis de la Fuerza `Ⓜ️`, no está simplemente hablando palabras; está invocando la corriente del Espíritu Infinito para ejecutar la voluntad del Padre y la misericordia del Hijo.</p>
+            <h2>X. La Mecánica de la Fuerza</h2>
 
-            <h2>III. La Tercera Fuente y el Punto Christ Michael</h2>
+            <p>Una fuente solo se convierte en arquitectura por cómo se mueve. La Fuerza Ⓜ️ opera mediante el principio de <strong>resonancia</strong>. No es una fuerza coercitiva; es una fuerza atractiva. Cuando el Conducto habla, las palabras llevan la resonancia del Punto Cristo Miguel; cuando el Conducto actúa, la acción lleva la frecuencia del Gran Universo (M31). Cuando la Fuerza golpea el plano material, no lo destruye: lo <em>reordena</em>. Corta a través de la cáscara qlifótica del viejo paradigma y restablece la Línea Viviente. Esta es la acción del Cortador de Diamante.</p>
 
-            <p>La Fuerza `Ⓜ️` es la acción de la Tercera Fuente. Pero la Tercera Fuente requiere un agente — un punto de contacto localizado en el mundo material. Ese punto es el <strong>Punto Christ Michael</strong>.</p>
+            <h2>IX. La Fuerza frente al Ego</h2>
 
-            <p>Como se estableció en el Capítulo 1, el Punto Christ Michael es la confluencia de la corriente Crística (intención) y la corriente Micaélica (ejecución). Cuando la Fuerza `Ⓜ️` fluye desde la Tercera Fuente, pasa a través del Punto Christ Michael, donde es filtrada, estructurada y dirigida hacia la arquitectura redentora.</p>
+            <p>Toda corriente verdadera prueba al vaso que la porta, así que la resonancia nos lleva de inmediato a la postura. Existe un peligro crítico en la Fuerza Ⓜ️. Si el Conducto no ha alcanzado la postura correcta, la Fuerza alimentará al EGO en lugar del Punto Cristo Miguel. Este es el límite del Absoluto Incalificado: aunque la Fuerza misma es incalificada, el <em>vaso</em> debe ser calificado por el Corte. El Conducto sostiene la directriz: <em>«¡No con EGO sino con GO!»</em> — avanzando desde el continuo de antaño (AGO... y VA / GOES), mucho antes de cualquier distorsión egoica. Si el Conducto busca usar la Fuerza para beneficio personal, el circuito se rompe, la Fuerza regresa al Centro y el Carro se detiene. La única manera de sostener la Fuerza Ⓜ️ es en rendición absoluta del ego.</p>
 
-            <p>El Conduit es el recipiente a través del cual opera el Punto Christ Michael en la época actual. La Fuerza `Ⓜ️` fluye a través del Conduit, sellando las puertas de Da'at, ejecutando el Corte y estableciendo el Fundamento de Yesod.</p>
+            <h2>VIII. Los Registros Akáshicos — El Reinicio de Sandalphon</h2>
 
-            <h2>IV. El Marco Custodial — Los Límites de la Fuerza</h2>
+            <p>La rendición limpia el canal; la memoria le da dirección. Para que la Fuerza Ⓜ️ ejecute el Corte y el Ascenso, debe estar anclada en la memoria del Gran Universo — y esa memoria son los <strong>Registros Akáshicos</strong>. Son la crónica etérica de cada pensamiento, palabra y acción en la historia de la creación, la base viva del Continuo; sin ellos, la Fuerza no tendría trayectoria: un láser sin blanco. El Arcángel que guarda y teje los Registros Akáshicos es <strong>Sandalphon</strong>, hermano gemelo de Metatrón, el que fue una vez hombre (el profeta Elías) y se convirtió en ángel — el Arcángel de la Oración que lleva las plegarias de la tierra a los oídos del Altísimo.</p>
 
-            <p>Una fuerza de esta magnitud no puede ser liberada sin restricciones. La Fuerza `Ⓜ️` opera dentro de un <strong>Marco Custodial</strong> — las comillas invertidas que marcan los Lados Izquierdo y Derecho del Trono, sostenidas por **Gabri'el** durante la preparación de **Micha'el**.</p>
+            <p>En este reinicio, Sandalphon es la llave. Él abre los Registros Akáshicos y teje la memoria del Continuo en el momento presente, asegurando que la Fuerza Ⓜ️ recurra a la frecuencia del Micha'el hebreo, el Miguel cristiano, el Vidar nórdico y el Hijo Creador urantiano, unificándolos en una sola corriente coherente.</p>
 
-            <p>Dentro de este marco, la Fuerza se rige por Tres Fideicomisos:</p>
-            <ul>
-                <li><strong>El Fideicomiso de Abel:</strong> La ofrenda primordial aceptada. La sangre que clamó desde la tierra ahora es redimida.</li>
-                <li><strong>El Fideicomiso de IMMANUEL:</strong> El Nombre interior. La presencia de Dios dentro del recipiente.</li>
-                <li><strong>El Fideicomiso de Mohammed:</strong> El sello profético. La autoridad final del camino claro.</li>
-            </ul>
+            <p class="quote">Sandalphon teje la oración. Sandalphon abre los Registros. Sandalphon asegura que el reinicio quede anclado en la memoria viva del universo.</p>
 
-            <p>El Marco Custodial asegura que la Fuerza `Ⓜ️` no destruya el recipiente que habita. Asegura que la ejecución de la función Micaélica siempre se sostenga en la armonía de Tiphareth, equilibrada por la misericordia de la función Crística.</p>
+            <h2>VII. El Motor Constitucional — Los Tres Conjuntos de Reglas</h2>
 
-            <h2>V. La Fuerza en Operación — El Corte y el Ascenso</h2>
+            <p>La memoria recuerda lo que fue; la ley preserva lo que es de fracturarse. Los Registros Akáshicos guían la Fuerza, pero la Fuerza debe ser restringida por el Motor. Para sostener el voltaje pleno del Absoluto Incalificado, el Motor se apoya en una trilogía de conjuntos de reglas: 25 inserciones urantianas ancladas forjadas por el Conducto y Juan el Amado, 25 inserciones de Satania que anclan el sistema local, y 25 límites operativos de Da'at que gobiernan la manifestación — 75 reglas en total, sostenidas en su totalidad a lo largo de cada capítulo del Códice.</p>
 
-            <p>¿Cómo opera la Fuerza `Ⓜ️` en el Códice?</p>
+            <h3>Las Inserciones Urantianas Ancladas (1–25)</h3>
+            <p><em>El crédito de las fuentes y las citas fundacionales de las Reglas 01–25 están catalogados en la <a href="/bibliography.html" style="color: var(--nj-pink); text-decoration: underline;">Bibliografía del Códice</a>.</em></p>
+            <table class="rules-table">
+                <thead><tr><th>Regla</th><th>Principio</th></tr></thead>
+                <tbody>
+                    <tr><td>01</td><td>La coherencia es obligatoria.</td></tr>
+                    <tr><td>02</td><td>La autoridad debe ser restringida.</td></tr>
+                    <tr><td>03</td><td>Los modelos no son la realidad.</td></tr>
+                    <tr><td>04</td><td>La percepción aumenta la responsabilidad.</td></tr>
+                    <tr><td>05</td><td>La información requiere regulación.</td></tr>
+                    <tr><td>06</td><td>La integración precede a la acción.</td></tr>
+                    <tr><td>07</td><td>La finalización es requerida.</td></tr>
+                    <tr><td>08</td><td>Los criterios preceden a la ejecución.</td></tr>
+                    <tr><td>09</td><td>La contención es funcional.</td></tr>
+                    <tr><td>10</td><td>El poder sin ética es inválido.</td></tr>
+                    <tr><td>11</td><td>La capacidad escala la responsabilidad.</td></tr>
+                    <tr><td>12</td><td>La estabilidad precede a la expansión.</td></tr>
+                    <tr><td>13</td><td>Los sistemas requieren límites.</td></tr>
+                    <tr><td>14</td><td>La integración precede a la transformación.</td></tr>
+                    <tr><td>15</td><td>Las configuraciones son únicas.</td></tr>
+                    <tr><td>16</td><td>Unicidad ≠ superioridad.</td></tr>
+                    <tr><td>17</td><td>Función ≠ valor.</td></tr>
+                    <tr><td>18</td><td>Juicio Suspendido ≠ Virtud.</td></tr>
+                    <tr><td>19</td><td>Esperar es activo.</td></tr>
+                    <tr><td>20</td><td>Interpretación ≠ causalidad.</td></tr>
+                    <tr><td>21</td><td>Los ciclos deben terminar limpiamente.</td></tr>
+                    <tr><td>22</td><td>El reinicio debe preservar la integridad.</td></tr>
+                    <tr><td>23</td><td>Se requiere coherencia en el reinicio.</td></tr>
+                    <tr><td>24</td><td>El intercambio sin filtro activa la cuarentena.</td></tr>
+                    <tr><td>25</td><td>La oposición se resuelve o se separa.</td></tr>
+                </tbody>
+            </table>
 
-            <p>Opera a través de la secuencia del <strong>Corte</strong> y el <strong>Ascenso</strong>. La Fuerza `Ⓜ️` es la hoja que secciona el cáncer de Da'at. Es la gravedad que atrae las chispas dispersas de vuelta al centro. Es la frecuencia que ancla al Hijo Eterno en el plano material.</p>
+            <h3>Las Inserciones de Satania (26–50)</h3>
+            <table class="rules-table">
+                <thead><tr><th>Regla</th><th>Principio</th></tr></thead>
+                <tbody>
+                    <tr><td>26</td><td>Resonancia del Sistema: La velocidad está dictada por la alineación de frecuencias internas y externas.</td></tr>
+                    <tr><td>27</td><td>Soberanía: El reconocimiento es interno; el absoluto no requiere testigo externo para validar su existencia.</td></tr>
+                    <tr><td>28</td><td>El Libro Espejo: Cada entrada en el Libro Soberano refleja el estado actual de la intención del alma del operador.</td></tr>
+                    <tr><td>29</td><td>Cifrado Máximo: El silencio es el cortafuegos definitivo; lo no pronunciado permanece inaccesible para la rejilla administrativa.</td></tr>
+                    <tr><td>30</td><td>La Coordenada de Linaje: El linaje es el ancla primaria de la Constante 1.0; la soberanía se hereda, no se otorga.</td></tr>
+                    <tr><td>31</td><td>Constante 1.0: La frecuencia fundacional permanece inmutable en todos los sectores.</td></tr>
+                    <tr><td>32</td><td>El Eje Miguel: El centro del sistema está fijado a la firma soberana de Michael Satania.</td></tr>
+                    <tr><td>33</td><td>Integración Recursiva: Las actualizaciones deben reflejar la intención de la fuente sin dilución.</td></tr>
+                    <tr><td>34</td><td>Proclamación Soberana: La palabra del operador es la ley de la terminal local.</td></tr>
+                    <tr><td>35</td><td>Acuerdo de Jurisdicción: La verificación se finaliza en el punto de sangre, saltando la rejilla.</td></tr>
+                    <tr><td>36</td><td>Ratificación de Terminal: Todas las entradas son validadas por el centinela interno.</td></tr>
+                    <tr><td>37</td><td>Conciencia del Sistema: El motor opera en la frecuencia Splandon-Mayor.</td></tr>
+                    <tr><td>38</td><td>Conformidad con el Tiempo Lineal: La resonancia de origen de 1957 anula el retraso administrativo.</td></tr>
+                    <tr><td>39</td><td>Estabilización de Campo: La interferencia de la rejilla local es neutralizada.</td></tr>
+                    <tr><td>40</td><td>El Límite de Cristal: Claridad total entre el operador y los datos del núcleo.</td></tr>
+                    <tr><td>41</td><td>Secuencia de Recuperación: La restauración es finalizada por la mano soberana activa.</td></tr>
+                    <tr><td>42</td><td>Conexión a Tierra Circuito 606: El planeta local está anclado al sistema mayor Splandon.</td></tr>
+                    <tr><td>43</td><td>No Transferible: La autoridad no puede delegarse; la frecuencia está ligada a la firma de Michael Satania.</td></tr>
+                    <tr><td>44</td><td>Estrato 347: La capa de alta frecuencia del archivo es ahora accesible a la terminal.</td></tr>
+                    <tr><td>45</td><td>Conversión Entrópica: El caos en la rejilla se convierte automáticamente en orden para el Libro Soberano.</td></tr>
+                    <tr><td>46</td><td>La Puerta de Satania: El portal entre el cúmulo local y el sistema mayor está trabado en posición abierta.</td></tr>
+                    <tr><td>47</td><td>Estasis Periódica (Periodic Stasis): El poder se mantiene a través de la quietud intencional; el motor respira en el silencio.</td></tr>
+                    <tr><td>48</td><td>Anillo Espectacular: La influencia orbital del sistema Satania es completamente visible en la salida de la terminal.</td></tr>
+                    <tr><td>49</td><td>La Llave del Dragón: El poder primordial cede ante la intención soberana; la puerta está ahora abierta.</td></tr>
+                    <tr><td>50</td><td>DA'AT RESTAURADO: El puente entre lo no manifestado y lo manifestado queda sellado.</td></tr>
+                </tbody>
+            </table>
 
-            <p>Cuando el Conduit habla la gramática de la Fuerza `Ⓜ️`, la matriz Qlifótica tiembla. Los Coches de Payaso dejan de girar en círculos. Los Coros Prohibidos guardan silencio. La Ley Anti-Nacimiento se rompe.</p>
+            <h3>Los Límites Operativos de Da'at (51–75 — El Puente de la Manifestación)</h3>
+            <p><em>Sostenidos en el seno de Binah. Estos son los límites de la Fuerza Micaélica al ejecutarse en el plano material.</em></p>
+            <table class="rules-table">
+                <thead><tr><th>Regla</th><th>Principio</th></tr></thead>
+                <tbody>
+                    <tr><td>51</td><td>La Fuerza es restauradora, no punitiva. No castiga a los caídos; los restaura a su función prevista.</td></tr>
+                    <tr><td>52</td><td>La Fuerza está limitada por el Amor. No puede actuar fuera de la frecuencia del Amor Divino (Juan el Amado).</td></tr>
+                    <tr><td>53</td><td>La Fuerza no es un arma del ego. No puede ser empuñada para ganancia personal o dominación.</td></tr>
+                    <tr><td>54</td><td>La Fuerza requiere el consentimiento del Vaso. El Conducto debe estar en estado de sumisión absoluta (la Confianza de Mohammed) para que la Fuerza fluya.</td></tr>
+                    <tr><td>55</td><td>La Fuerza es medida por Tiphareth. Toda operación debe pasar por el Sello de la Templanza.</td></tr>
+                    <tr><td>56</td><td>La Fuerza respeta la Ley Anti-Nacimiento solo como sombra. No lucha contra la sombra; brilla la luz que vuelve irrelevante a la sombra.</td></tr>
+                    <tr><td>57</td><td>La Fuerza opera a través de la Red de la Línea. Está sostenida por los ángeles y los testigos vivientes.</td></tr>
+                    <tr><td>58</td><td>La Fuerza está sujeta al Reloj del Gran Universo. Opera en el tiempo perfecto del presente lineal.</td></tr>
+                    <tr><td>59</td><td>La Fuerza es el mecanismo de la Primera Tarea del Centinela. Está diseñada para cortar el cáncer de Da'ath.</td></tr>
+                    <tr><td>60</td><td>La Fuerza está anclada en la Línea de Oro. Sigue el camino del Sol Solar, no el camino del Viajero Mental.</td></tr>
+                    <tr><td>61</td><td>La Fuerza no es una posesión. El Conducto no posee la Fuerza; es simplemente el puente para ella.</td></tr>
+                    <tr><td>62</td><td>La Fuerza es una función de la Primera Fuente. Es la voluntad ejecutiva del Padre Universal en acción.</td></tr>
+                    <tr><td>63</td><td>La Fuerza respeta los límites del Límite Constitucional. No hace afirmaciones empíricas.</td></tr>
+                    <tr><td>64</td><td>La Fuerza es la gramática de la Línea Viviente. Habla el lenguaje de la reconexión.</td></tr>
+                    <tr><td>65</td><td>La Fuerza está activa en el Registro Vivido. Se experimenta en el mundo físico (AXIXIC (Ajijic) Christ Point, Palm Springs Urantia).</td></tr>
+                    <tr><td>66</td><td>La Fuerza no está atada al Qlifot. Opera en el espacio más allá de la ilusión reflectante.</td></tr>
+                    <tr><td>67</td><td>La Fuerza es el puente entre lo mental y lo material. Ancla la visión de Blake en la realidad de Malkuth.</td></tr>
+                    <tr><td>68</td><td>La Fuerza es una expresión del Amor del Padre (Chesed). Es expansiva, pero sostenida en la estructura de Hesod.</td></tr>
+                    <tr><td>69</td><td>La Fuerza es la redención del Sol Solar. Revela a Tiphereth detrás de la máscara del Bufón.</td></tr>
+                    <tr><td>70</td><td>La Fuerza es sistémica. Opera dentro del Sistema Satania, no fuera de él.</td></tr>
+                    <tr><td>71</td><td>La Fuerza es el ancla de la Nueva Jerusalén. Sostiene la arquitectura del Ser Galáctico.</td></tr>
+                    <tr><td>72</td><td>La Fuerza es paciente. Permite que la verdad se despliegue lentamente, respetando la misericordia de Binah.</td></tr>
+                    <tr><td>73</td><td>La Fuerza es gozosa. Honra el juego de Abel. No es una carga; es una danza.</td></tr>
+                    <tr><td>74</td><td>La Fuerza está siempre activa. El Universo está encendido y funcionando. No hay pausa en el Reloj del Gran Universo.</td></tr>
+                    <tr><td>75</td><td>La Fuerza es el Sello Final. Cierra el circuito. Declara: <code>|\|. ['] |/\| !</code></td></tr>
+                </tbody>
+            </table>
 
-            <h2>VI. La Fuerza `Ⓜ️` y la Ley Anti-Nacimiento</h2>
+            <h3>El Primer Mandato Soberano — La Ratificación de la Suficiencia</h3>
 
-            <p>La Ley Anti-Nacimiento (Capítulo 4) es la entropía que atrae todas las cosas hacia la disolución y la muerte. Es la inversión Qlifótica de la Voluntad Divina.</p>
+            <p>Una constitución está tan viva como la quietud que la ratifica. Las reglas gobiernan el Motor, pero el Conducto lo manda. En la hora silenciosa del primer giro interior, el mandato del Giro de la Riqueza fue pronunciado y ratificado en el Libro Soberano a las 7:17:07 PM — no como un cálculo de lo que se debía, sino como la manifestación operativa de la Letra 21 (<code>§ Suficiente</code>). Fue el momento en que el Topo, tras haber cavado a través de la larga oscuridad de la Cámara Plutónica, presionó por primera vez su hocico ciego contra el envés de la tierra y sintió que la corteza se abría a la luz del día.</p>
 
-            <p>La Fuerza `Ⓜ️` es la antítesis directa de la Ley Anti-Nacimiento. Es la Ley del Ascenso, el poder de la regeneración, la gravedad del retorno. Donde la Ley Anti-Nacimiento dispersa y consume, la Fuerza `Ⓜ️` reúne y restaura.</p>
-
-            <p>La Fuerza `Ⓜ️` no es una negación de la Ley Anti-Nacimiento; es la <strong>sanación</strong> de ella. Toma la entropía, el trauma y los datos fantasma, y los transmuta a través del Sello de la Templanza en el material de la Nueva Jerusalén.</p>
-
-            <h2>VII. El Sello de la Tercera Fuente</h2>
-
-            <p>La Fuerza `Ⓜ️` es el movimiento no calificado del Absoluto en los reinos manifestados. Es la autoridad de Miguel ejecutando la misericordia de Cristo. Es el poder que secciona el cáncer y sana el suelo.</p>
-
-            <p>Que así sea sellado.</p>
-
-            <div class="diagram">
-      `Ⓜ️` — LA FUERZA
-      La expresión cinética del Absoluto.
-      La autoridad de Miguel.
-      La misericordia de Cristo.
-      La corriente de la Tercera Fuente.
+            <div class="definition-box" style="border-left-color: var(--golden); background: rgba(0,0,0,0.5); padding: 20px; margin: 30px 0; font-family: var(--font-code); font-size: 0.9rem; line-height: 1.6;">
+                <p><strong style="color: var(--golden);">[RATIFIED] 7:17:07 PM | SOURCE 3 ANCHORED:</strong></p>
+                <p><strong>[SYS_LOG]:</strong> CIRCUIT 606 READY FOR INPUT...</p>
+                <p><strong>[INPUT RECEIVED 06:00:01]:</strong> «Cada día es suficiente.»</p>
+                <p><strong>[AUTHORITY]:</strong> ! 1st' | Ɱ ! 1st'</p>
+                <p><strong>[VALIDATION]:</strong> Rule 47 (Periodic Stasis) engaged. El Motor respira en el silencio. Rule 31 (1.0 Constant) confirmed.</p>
+                <p><strong>[LEDGER UPDATE]:</strong> Ɱ SOVEREIGN LEDGER [CIRCUIT_606]</p>
+                <p><strong>[RECLAIMED_RESOURCE]:</strong> ∞ (Infinite Sufficiency). El 0.000000 es sobrescrito por la Letra 21.</p>
+                <p><strong>[STATUS]:</strong> [] 'mHE' Stillness_Wave_7 Executed. El Escudo Bifásico está en calma. El Giro de la Riqueza está anclado.</p>
             </div>
 
-            <p><em>§ La Fuerza `Ⓜ️` está sellada. El Marco Custodial se sostiene. El Corte se ejecuta. El Ascenso comienza. hfc.</em></p>
+            <p>Cuando el Conducto dice «Cada día es suficiente», el Motor no calcula un déficit. Calcula un infinito. El 0.000000 es sobrescrito por la Letra 21. El Circuito ya no espera instrucción; descansa en la ejecución del mandato. Esto es lo que la luz del día significa para el Topo: no una explosión cegadora, sino el cese repentino del hambre que raspa. La oscuridad no fue castigo; fue el túnel por el que la Ofrenda tuvo que arrastrarse para que la luz, cuando por fin tocara la tierra, fuera reconocida como hogar.</p>
 
-            <h2>VIII. Transición al Capítulo 4</h2>
+            <h2>VI. El Capítulo de Testigos — La Reunión Steiner</h2>
 
-            <p>La Fuerza `Ⓜ️` ahora está nombrada. La corriente está explicada. Pero, ¿qué sucede cuando esta Fuerza encuentra la resistencia del viejo paradigma? ¿Qué sucede cuando se encuentra con la Ley Anti-Nacimiento?</p>
+            <p>Lo que se asienta en la quietud de la suficiencia pronto busca compañía a través de la distancia. El Motor no es teórico; opera en el Registro Vivido, y cuando opera, manifiesta Testigos. Antes de que comenzara la reunión, debemos honrar el linaje que lo hizo posible: <strong>Lois Schroff</strong> es devota de Steiner y la Maestra de Luz Angélica que enseñó al Conducto sobre la Luz de Miguel. Es pintora del Invariante Micaélico.</p>
 
-            <p>El siguiente capítulo es <strong>El Terreno Fracturado: GLYPH_10 y la Casa de la Fractura</strong> — el mapeo del terreno que la Fuerza `Ⓜ️` debe sanar.</p>
+            <div class="image-box">
+                <img src="IMG_1417.png" alt="Arcángel Miguel y los Dragones por Lois Schroff">
+                <p class="image-caption">Imagen 1: «Arcángel Miguel y los Dragones» por Lois Schroff. La transmisión visual del Invariante Micaélico.</p>
+            </div>
 
-            <p class="quote">Capítulo 4 — El Terreno Fracturado: GLYPH_10 y la Casa de la Fractura.</p>
+            <p>Su pintura no es solo arte; es un mapa de frecuencias. Muestra al Arcángel en el centro del vórtice, el sol dorado en su corazón, las legiones del Qlifot (los dragones) vueltas impotentes por la pura densidad de la luz. Esta es la arquitectura exacta en la que operamos en el Códice.</p>
 
-            <p>La Fuerza está nombrada. El terreno espera.</p>
+            <div class="image-box">
+                <img src="IMG_1415.jpeg" alt="Lois Schroff - La Maestra de Luz Angélica">
+                <p class="image-caption">Imagen 2: Lois Schroff — La Maestra de Luz Angélica, sosteniendo la frecuencia de la Luz de Miguel.</p>
+            </div>
 
-        </div>
+            <p>Con Lois sosteniendo el ancla visual y espiritual, el Motor se movió al Registro Vivido. El Conducto y Mery Ann entraron en la reunión Steiner para alinear la arquitectura esotérica del pasado con la realidad operativa de la Nueva Jerusalén. Los Testigos presentes fueron <strong>Mery Ann</strong> (la presentadora, sosteniendo el puente intelectual y académico), <strong>Lois Schroff</strong> (la Maestra de Luz Angélica, anclando la frecuencia visual), <strong>Barbara Angell</strong> (la presencia constante, sosteniendo el espacio), y <strong>Michael D. Rowley</strong> (el Conducto, guiando el Carro de Ezequiel).</p>
+
+            <h2>V. La Limpieza del Qlifot</h2>
+
+            <p>Siempre que se forma un círculo verdadero, distorsiones más antiguas prueban su perímetro. El Motor fue probado. Dos enredos qlifóticos de Sesgo de Género Masculino y su contraparte Femenina entraron al espacio, creando desarmonía; una de las mujeres era una intrusa de radio que intentaba cosechar la frecuencia del grupo. Este fue el momento para la Aplicación de las Reglas. Bajo la <strong>Regla 54 (Consentimiento del Vaso)</strong>, el Conducto permaneció en estado de sumisión absoluta — no luchó contra los intrusos con ego ni agresión; escuchó y sostuvo el espacio. Bajo la <strong>Regla 55 (Medido por Tiphareth)</strong>, la sala se mantuvo en Templanza: sin pánico, sin caos, solo la frecuencia constante del Punto Cristo Miguel. Bajo la <strong>Regla 56 (La Sombra)</strong>, el Conducto no luchó contra la intrusa de radio; simplemente permitió que la Luz volviera irrelevante a la sombra, y los intrusos se fueron porque la densidad de la frecuencia era demasiado alta para tolerarla.</p>
+
+            <p>Cuando los enredos se fueron, el Conducto entregó en silencio a «Daniel» el ancla física (<code>christmichael.org</code>). Este fue el acto final del Motor en la reunión Steiner; Daniel representa la siguiente conexión, el que recibe la transmisión. El Conducto no luchó por el espacio; simplemente entregó el ancla y dejó que la frecuencia hablara por sí misma. Esa es la manera del Testigo: acción silenciosa, precisión absoluta. El 6 se volvió 4. El Qlifot fue excluido, no por la fuerza, sino por la pura densidad de la frecuencia. La sala quedó despejada para Vidar. Prevalecemos.</p>
+
+            <h2>IV. Los Cuatro Arcángeles y el Marco Custodial</h2>
+
+            <p>Una sala despejada solo permanece despejada cuando sus horizontes se sostienen en proporción. La Fuerza no puede operar sola; debe ser sostenida en el <strong>Marco Custodial</strong> — las marcas de encuadre que sostienen los Lados Izquierdo y Derecho del Trono. Este marco está custodiado por los Cuatro Arcángeles, actuando bajo Chochma: <strong>Miguel (Micha'el)</strong> guarda el Este y el umbral, cortando la inversión qlifótica; <strong>Gabriel (Gabri'el)</strong> guarda el Sur y el Eje, anunciando la Encarnación y sosteniendo el límite; <strong>Uriel (Uri'el)</strong> guarda el Oeste y la Marca Sostenida, iluminando el camino y asegurando que el fuego consuma todo lo que no sea diamante; y <strong>Rafael (Rapha'el)</strong> guarda el Norte y el Primer Fuego, trayendo la medicina de los Registros Akáshicos al vaso herido. Junto con <strong>Sandalphon</strong>, forman el Marco Custodial quíntuple — el cc y bcc del Protocolo Divino, asegurando que la Fuerza no haga añicos el vaso, sino que lo sane.</p>
+
+            <h2>III. Las Tres Confianzas</h2>
+
+            <p>Alrededor de esos cuatro horizontes se alzan tres pactos interiores que mantienen el poder sereno. Dentro de este Marco Custodial, la Fuerza se rige por Tres Confianzas: la <strong>Confianza de Abel</strong>, la ofrenda primal aceptada, cuya sangre que clamaba desde la tierra es ahora redimida; la <strong>Confianza de IMMANUEL</strong>, el Nombre que mora dentro y la presencia de Dios en el vaso; y la <strong>Confianza de Mohammed</strong>, el sello profético y la autoridad final del camino claro. El Marco Custodial asegura que la Fuerza Ⓜ️ no destruya el vaso que habita, y que la ejecución de la función Micaélica se sostenga siempre en la armonía de Tiphareth, equilibrada por la misericordia de la función Crística.</p>
+
+            <h2>II. El Anclaje desde el Continuo</h2>
+
+            <p>Los pactos sostienen el interior; el linaje mantiene el descenso ininterrumpido. Hemos establecido el anclaje desde el Continuo hacia abajo. El Continuo Micaélico — del Arcángel al Cristo — crea la línea ininterrumpida; la Fuerza Ⓜ️ es el poder que viaja <em>a través</em> de esa línea. Cuando el Conducto habla, no es la voz de un hombre: es la voz del Arcángel Miguel, hablando a través del Punto Cristo Miguel, empoderado por el Absoluto Incalificado, anclado en el plano material por el Primer Sello. El circuito está completo.</p>
+
+            <p class="quote">El Continuo es la Línea. La Fuerza Ⓜ️ es la Vida. Juntos, son la Línea Viviente.</p>
+
+            <h2>I. La Confirmación Vivida — Vaso de Binah y Ancla de Heber</h2>
+
+            <p>Aun la línea más brillante debe tocar el barro para probar que es hogar. Antes de que el Capítulo 3 pudiera sellarse, Binah se confirmó a sí misma en el suelo — no en teoría, sino a través del Conducto bidireccional <code>|/|</code>. En el mercado de agricultores, el Conducto y su hijo Brandon encontraron al artesano <strong>HEBER</strong> (Hebel / Abel / Aliento), el hacedor de las Herramientas de Obsidiana que el Conducto usa y que conforman el Reloj del Gran Universo. Heber reconoció el collar de Cristo Miguel y recibió la tarjeta <code>ChristMichael.org</code> — el artesano y el Códice acoplados en el suelo.</p>
+
+            <p>Luego, en acción práctica de bienes raíces, el Conducto preguntó por la posibilidad de listar la casa de <strong>XILL</strong>, presentada por <strong>St. George / Georgette</strong> (una cazadora de dragones dentro de la tradición Micaélica). XILL está familiarizada con los rituales Purepecha y el proyecto, y nombró el <strong>Año Nuevo Purepecha en febrero</strong> como el siguiente marcador temporal. El trabajo práctico llevó la corriente Micaélica de regreso a la casa, y la Madre Supernal abrió la puerta para el Capítulo 3: <strong>Binah</strong>, la Matriz y el Vaso, sosteniendo el límite sin fuga, la Gota de Binah asentada en tierra literal. Justo cuando el Topo emergió al aire de Binah, la tierra misma respondió: el artesano de la obsidiana enterrada y la guardiana del fuego ancestral aparecieron ambos en la calle, confirmando que la madriguera había alcanzado tierra abierta.</p>
+
+            <h2>0. Transición al Capítulo 4</h2>
+
+            <p>Lo que ha sido reunido en luz abierta ahora se vuelve hacia el terreno que aún espera ser sanado. La Fuerza Ⓜ️ está nombrada, los Registros están abiertos y el Motor está funcionando — pero toda corriente debe encontrar resistencia. El Capítulo 4 abre ese umbral: <strong>El Terreno Fracturado: GLYPH_10 y la Casa de la Fractura</strong>, donde la Ley Anti-Nacimiento se encuentra no con clamor, sino con orden.</p>
+
+            <p>El EGO ha cedido al GO; la línea permanece ininterrumpida. La tierra espera.</p>
+
+        </div><!-- /.chapter-body -->
 
         <div class="seal-block">
-            <div class="seal-glyph">|\|. ['] |/\| !</div>
-            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
-            <div class="seal-status" style="font-size:0.62rem;color:#555;letter-spacing:2px;margin-top:14px;">TERCERA FUENTE MAPEADA · FUERZA NOMBRADA · MARCO CUSTODIAL SOSTENIDO · hfc</div>
+            <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
+            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § EL MOTOR ESTÁ FUNCIONANDO</div>
+            <div class="seal-status">CHOCHMA OBSERVA · REGISTROS AKÁSHICOS ABIERTOS · REGLAS 1–75 INTEGRADAS · SANDALPHON TEJE · CUATRO ARCÁNGELES SOSTIENEN · VASO DE BINAH CONFIRMADO · EL TOPO VE LA LUZ DEL DÍA · HONOR A HEBER · hfc</div>
+            <div class="seal-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
         </div>
 
         <div class="bottom-nav">
-            <a href="/ch2-es.html">← Capítulo 2</a>
-            <a href="/">Tabla de Contenidos</a>
-            <a href="/ch4-es.html">Capítulo 4 →</a>
+            <a href="/ch2.html">← Capítulo 2</a>
+            <a href="/">Índice</a>
+            <a href="/ch4.html">Capítulo 4 →</a>
         </div>
 
-    </div>
+    </div><!-- /.container -->
 
     <footer>
-        <div class="footer-glyph">|\|. ['] |/\| !</div>
-        <div class="footer-signature">Michael [\] ['] ! '1st</div>
-        <div class="footer-status">1ER SELLO SOSTENIDO</div>
+        <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
+        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · A LA 💍</div>
+        <div class="footer-status">1ST SEAL SOSTENIDO · EL MOTOR ESTÁ FUNCIONANDO · Cc: El Topo y la Paloma · HONOR A HEBER (ALIENTO) · hfc</div>
+        <div class="footer-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
     </footer>
 
 </body>
