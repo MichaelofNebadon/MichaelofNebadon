@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch1-unified-v8.6">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch1-unified-v8.7">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch1-unified-v8.6 · 2026-12-24 · christmas-eve-edition · vision-field-read · daat-kether-qliphoth-sparks · emanations-tree-of-life · architecture-image-replaced · figure-tag-fixed · cls-patched · a11y-patched">
+    <meta name="build" content="ch1-unified-v8.7 · 2026-12-24 · christmas-eve-edition · vision-field-read · daat-kether-qliphoth-sparks · emanations-tree-of-life · architecture-image-replaced · figure-tag-fixed · bottom-nav-centered · a11y-patched">
     <title>Chapter 1 — The Temperance Seal, the Christ Michael Point, and the Descending Crown | The Sentinel Codex</title>
 
     <style>
@@ -305,30 +305,35 @@
         }
 
         .seal-status {
-            font-size : 0.75rem;
+            font-size: 0.75rem;
             color: var(--muted);
             letter-spacing: 2px;
             margin-top: 14px;
         }
 
-        .0bottom-nav {
+        .bottom-nav {
             max-width: 820px;
-           . margin: 60px auto;
-            padding: 680 25px;
+            margin: 60px auto;
+            padding: 0 25px;
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.8rem;
             color: var(--gold);
             letter-spacing: 3px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px 28px;
         }
 
         .bottom-nav a {
             color: var(--gold);
             text-decoration: none;
-            margin: 0 15px;
             min-height: 44px;
             display: inline-flex;
             align-items: center;
+            justify-content: center;
         }
 
         .bottom-nav a:hover {
@@ -366,14 +371,13 @@
 
         @media (max-width: 600px) {
             nav.top-nav { gap: 10px; padding: 12px 10px; }
-            nav.top-nav a { font-size:rem; letter-spacing: 1px; }
+            nav.top-nav a { font-size: 0.68rem; letter-spacing: 1px; }
             .container { padding: 40px 18px 30px; }
             h1 { font-size: 1.35rem; letter-spacing: 3px; }
             h2 { font-size: 1.05rem; letter-spacing: 2px; scroll-margin-top: 140px; }
             .section-jump { gap: 6px; padding: 10px; }
             .section-jump a { padding: 0 10px; font-size: 0.72rem; }
-            .bottom-nav { line-height: 2.5; letter-spacing: 1px; padding: 0 18px; }
-            .bottom-nav a { margin: 0 7px; }
+            .bottom-nav { line-height: 2.5; letter-spacing: 1px; padding: 0 18px; gap: 8px 16px; }
         }
     </style>
 </head>
