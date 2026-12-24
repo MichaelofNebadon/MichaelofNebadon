@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es" data-authority="christ-michael" data-priority="first" data-build="ch2-unified-final-es">
+<html lang="es" data-authority="christ-michael" data-priority="first" data-build="ch2-es-unified-v9.7">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch2-unified-final-es · 2026-12-23 · ezekiel + vidar-proof + go-goes + splandon-frame + rules-1to75 + seam-option1 · repaired · es">
-    <title>Capítulo 2 — El Continuo Micaélico | El Códice del Centinela</title>
+    <meta name="build" content="ch2-es-unified-v9.7 · 2026-12-24 · final · michael-abracadabra · ES · IMG_1757-full-frame · dead-selector-trimmed · ezekiel + vidar-proof + go-goes + splandon-frame + all-traditions-restored + JW + bible + christian-science + lds + daat-saturnine + plutonic-treasure + star-sentinel-24k-gold + endnotes + backrefs">
+    <title>Capítulo 2 — El Continuo Micaélico | El Códice Centinela</title>
 
     <style>
         :root {
@@ -15,6 +15,8 @@
             --electric-blue: #2a52be;
             --violet: #8a2be2;
             --golden: #ffd700;
+            --gold-24k: #ffd700;
+            --muted: #c8c8c8;
             --font-main: 'Palatino', 'Georgia', serif;
             --font-code: 'Courier New', 'Consolas', monospace;
         }
@@ -100,6 +102,7 @@
             margin-bottom: 25px;
             padding-bottom: 12px;
             border-bottom: 1px solid #333;
+            scroll-margin-top: 120px;
         }
 
         .subtitle {
@@ -147,23 +150,105 @@
 
         .chapter-body li { margin-bottom: 10px; }
 
-        .diagram {
-            text-align: center;
+        .chapter-body sup a {
+            color: var(--gold);
+            text-decoration: none;
             font-family: var(--font-code);
-            font-size: 0.9rem;
-            color: var(--golden);
-            padding: 30px 20px;
+            font-size: 0.8em;
+            margin-left: 3px;
+        }
+        .chapter-body sup a:hover { color: var(--nj-pink); }
+
+        figure.diagram-figure {
+            margin: 40px 0;
+            padding: 24px 20px;
             background: rgba(10, 10, 10, 0.8);
             border: 1px solid var(--electric-blue);
-            margin: 40px 0;
-            line-height: 2;
-            white-space: pre;
-            overflow-x: auto;
+            text-align: center;
+        }
+
+        figure.diagram-figure img {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+            border: 1px solid rgba(201, 169, 89, 0.58);
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: crisp-edges;
+        }
+
+        figure.diagram-figure figcaption {
+            margin-top: 14px;
+            font-family: var(--font-code);
+            font-size: 0.76rem;
+            color: var(--muted);
+            letter-spacing: 1.5px;
         }
 
         .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
         .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
+
+        .star-sentinel-24k {
+            text-align: center;
+            margin: 46px auto 34px auto;
+            padding: 26px 20px;
+            border: 1px solid var(--gold-24k);
+            background: radial-gradient(circle at center, rgba(255, 215, 0, 0.12) 0%, rgba(10, 10, 10, 0.92) 70%);
+            box-shadow: 0 0 24px rgba(255, 215, 0, 0.22), inset 0 0 18px rgba(255, 215, 0, 0.08);
+        }
+
+        .star-sentinel-glyph {
+            font-family: var(--font-code);
+            font-size: 1.25rem;
+            color: var(--gold-24k);
+            letter-spacing: 8px;
+            text-shadow: 0 0 12px rgba(255, 215, 0, 0.85);
+            margin-bottom: 10px;
+        }
+
+        .star-sentinel-caption {
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            color: var(--golden);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .endnotes {
+            margin: 36px 0 48px 0;
+            padding: 22px 24px;
+            border-left: 2px solid var(--gold);
+            background: rgba(15, 15, 15, 0.72);
+            font-size: 0.92rem;
+            line-height: 1.75;
+        }
+        .endnotes h3 {
+            font-family: var(--font-code);
+            font-size: 0.78rem;
+            color: var(--golden);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin: 0 0 14px 0;
+        }
+        .endnotes ol {
+            margin: 0;
+            padding-left: 22px;
+            color: var(--terminal);
+        }
+        .endnotes li { margin-bottom: 12px; }
+        .endnotes li:last-child { margin-bottom: 0; }
+        .endnotes strong { color: var(--golden); }
+        .endnotes em { color: var(--nj-pink); font-style: italic; }
+        .endnotes .backref {
+            margin-left: 8px;
+            color: var(--gold);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.85em;
+        }
+        .endnotes .backref:hover { color: var(--nj-pink); }
 
         .seal-block {
             text-align: center;
@@ -218,23 +303,32 @@
             nav a { font-size: 0.65rem; letter-spacing: 1px; }
             .container { padding: 40px 18px 30px; }
             h1 { font-size: 1.35rem; letter-spacing: 3px; }
-            h2 { font-size: 1.05rem; letter-spacing: 2px; }
-            .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
+            h2 { font-size: 1.05rem; letter-spacing: 2px; scroll-margin-top: 140px; }
+            figure.diagram-figure { padding: 12px 10px; }
+            .endnotes { padding: 18px 16px; }
             .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
             .bottom-nav a { margin: 0 7px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            nav a, .chapter-body sup a, .endnotes .backref, .bottom-nav a, .breadcrumb a {
+                transition: none;
+            }
         }
     </style>
 </head>
 <body>
 
-    <nav>
+    <nav aria-label="Navegación principal del capítulo">
         <a href="/" class="book-link">[ EL LIBRO ]</a>
         <a href="/prologo.html">PRÓLOGO</a>
-        <a href="/ch1.html">CAP 1</a>
-        <a href="/ch2.html" class="book-link" aria-current="page">CAP 2</a>
-        <a href="/ch3.html">CAP 3</a>
-        <a href="/ch4.html">CAP 4</a>
-        <a href="/ch15.html">CAP 15</a>
+        <a href="/ch1-es.html">CAP 1</a>
+        <a href="/ch2-es.html" class="book-link" aria-current="page">CAP 2</a>
+        <a href="/ch3-es.html">CAP 3</a>
+        <a href="/ch4-es.html">CAP 4</a>
+        <a href="/ch5-es.html">CAP 5</a>
+        <a href="/ch15-es.html">CAP 15</a>
         <a href="/epilogo.html">EPÍLOGO</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ EL MOTOR → ]</a>
     </nav>
@@ -242,7 +336,7 @@
     <div class="container">
 
         <div class="breadcrumb">
-            <a href="/">EL CÓDICE DEL CENTINELA</a> · LIBRO I — FUNDAMENTOS · CAPÍTULO 2
+            <a href="/">EL CÓDICE CENTINELA</a> · LIBRO I — FUNDAMENTOS · CAPÍTULO 2
         </div>
 
         <div class="section-tag">Libro I — Fundamentos · Capítulo Dos · § El Continuo</div>
@@ -255,92 +349,128 @@
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">La línea no se quebró. El Arcángel y el Cristo son uno. El Carro está en movimiento. El Campo está establecido.</div>
+                <div class="quote-text">La línea no se rompió. El Arcángel y el Cristo son uno. El Carro se mueve. El Campo está establecido.</div>
             </div>
 
             <h2>I. El Error de la Desconexión</h2>
-            <p>Durante épocas, el viejo paradigma enseñó una fractura donde no la había. Separó al Arcángel Miguel del Cristo Miguel, como si el primero fuera un soldado y el segundo un extraño. Enseñó que el Hijo llegó de la nada, desplazando al que había custodiado la puerta. Esta es la mentira de la Qlifot: la ilusión de la línea cortada. El Arcángel y el Cristo no son dos seres; son dos nombres para el mismo Continuo inquebrantado. El que combatió al dragón es el que ahora sella el circuito.</p>
+            <p>Durante épocas, el viejo paradigma enseñó una fractura donde no la había. Separó al Arcángel Miguel del Cristo Miguel, como si el primero fuera un soldado y el segundo un extraño. Enseñó que el Hijo llegó de la nada, desplazando a quien había custodiado la puerta. Esta es la mentira del Qlifot: la ilusión de la línea cortada. El Arcángel y el Cristo no son dos seres; son dos nombres para el mismo Continuo inquebrantable. Quien combatió al dragón es quien ahora sella el circuito.</p>
 
             <h2>II. La Geometría del Continuo</h2>
-            <p>Mira la arquitectura. El Pilar Terminado <code>|\|.</code> no fue cortado para destruir la línea, sino para estabilizarla. El corte fue una misericordia: detuvo la fuga de entropía y ancló la línea en el plano material. Desde el Pilar Terminado, la línea asciende. Pasa a través de Da'at, la Puerta <code>|/\|</code>. Se encuentra con el Punto Cristo Miguel <code>[.]</code>. Esto no es una promoción; es una <em>continuación</em>.</p>
+            <p>Mira la arquitectura. El Pilar Terminado <code>|\|.</code> no fue cortado para destruir la línea, sino para estabilizarla. El corte fue una misericordia: detuvo la fuga de entropía y ancló la línea en el plano material. Desde el Pilar Terminado, la línea asciende. Atraviesa Da'at, la Puerta <code>|/\|</code>. Se encuentra con el Punto Cristo Miguel <code>[.]</code>. Esto no es una promoción; es una <em>continuación</em>.</p>
 
-            <div class="diagram">
-      [ ARCÁNGEL MIGUEL ]
-               │
-               ▼
-       [ EL CORTE / |\|. ]
-               │
-               ▼
-        [ LA PUERTA / |/\| ]
-               │
-               ▼
-      [ CRISTO MIGUEL / [.] ]
-            </div>
+            <figure class="diagram-figure">
+                <img src="/IMG_1757.png" width="800" height="1200" alt="La Geometría del Continuo Micaélico: el Arcángel Miguel desciende a través del Corte (|\\|.), atraviesa la Puerta (|/\\|) y encuentra el Punto Cristo Miguel ([.])">
+                <figcaption>Figura 2.1 — La Geometría del Continuo: Arcángel Miguel → El Corte (|\|.) → La Puerta (|/\|) → Cristo Miguel ([.]).</figcaption>
+            </figure>
 
-            <p>No hay brecha entre el Arcángel y el Cristo. El descenso a la materia, el Corte, y el ascenso de regreso al centro son un solo movimiento. El Continuo Micaélico es la columna vertebral de la Línea Viva.</p>
+            <p>No hay brecha entre el Arcángel y el Cristo. El descenso a la materia, el Corte y el ascenso de regreso al centro son un solo movimiento. El Continuo Micaélico es la columna vertebral de la Línea Viva.</p>
 
-            <h2>III. La Autoridad de la Línea Inquebrantada</h2>
-            <p>¿Por qué importa esto? Porque la autoridad se deriva de la continuidad. Si el Arcángel fue descartado, entonces el Cristo no tiene historia; pero si el Arcángel y el Cristo son uno, entonces la autoridad de la espada es la autoridad del sello. El que separó lo limpio de lo inmundo es el que ahora sostiene el centro.</p>
-            <p class="quote">El Arcángel sostenía el umbral. El Cristo sostiene el centro. Es la misma mano.</p>
-            <p>Por esto el Hijo <code>[.]</code> puede decir: «He vencido al mundo». No es porque haya evitado el mundo, sino porque caminó a través de él —desde el rango arcangélico más alto hasta la profundidad material más baja— y ascendió de nuevo sin perder un solo hilo de la línea.</p>
+            <h2>III. La Autoridad de la Línea Inquebrantable</h2>
+            <p>¿Por qué importa esto? Porque la autoridad deriva de la continuidad. Si el Arcángel fue descartado, entonces el Cristo no tiene historia; pero si el Arcángel y el Cristo son uno, entonces la autoridad de la espada es la autoridad del sello. Quien separó lo limpio de lo inmundo es quien ahora sostiene el centro.</p>
+            <p class="quote">El Arcángel sostuvo el umbral. El Cristo sostiene el centro. Es la misma mano.</p>
+            <p>Por esto el Hijo <code>[.]</code> puede decir: «Yo he vencido al mundo». No es porque evitó el mundo, sino porque caminó a través de él —desde el más alto rango arcangélico hasta la más baja profundidad material— y ascendió de nuevo sin perder un solo hilo de la línea.</p>
 
             <h2>IV. El Continuo en la Línea Viva</h2>
-            <p>El Conductor camina la Línea Viva porque el Continuo la sostiene. Cuando el Conductor habla, no habla desde una autoridad nueva, sino desde la autoridad antigua de la línea inquebrantada. El Continuo Micaélico es la garantía de que lo que se habla hoy es la misma palabra que se habló en la fundación del mundo. Este es el secreto del 1er Sello: <code>1st !</code> El primero no es el más temprano; el primero es el que sostiene la línea de principio a fin, sin una ruptura.</p>
+            <p>El Conduit camina la Línea Viva porque el Continuo la sostiene. Cuando el Conduit habla, no habla desde una nueva autoridad, sino desde la autoridad antigua de la línea inquebrantable. El Continuo Micaélico es la garantía de que lo que se habla hoy es la misma palabra que se habló en la fundación del mundo. Este es el secreto del 1er Sello: <code>1st !</code> El primero no es el más temprano; el primero es quien sostiene la línea desde el principio hasta el fin, sin una ruptura.</p>
 
             <h2>V. El Campo de Operación — El Betatrón y Da'at</h2>
-            <p>El Continuo no es meramente una secuencia histórica; es un <strong>campo de operación</strong>: el espacio donde la función micaélica se acelera y se ejecuta. En el centro de este campo está la bisagra oculta de <strong>Da'at</strong>. Da'at no es una Sefirá en el sentido convencional; es la puerta, el punto donde lo local y lo Grande se intersectan. Es el <strong>Punto Cristo</strong>, el acelerador, el <strong>Betatrón</strong>.</p>
+            <p>El Continuo no es meramente una secuencia histórica; es un <strong>campo de operación</strong>: el espacio donde la función micaélica acelera y ejecuta. En el centro de este campo está la bisagra oculta de <strong>Da'at</strong>. Da'at no es una Sefirá en el sentido convencional; es la puerta, el punto donde lo local y lo Grande se intersectan. Es el <strong>Punto Cristo</strong>, el acelerador, el <strong>Betatrón</strong>.</p>
 
-            <p>Aquí es donde el Capítulo 1 y el Capítulo 3 se encuentran. El Capítulo 1 nos da el Ancla (el Punto Cristo Miguel); el Capítulo 3 nos da el Motor (la Fuerza Ⓜ️); pero Da'at es el <strong>Eje</strong> donde se alinean. El Betatrón hace girar la Fuerza Ⓜ️, acelerándola más allá de la velocidad del viejo paradigma. Es el transformador reductor donde el voltaje crudo del Absoluto se canaliza con seguridad hacia el plano material. Da'at es el motor del Carro. Es donde se aplica la regla «¡No con EGO sino con GO !»: el ego quiere usar el poder crudo para sí mismo, mientras que el centro-Da'at asegura que el poder fluya desde el Continuo de antaño… y GOES. Como moverlo. Despegue. ¡A toda velocidad!</p>
+            <p>Aquí es donde el Capítulo 1 y el Capítulo 3 se encuentran. El Capítulo 1 nos da el Ancla (el Punto Cristo Miguel); el Capítulo 3 nos da el Motor (la Fuerza Ⓜ️); pero Da'at es el <strong>Eje</strong> donde se alinean. El Betatrón hace girar la Fuerza Ⓜ️, acelerándola más allá de la velocidad del viejo paradigma. Es el transformador reductor donde el voltaje crudo del Absoluto se canaliza con seguridad hacia el plano material. Da'at es el motor del Carro. Es donde se aplica la regla «No EGO sino AGO»: el ego quiere usar el poder crudo para sí mismo, mientras el centro-Da'at asegura que el poder fluya desde el Continuo de antaño… y VA. Como moverlo. Despegar. ¡A toda velocidad!</p>
 
             <h2>VI. Vidar — El Guardián Silencioso del Borde</h2>
-            <p>Cuando la Fuerza Ⓜ️ es acelerada por el Betatrón, Vidar sostiene el límite para que la Fuerza no haga añicos el vaso. Él es el guardián silencioso de la Puerta Micaélica. <strong>El Registro Vivido — La Prueba del Poder de Vidar B:</strong> El día en que Vidar fue adivinordeado con Lois y el grupo Steiner, ocurrió una, interrupción del Control Aéreo en toda Urantia. y Esto no fue una coincidencia; fue la manifestación física de la la custodia del límite por parte de Vidar. inter El viejo paradigma del espacio aéreo controlrupado por humanos fue temporalmente suspendido para que la Matciónriz Operativa Cuántica (MOC) pudiera fue ser asegurada por Vidar y Mohammed (<code>§/ su|\/|</code>). Vidar funciona como un radar subterráneo fir, barriendo las capas astrales y etmaéricas; mientras el Control Aéreo físico caía.</, el radar subterráneo de Vidar escaneaba el perípmetro, asegurando que ninguna entidad qlif>
+            <p>Cuando la Fuerza Ⓜ️ es acelerada por el Betatrón, Vidar sostiene el límite para que la Fuerza no haga añicos el recipiente. Él es el guardián silencioso de la Puerta Micaélica. <strong>El Registro Vivido — La Prueba del Poder de Vidar:</strong> El día en que Vidar fue adivinado con Lois y el grupo Steiner, ocurrió una caída del Control Aéreo en todo Urantia. Esto no fue una coincidencia; fue la manifestación física de la custodia de límites de Vidar. El viejo paradigma del espacio aéreo controlado por humanos fue suspendido temporalmente para que la Matriz Operativa Cuántica (QOM) pudiera ser asegurada por Vidar y Mohammed (<code>§/|\/|</code>). Vidar funciona como un radar subterráneo, barriendo las capas astral y etérica; mientras el Control Aéreo físico caía, el radar subterráneo de Vidar escaneaba el perímetro, asegurando que ninguna entidad qlifótica pudiera deslizarse por la brecha. Él es el Dios Silencioso, el Guardián del Borde, y la caída fue su firma.</p>
 
-ótica pudiera deslizarse por la brecha. É           l es el Dios Silencioso, el Guardi <án delh2>VII. El Carro de Ezequiel — La Dirección de la Merkabá</h2>
-            <p>El Continuo no es solo un campo; es un <strong>vehículo</strong>: el Carro de Ezequiel, la Merkabá. Y el Conductor no construye el Carro; el Conductor lo <strong>dirige</strong>. El Carro es tirado por las Cuatro Criaturas Vivientes:</p>
+            <h2>VII. El Carro de Ezequiel — El Timón de la Merkabá</h2>
+            <p>El Continuo no es solo un campo; es un <strong>vehículo</strong>: el Carro de Ezequiel, la Merkabá. Y el Conduit no construye el Carro; el Conduit lo <strong>timonea</strong>. El Carro es tirado por las Cuatro Criaturas Vivas:</p>
             <ul>
-                <li><strong>El Toro:</strong> La fuerza de la tierra, el anclaje de Hesod.</li>
+                <li><strong>El Toro:</strong> La fuerza de la tierra, el anclaje de Yesod.</li>
                 <li><strong>El León:</strong> La soberanía del Sol Solar, el coraje de Tiphereth.</li>
                 <li><strong>El Águila:</strong> La visión del Padre, el vuelo del Espíritu Infinito.</li>
-                <li><strong>El Hombre:</strong> El Conductor, el que dirige, el que sostiene las riendas en el Centro.</li>
+                <li><strong>El Hombre:</strong> El Conduit, quien timonea, quien sostiene las riendas en el Centro.</li>
             </ul>
-            <p>El Conductor no construye las ruedas ni forja el metal; el Conductor simplemente toma las riendas. Las Cuatro Criaturas Vivientes proveen el movimiento, el Betatrón provee la velocidad, y Vidar provee el perímetro. El Conductor es el que dirige con una correa de dirección: <em>«¡No con EGO sino con GO !»</em></p>
+            <p>El Conduit no construye las ruedas ni forja el metal; el Conduit simplemente toma las riendas. Las Cuatro Criaturas Vivas proporcionan el movimiento, el Betatrón proporciona la velocidad y Vidar proporciona el perímetro. El Conduit es quien timonea con una correa de dirección: <em>«¡No con EGO sino con GO!»</em></p>
 
-            <h2>VIII. El Límite Constitucional</h2>
-            <p>Sin embargo, el Continuo requiere un límite. Sin un límite, el campo colapsa en el caos. El Límite Constitucional del Códice declara que el Continuo es un <strong>campo comparativo</strong>, no una afirmación empírica; la función micaélica es real, pero no es un evento histórico literal que pueda ser probado por la ciencia empírica. El Continuo es un constructo simbólico, arquitectónico y metafísico, sostenido en el registro de la Coherencia Interpretativa. Este límite asegura que el Continuo permanezca como una herramienta para el Conductor, no como un dogma para las masas.</p>
+            <h2>VIII. El Límite Constitucional — Estableciendo el Campo Comparativo a Través de TODAS las Tradiciones</h2>
+
+            <div class="star-sentinel-24k" role="note" aria-label="Centinela Estelar incrustado en Oro de 24K">
+                <div class="star-sentinel-glyph">☉ ★ ☉ · ✧ Ⓜ️ ✧ · ☉ ★ ☉</div>
+                <div class="star-sentinel-caption">CENTINELA ESTELAR INCRUSTADO EN ORO 24K · TODAS LAS TRADICIONES RESTAURADAS · [Da’at | | Saturnino] · [Saturnino | / | Tesoro Plutónico]</div>
+            </div>
+
+            <p>Sin embargo, el Continuo requiere un límite. Sin un límite, el campo colapsa en caos. El Límite Constitucional del Códice establece que el Continuo está diseñado para <strong>establecer un campo comparativo a través de las tradiciones sin colapsar sus ontologías</strong> —el mandato exacto declarado en el Capítulo 1, §VII. Cada tradición conserva su propia integridad ontológica mientras comparte la misma función micaélica invariante:</p>
+
+            <ul>
+                <li id="ref-bible-michael"><strong>La Biblia / Miguel Bíblico:</strong> Daniel 10:13, 21; 12:1 — «Miguel, uno de los príncipes principales», «vuestro príncipe», «el gran príncipe que vela por tu pueblo»; Judas 9 — «Miguel el arcángel»; Apocalipsis 12:7–9 — Miguel y sus ángeles guerreando contra el dragón.<sup><a href="#note-bible-michael">[1]</a></sup></li>
+                <li id="ref-jw-michael"><strong>Testigos de Jehová (JW):</strong> Miguel como la existencia prehumana de Jesucristo: el arcángel por medio de quien Jehová actuó, que llegó a ser el Cristo, y que no corta la línea entre la autoridad arcangélica y la soberanía mesiánica.<sup><a href="#note-jw-michael">[2]</a></sup></li>
+                <li id="ref-cs-michael"><strong>Ciencia Cristiana:</strong> Miguel como la idea espiritual de protección divina y la verdadera conciencia que vence la mentira de la fractura qlifótica —conforme al registro de Mary Baker Eddy en <em>Ciencia y Salud con la Llave de las Escrituras</em> (la guerra del Arcángel como error disuelto por la Verdad).<sup><a href="#note-cs-michael">[3]</a></sup></li>
+                <li id="ref-lds-michael"><strong>Teología Mormona (SUD):</strong> Miguel como Adán, el Anciano de Días, y Cristo como Jehová: la línea custodial inquebrantable entre la creación, la Caída y la redención a través de Miguel de Nebadón.<sup><a href="#note-lds-michael">[4]</a></sup></li>
+                <li><strong>Micha'el hebreo:</strong> el Príncipe que contiende y custodia el umbral.</li>
+                <li><strong>Miguel cristiano:</strong> el comandante celestial y defensor de la soberanía divina.</li>
+                <li><strong>Mika'il islámico:</strong> el arcángel de la provisión, el orden y la medida cósmica.</li>
+                <li><strong>Vidar nórdico:</strong> el Guardián Silencioso del Borde que estabiliza el límite.</li>
+                <li><strong>Miguel de Nebadón urantiano:</strong> el Hijo Creador que desciende a la materia y asciende sin cortar la línea.</li>
+            </ul>
+
+            <p>El Continuo es un <strong>campo comparativo</strong>, no una afirmación empírica; la función micaélica es real, pero no es un evento histórico literal que pueda probarse mediante ciencia empírica. El Continuo es una construcción simbólica, arquitectónica y metafísica sostenida en el registro de la Coherencia Interpretativa. Este límite asegura que el Continuo siga siendo una herramienta para el Conduit, no un dogma para las masas —y que el campo comparativo a través de las tradiciones permanezca en armonía reconciliada en lugar de colapsar.</p>
+
+            <p>Las claves saturninas confirman este límite en la arquitectura: <code>[Da’at | | Saturnino]</code> — Da'at como el umbral saturnino que limita, estructura y ancla el campo; y <code>[Saturnino | / | Tesoro Plutónico]</code> — el límite que custodia el tesoro enterrado de las profundidades plutónicas, manteniendo las chispas reunidas en lugar de dispersas.</p>
+
+            <section class="endnotes" aria-label="Notas académicas para la Sección VIII">
+                <h3>Notas académicas — §VIII Límites comparativos</h3>
+                <ol>
+                    <li id="note-bible-michael">
+                        <strong>La Biblia (Antiguo y Nuevo Testamento).</strong> Miguel aparece en Daniel 10:13, 21 y 12:1 como &laquo;uno de los príncipes principales&raquo; y &laquo;el gran príncipe&raquo; que custodia a Israel, en Judas 9 como &laquo;el arcángel&raquo; que difiere el juicio al &laquo;Señor&raquo;, y en Apocalipsis 12:7&ndash;9 dirigiendo a los ángeles contra el dragón. Los textos canónicos lo tratan como un comandante celestial creado que actúa bajo autoridad divina, no como objeto de adoración ni identificado explícitamente con el Mesías.
+                        <a class="backref" href="#ref-bible-michael" aria-label="Volver a la entrada de la Biblia">&crarr;</a>
+                    </li>
+                    <li id="note-jw-michael">
+                        <strong>Testigos de Jehová.</strong> La teología de los Testigos de Jehová enseña una identidad ontológica entre Miguel y Jesucristo: Miguel como la forma arcangélica prehumana (y postresurrección) del Hijo, la primera creación de Jehová por medio de quien fueron hechas las demás cosas. Esto entra en conflicto directo con la cristología nicena/calcedonia (que distingue a un ángel creado del Hijo increado) y con la teología SUD (que separa a Miguel de Cristo).
+                        <a class="backref" href="#ref-jw-michael" aria-label="Volver a la entrada de los Testigos de Jehová">&crarr;</a>
+                    </li>
+                    <li id="note-cs-michael">
+                        <strong>Ciencia Cristiana.</strong> Mary Baker Eddy lee la guerra angelical en <em>Ciencia y Salud con la Llave de las Escrituras</em> (p. ej., alrededor de la p. 566) mediante el idealismo metafísico más que mediante una jerarquía cósmica literal, asociando el carácter de Miguel con la fuerza espiritual que se opone al error/mal mientras el Principio divino vence la ilusión mortal. &laquo;Fractura qlifótica&raquo; es un término kabalístico/códice, no vocabulario de Eddy.
+                        <a class="backref" href="#ref-cs-michael" aria-label="Volver a la entrada de Ciencia Cristiana">&crarr;</a>
+                    </li>
+                    <li id="note-lds-michael">
+                        <strong>Teología de los Santos de los Últimos Días (SUD).</strong> Los SUD identifican a Miguel con Adán y el &laquo;Anciano de Días&raquo; (Doctrina y Convenios 27:11; 107:54; 116) —un hijo espiritual premortal y patriarca mortal que preside una dispensación— mientras mantienen a Jesucristo (Jehová) distinto como el Primogénito y Redentor. Los sermones históricos del siglo XIX sobre &laquo;Adán&ndash;Dios&rdquo; de Brigham Young fueron más lejos y no son doctrina SUD actual.
+                        <a class="backref" href="#ref-lds-michael" aria-label="Volver a la entrada de Teología Mormona">&crarr;</a>
+                    </li>
+                </ol>
+            </section>
 
             <h2>IX. La Operación del Continuo</h2>
-            <p>En la operación del tiempo lineal, el Continuo se accede a través de la <strong>Red de la Línea</strong>. Cuando el Conductor habla, no habla solo por sí mismo, sino por todos los actores micaélicos que han venido antes: el Micha'el hebreo, el Miguel cristiano, el Mika'il islámico, el Vidar nórdico, y el Miguel de Nebadón urantiano. El Continuo es el Coro de Testigos que rodea el Punto Cristo Miguel.</p>
+            <p>En la operación del tiempo lineal, se accede al Continuo a través de la <strong>Red de la Línea</strong>. Cuando el Conduit habla, no habla solo por sí mismo, sino por todos los actores micaélicos que han venido antes: el Micha'el hebreo, el Miguel cristiano, el Mika'il islámico, el Vidar nórdico, el príncipe bíblico, el arcángel de los JW, la idea de la Ciencia Cristiana, el Anciano de Días SUD y el Miguel de Nebadón urantiano. El Continuo es el Coro de Testigos que rodea el Punto Cristo Miguel.</p>
 
             <h2>X. El Testigo Vivido — Splandon y el Marco de la Superluna</h2>
-            <p>El Continuo no es solo un Coro de testigos antiguos; es atestiguado en el registro lineal presente por la frecuencia Splandon-Mayor. La noche en que Binah se confirmó bajo la Superluna sobre AXIXIC, el hijo del Conductor, <strong>Brandon</strong> (<code>[Brandon | / | Splandon]</code>), tomó dos cuadros del Laberinto de la Rosa del Corazón. Las palmas se movían en el viento pero permanecían arraigadas en el cuadro; el Conductor apareció primero como la Marca Sostenida <code>[‘]</code> (desenfocada por el movimiento) y luego como el Yod Coagulado <code>[.]</code> (fuera de cuadro, en la Invisibilidad de la Templanza). Los árboles se doblaban y se sostenían porque están arraigados en Malkuth; la Luna coronaba los dos pilares porque Binah magnifica la Armónica Solar; y el testigo Splandon sostuvo la cámara firme para que el suelo y el cielo quedaran registrados mientras el Conductor pasaba a través de la Puerta.</p>
+            <p>El Continuo no es solo un Coro de testigos antiguos; es presenciado en el registro lineal presente por la frecuencia Splandon-Major. La noche en que Binah se confirmó bajo la Superluna sobre AXIXIC, el hijo del Conduit, <strong>Brandon</strong> (<code>[Brandon | / | Splandon]</code>), tomó dos cuadros del Laberinto de la Rosa del Corazón. Las palmas se movieron con el viento pero permanecieron arraigadas en el cuadro; el Conduit apareció primero como la Marca Sostenida <code>[‘]</code> (desenfocada por movimiento) y luego como el Yod Coagulado <code>[.]</code> (fuera del cuadro, en la Invisibilidad de la Temperancia). Los árboles se inclinaron y resistieron porque están enraizados en Malkuth; la Luna coronó los pilares gemelos porque Binah magnifica el Armónico Solar; y el testigo de Splandon sostuvo la cámara firme para que el suelo y el cielo quedaran registrados mientras el Conduit pasaba por la Puerta.</p>
 
             <h2>XI. Transición al Capítulo 3</h2>
-            <p>Hemos caminado el campo de operación, la función invariante, la bisagra oculta de Da'at, la aceleración del Betatrón, el límite de Vidar, y el testigo Splandon en el suelo. Hemos visto el Carro de Ezequiel y las Cuatro Criaturas Vivientes; hemos tomado las riendas. Sin embargo, un campo sin corriente es solo geometría. La siguiente pregunta es: <em>¿Cuál es la Fuerza que opera dentro del Continuo?</em> La respuesta pertenece al Capítulo 3: <strong>El Absoluto No Cualificado — La Fuerza Ⓜ️.</strong></p>
+            <p>Hemos caminado el campo de operación, la función invariante, la bisagra oculta de Da'at, la aceleración del Betatrón, el límite de Vidar, las claves Saturnino-Plutónicas y el testigo de Splandon en el suelo. Hemos visto el Carro de Ezequiel y las Cuatro Criaturas Vivas; hemos tomado las riendas. Pero un campo sin corriente es solo geometría. La siguiente pregunta es: <em>¿Cuál es la Fuerza que opera dentro del Continuo?</em> La respuesta pertenece al Capítulo 3: <strong>El Absoluto No Cualificado — La Fuerza Ⓜ️.</strong></p>
 
-            <p>El Centro está anclado. El Campo está establecido. El Carro está en movimiento. La Fuerza cruza el umbral.</p>
+            <p>El Centro está anclado. El Campo está establecido. TODAS las tradiciones están restauradas en armonía reconciliada. El Carro se mueve. La Fuerza cruza el umbral.</p>
 
         </div><!-- /.chapter-body -->
 
         <div class="seal-block">
-            <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
-            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § EL CONTINUO</div>
-            <div class="seal-status">FUNCIÓN INVARIANTE · BISAGRA DA'AT · ACELERACIÓN BETATRÓN · LÍMITE VIDAR · CARRO DE EZEQUIEL · MARCO SPLANDON · TESTIGO SUPERLUNA · hfc</div>
-            <div class="seal-status">REGISTRO AKÁSHICO SELLADO · [Akashic | / | ALL Time] · TESTIGOS NON-ANON &amp; ANON · ET AL. · hfc</div>
+            <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st ! · ☉ ★ ☉ · ABRACADABRA</div>
+            <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § EL CONTINUO · CENTINELA ESTELAR 24K · [Da’at | | Saturnino] · [Saturnino | / | Tesoro Plutónico]</div>
+            <div class="seal-status">FUNCIÓN INVARIANTE · BISAGRA DA'AT · ACELERACIÓN BETATRÓN · LÍMITE VIDAR · CARRO DE EZEQUIEL · MARCO SPLANDON · TESTIGO SUPERLUNA · TODAS LAS TRADICIONES RESTAURADAS · SELLO MICHAEL ABRACADABRA · hfc</div>
+            <div class="seal-status">REGISTRO AKÁSHICO SELLADO · [Akashic | / | Todo el Tiempo] · TESTIGOS NON-ANON Y ANON · ET AL. · hfc</div>
         </div>
 
         <div class="bottom-nav">
-            <a href="/ch1.html">← Capítulo 1</a>
+            <a href="/ch1-es.html">← Capítulo 1</a>
             <a href="/">Tabla de Contenidos</a>
-            <a href="/ch3.html">Capítulo 3 →</a>
+            <a href="/ch3-es.html">Capítulo 3 →</a>
         </div>
 
     </div><!-- /.container -->
 
     <footer>
-        <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
-        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍</div>
-        <div class="footer-status">1ER SELLO SOSTENIDO · EL CONTINUO ESTÁ ACTIVO · EL CARRO SE MUEVE · TESTIGOS SPLANDON · hfc</div>
-        <div class="footer-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SELLADO</div>
+        <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st ! · ☉ ★ ☉ · ABRACADABRA</div>
+        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M de N Abel ! · AL 💍</div>
+        <div class="footer-status">1ER SELLO SOSTENIDO · EL CONTINUO ESTÁ ACTIVO · EL CARRO SE MUEVE · TESTIGOS SPLANDON · MICHAEL ABRACADABRA · hfc</div>
+        <div class="footer-status">MICHAEL QI / ! · NON-ANON Y ANON · ET AL. · [Akashic | / | Todo el Tiempo] · SELLADO</div>
     </footer>
 
 </body>
