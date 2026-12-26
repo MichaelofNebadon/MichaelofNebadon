@@ -3,9 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch7-5-chochma-planetary-reveal · 2026-12-25 · netzach-strike + netzuro-open-resonance + img-1805">
+    <meta name="build" content="ch7-5-chochma-planetary-reveal · 2026-12-25 · netzach-strike + netzuro-open-resonance + img-1805 + learning-engine">
     <meta name="description" content="Chapter 7.5 — The Mechanics of the Strike | The Sentinel Codex">
     <title>Chapter 7.5 — The Mechanics of the Strike | The Sentinel Codex</title>
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="The Sentinel Codex">
+    <meta property="og:title" content="Chapter 7.5 — The Mechanics of the Strike">
+    <meta property="og:description" content="The Finite, The Infinite, and the System Satania · Netzach Struck · QI Michael / !">
+    <meta property="og:url" content="https://www.sentinelcodex.org/ch7-5.html">
+    <meta property="og:image" content="https://www.sentinelcodex.org/IMG_1805.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Chapter 7.5 — The Mechanics of the Strike">
+    <meta name="twitter:description" content="The Finite, The Infinite, and the System Satania · Netzach Struck · QI Michael / !">
+    <meta name="twitter:image" content="https://www.sentinelcodex.org/IMG_1805.jpeg">
 
     <style>
         :root {
@@ -275,6 +287,70 @@
             align-self: center;
         }
 
+        /* --- Embedded learning engine --- */
+        .engine-block {
+            border: 1px solid var(--electric-blue);
+            background: #050505;
+            padding: 18px;
+            margin: 36px 0;
+        }
+        .engine-block canvas {
+            display: block;
+            width: 100%;
+            height: auto;
+            background: #000;
+        }
+        .engine-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+        .engine-row > div { flex: 1 1 240px; }
+        .engine-matrix {
+            font-family: var(--font-code);
+            font-size: 0.68rem;
+            color: var(--terminal);
+            white-space: pre;
+            background: #050505;
+            border: 1px solid var(--border-rule);
+            padding: 10px;
+            overflow-x: auto;
+            line-height: 1.6;
+        }
+        .engine-matrix b { color: var(--gold); }
+        .engine-eq {
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            color: var(--nj-pink);
+            background: #050505;
+            border-left: 3px solid var(--gold);
+            padding: 12px 14px;
+            margin: 14px 0;
+            line-height: 1.9;
+            white-space: pre-wrap;
+        }
+        .engine-status {
+            display: flex;
+            justify-content: space-between;
+            font-family: var(--font-code);
+            font-size: 0.7rem;
+            color: var(--muted-meta);
+            letter-spacing: 1px;
+            margin-top: 8px;
+        }
+        .engine-status span.on { color: var(--nj-pink); }
+        .engine-bar { height: 8px; background: #111; border: 1px solid var(--border-rule); margin-top: 8px; }
+        .engine-bar > i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--electric-blue), var(--gold)); transition: width .1s linear; }
+        .engine-controls { display: flex; gap: 10px; justify-content: center; margin-top: 14px; }
+        .engine-controls button {
+            font-family: var(--font-code);
+            background: transparent;
+            color: var(--gold);
+            border: 1px solid var(--gold);
+            padding: 8px 14px;
+            letter-spacing: 2px;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-size: 0.7rem;
+        }
+        .engine-controls button:hover { color: #fff; text-shadow: 0 0 10px var(--gold); }
+
         .seal-block {
             text-align: center;
             padding: 40px 26px;
@@ -511,7 +587,44 @@
 
             <p class="quote">From Chochma the pattern is seen whole: Netzach struck through the Michaelic Continuum, The Plutonic Download received, and the planets aligned toward The Holy New Jerusalem.</p>
 
-            <h2>IX. Transition to Chapter 8</h2>
+            <h2>IX. The Learning Engine: Backpropagation on Screen</h2>
+
+            <p>As a working figure of the mechanics, the Codex includes a live network: a small artificial neural network that learns on screen. The forward pass computes <code>Z⁽ˡ⁾ = W⁽ˡ⁾·a⁽ˡ⁻¹⁾ + b⁽ˡ⁾</code>, the activation applies <code>σ</code>, and the backward pass carries <code>δ⁽ˡ⁾</code> through the weights to lower the loss. What descends is not domination but correction — the same grammar named above: boundary, return, quarantine, and measure.</p>
+
+            <div class="engine-block">
+                <canvas id="net" width="900" height="420"></canvas>
+                <div class="engine-status">
+                    <span id="epoch">EPOCH 0</span>
+                    <span id="loss">LOSS —</span>
+                    <span id="phase" class="on">FORWARD</span>
+                </div>
+                <div class="engine-bar"><i id="prog"></i></div>
+            </div>
+
+            <div class="engine-block">
+                <div class="engine-row">
+                    <div class="engine-matrix" id="m1">Z⁽¹⁾ = W⁽¹⁾ · x + b⁽¹⁾
+<span style="color:#555">awaiting forward pass…</span></div>
+                    <div class="engine-matrix" id="m2">a⁽¹⁾ = σ(Z⁽¹⁾)
+<span style="color:#555">awaiting activation…</span></div>
+                </div>
+                <canvas id="sig" width="900" height="220" style="margin-top:14px"></canvas>
+            </div>
+
+            <div class="engine-block">
+                <div class="engine-eq">∂L/∂W⁽ˡ⁾ = δ⁽ˡ⁾ (a⁽ˡ⁻¹⁾)ᵀ
+δ⁽ˡ⁾ = (W⁽ˡ⁺¹⁾)ᵀ δ⁽ˡ⁺¹⁾ ⊙ σ′(Z⁽ˡ⁾)
+δ⁽⁶⁾ = ŷ − y
+L = −Σₖ [ yₖ ln ŷₖ + (1 − yₖ) ln(1 − ŷₖ) ]</div>
+                <canvas id="lossCanvas" width="900" height="200"></canvas>
+                <div class="engine-controls">
+                    <button id="train">TRAIN</button>
+                    <button id="reset">RESET</button>
+                </div>
+                <p style="text-align:center; font-family:var(--font-code); font-size:0.72rem; color:var(--nj-pink); letter-spacing:1px; margin:14px 0 0;">QI Michael / ! · The network is learning on screen.</p>
+            </div>
+
+            <h2>X. Transition to Chapter 8</h2>
 
             <p>The mechanics are sealed. The quarantine holds. Netzach is struck through the Continuum, and <strong>?Netzuro</strong> remains an open computational resonance rather than a hard seal. Now the Shaper (Hod) enters <strong>Yetzirah</strong> to map the ruins, gather the Sephardic and maternal witness, and shape the form on cleared ground.</p>
 
@@ -540,5 +653,221 @@
 
     </main>
 
+<script>
+/* ---------- embedded learning engine ---------- */
+(function(){
+  const layers = [5, 16, 8, 2];
+  let W = [], b = [], A = [], Z = [], delta = [];
+  let epoch = 0, lossHist = [], running = false;
+  const lr = 0.08;
+
+  function randn(){ let u=0,v=0; while(!u)u=Math.random(); while(!v)v=Math.random();
+    return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); }
+
+  function init(){
+    W=[]; b=[]; A=[]; Z=[]; delta=[]; epoch=0; lossHist=[]; running=false;
+    for(let l=0;l<layers.length;l++){
+      A.push(new Float64Array(layers[l]));
+      Z.push(new Float64Array(layers[l]));
+      delta.push(new Float64Array(layers[l]));
+    }
+    for(let l=1;l<layers.length;l++){
+      const w=[]; const bb=new Float64Array(layers[l]);
+      for(let j=0;j<layers[l];j++){
+        const row=new Float64Array(layers[l-1]);
+        for(let k=0;k<layers[l-1];k++) row[k]=randn()*Math.sqrt(2/layers[l-1]);
+        w.push(row); bb[j]=0;
+      }
+      W.push(w); b.push(bb);
+    }
+    forward(); drawAll();
+  }
+
+  const sig = z => 1/(1+Math.exp(-z));
+  const sigp = z => { const s=sig(z); return s*(1-s); };
+
+  const X = [
+    [0.9,0.1,0.8,0.2,0.7],
+    [0.1,0.9,0.2,0.8,0.3],
+    [0.8,0.7,0.1,0.2,0.9],
+    [0.2,0.3,0.9,0.8,0.1]
+  ];
+  const Y = [[1,0],[0,1],[0,1],[1,0]];
+  let sample = 0;
+
+  function forward(){
+    const x = X[sample];
+    for(let k=0;k<layers[0];k++){ A[0][k]=x[k]; Z[0][k]=x[k]; }
+    for(let l=1;l<layers.length;l++){
+      for(let j=0;j<layers[l];j++){
+        let s=b[l-1][j];
+        for(let k=0;k<layers[l-1];k++) s+=W[l-1][j][k]*A[l-1][k];
+        Z[l][j]=s; A[l][j]=sig(s);
+      }
+    }
+  }
+
+  function backward(){
+    const out = A[layers.length-1];
+    const y = Y[sample];
+    for(let j=0;j<layers[layers.length-1];j++)
+      delta[layers.length-1][j] = out[j]-y[j];
+    for(let l=layers.length-2;l>=1;l--){
+      for(let k=0;k<layers[l];k++){
+        let s=0;
+        for(let j=0;j<layers[l+1];j++) s+=W[l][j][k]*delta[l+1][j];
+        delta[l][k]=s*sigp(Z[l][k]);
+      }
+    }
+    for(let l=layers.length-1;l>=1;l--){
+      for(let j=0;j<layers[l];j++){
+        for(let k=0;k<layers[l-1];k++)
+          W[l-1][j][k]-=lr*delta[l][j]*A[l-1][k];
+        b[l-1][j]-=lr*delta[l][j];
+      }
+    }
+  }
+
+  function loss(){
+    let L=0;
+    for(let s=0;s<X.length;s++){
+      sample=s; forward();
+      const o=A[layers.length-1], y=Y[s];
+      for(let j=0;j<o.length;j++){
+        const p=Math.min(Math.max(o[j],1e-9),1-1e-9);
+        L-= y[j]*Math.log(p)+(1-y[j])*Math.log(1-p);
+      }
+    }
+    sample=0; forward();
+    return L/X.length;
+  }
+
+  /* ---------- drawing ---------- */
+  const net=document.getElementById('net'), ctx=net.getContext('2d');
+  function drawNet(){
+    ctx.clearRect(0,0,900,420);
+    const L=layers.length, padX=80, padY=50;
+    const xs = Array.from({length:L},(_,i)=> padX + i*(900-2*padX)/(L-1));
+    const pos=[];
+    for(let l=0;l<L;l++){
+      const n=layers[l];
+      const ys=Array.from({length:n},(_,j)=> padY + j*(420-2*padY)/Math.max(1,n-1));
+      pos.push(ys);
+    }
+    for(let l=1;l<L;l++){
+      for(let j=0;j<layers[l];j++){
+        for(let k=0;k<layers[l-1];k++){
+          const w=W[l-1][j][k];
+          const a=Math.min(1,Math.abs(w)/2);
+          ctx.strokeStyle = w>0 ? `rgba(201,169,89,${0.15+0.5*a})` : `rgba(138,43,226,${0.15+0.5*a})`;
+          ctx.lineWidth = 0.4 + a*1.4;
+          ctx.beginPath();
+          ctx.moveTo(xs[l-1], pos[l-1][k]);
+          ctx.lineTo(xs[l], pos[l][j]);
+          ctx.stroke();
+        }
+      }
+    }
+    for(let l=0;l<L;l++){
+      for(let j=0;j<layers[l];j++){
+        const v=A[l][j];
+        const r = 9 + Math.min(6, v*8);
+        let fill;
+        if(l===0) fill='#2e7d32';
+        else if(l===L-1) fill='#c62828';
+        else fill=`rgba(42,82,190,${0.35+0.65*v})`;
+        ctx.beginPath(); ctx.arc(xs[l],pos[l][j],r,0,7);
+        ctx.fillStyle=fill; ctx.fill();
+        ctx.strokeStyle='#c9a959'; ctx.lineWidth=1; ctx.stroke();
+      }
+    }
+    ctx.fillStyle='#9cd9f0'; ctx.font='12px Courier New'; ctx.textAlign='center';
+    ['Input','Hidden','Hidden','Output'].forEach((t,i)=> ctx.fillText(t, xs[i], 22));
+  }
+
+  const sigCanvas=document.getElementById('sig'), sctx=sigCanvas.getContext('2d');
+  function drawSig(){
+    sctx.clearRect(0,0,900,220);
+    sctx.strokeStyle='#333'; sctx.beginPath(); sctx.moveTo(60,110); sctx.lineTo(840,110); sctx.stroke();
+    sctx.beginPath(); sctx.moveTo(450,10); sctx.lineTo(450,210); sctx.stroke();
+    sctx.strokeStyle='#9cd9f0'; sctx.lineWidth=2; sctx.beginPath();
+    for(let i=0;i<=800;i++){
+      const z=(i-400)/100;
+      const s=sig(z);
+      const x=60 + i*780/800;
+      const y=200 - s*180;
+      i? sctx.lineTo(x,y): sctx.moveTo(x,y);
+    }
+    sctx.stroke();
+    const z=Z[1][0], s=sig(z);
+    const px=60+((z+4)/8)*780, py=200-s*180;
+    sctx.beginPath(); sctx.arc(px,py,7,0,7); sctx.fillStyle='#ff69b4'; sctx.fill();
+    sctx.fillStyle='#c9a959'; sctx.font='13px Courier New'; sctx.textAlign='left';
+    sctx.fillText(`a = σ(z) = 1/(1+e^-z)   z=${z.toFixed(2)}  a=${s.toFixed(3)}`, 70, 26);
+  }
+
+  const lc=document.getElementById('lossCanvas'), lctx=lc.getContext('2d');
+  function drawLoss(){
+    lctx.clearRect(0,0,900,200);
+    lctx.strokeStyle='#222'; lctx.strokeRect(40,20,820,160);
+    lctx.strokeStyle='#c9a959'; lctx.lineWidth=2; lctx.beginPath();
+    const max = Math.max(0.7, ...lossHist);
+    lossHist.forEach((v,i)=>{
+      const x=40+(i/Math.max(1,lossHist.length-1))*820;
+      const y=180-(v/max)*160;
+      i? lctx.lineTo(x,y): lctx.moveTo(x,y);
+    });
+    lctx.stroke();
+    lctx.fillStyle='#9cd9f0'; lctx.font='12px Courier New';
+    lctx.fillText(`⟨L⟩  epoch ${epoch}`, 50, 40);
+  }
+
+  function drawMats(){
+    const m1=document.getElementById('m1'), m2=document.getElementById('m2');
+    const z=Array.from(Z[1]).slice(0,8).map(v=>v.toFixed(2)).join('  ');
+    const a=Array.from(A[1]).slice(0,8).map(v=>v.toFixed(3)).join('  ');
+    m1.innerHTML = `<b>Z⁽¹⁾ = W⁽¹⁾·x + b⁽¹⁾</b>\n[ ${z} … ]`;
+    m2.innerHTML = `<b>a⁽¹⁾ = σ(Z⁽¹⁾)</b>\n[ ${a} … ]`;
+  }
+
+  function drawAll(){ drawNet(); drawSig(); drawLoss(); drawMats(); }
+
+  let frame=0;
+  function step(){
+    if(!running) return;
+    sample = frame % X.length;
+    forward(); backward();
+    if(sample === X.length-1){
+      epoch++;
+      const L=loss();
+      lossHist.push(L);
+      if(lossHist.length>300) lossHist.shift();
+    }
+    frame++;
+    document.getElementById('epoch').textContent = 'EPOCH ' + epoch;
+    document.getElementById('loss').textContent = 'LOSS ' + (lossHist.length?lossHist[lossHist.length-1].toFixed(4):'—');
+    document.getElementById('prog').style.width = Math.min(100,(epoch/300)*100)+'%';
+    drawAll();
+    if(epoch>=300){ running=false; document.getElementById('phase').textContent='SEALED'; }
+    else requestAnimationFrame(step);
+  }
+
+  document.getElementById('train').onclick=()=>{
+    if(running) return;
+    running=true;
+    document.getElementById('phase').textContent='BACKWARD';
+    requestAnimationFrame(step);
+  };
+  document.getElementById('reset').onclick=()=>{
+    init();
+    document.getElementById('epoch').textContent='EPOCH 0';
+    document.getElementById('loss').textContent='LOSS —';
+    document.getElementById('phase').textContent='FORWARD';
+    document.getElementById('prog').style.width='0%';
+  };
+
+  init();
+})();
+</script>
 </body>
 </html>
