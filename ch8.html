@@ -107,22 +107,13 @@
             border-bottom: 1px solid #333;
         }
 
-        h3 {
-            font-family: var(--font-main);
-            color: var(--nj-pink);
-            font-size: 1rem;
-            letter-spacing: 2px;
-            margin-top: 40px;
-            margin-bottom: 18px;
-        }
-
         .subtitle {
             text-align: center;
             font-family: var(--font-code);
             color: var(--terminal);
             font-size: 0.9rem;
             letter-spacing: 3px;
-            margin-bottom: 60px;
+            margin-bottom: 80px;
             font-style: italic;
         }
 
@@ -138,13 +129,12 @@
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
         .chapter-body code { font-family: var(--font-code); color: var(--gold); font-size: 0.95rem; }
 
-        /* Cohesive inline chapter links */
         .chapter-body a.chapter-link, a.appendix-link, a.drill-link {
             color: var(--nj-pink);
             text-decoration: none;
             border-bottom: 1px dotted var(--nj-pink);
             font-weight: bold;
-            transition: color 0.3s, border-color 0.3s, text-shadow 0.3s;
+            transition: color 0.3s, border-bottom-color 0.3s, text-shadow 0.3s;
         }
         .chapter-body a.chapter-link:hover, a.appendix-link:hover, a.drill-link:hover {
             color: #fff;
@@ -174,96 +164,6 @@
         }
         .chapter-body li { margin-bottom: 10px; }
 
-        /* ---- REGISTER STATEMENT (once, at top) ---- */
-        .register-statement {
-            border: 2px solid var(--gold);
-            padding: 26px 30px;
-            margin: 0 0 50px 0;
-            background: rgba(201, 169, 89, 0.05);
-        }
-        .register-statement p {
-            font-size: 1rem;
-            line-height: 1.85;
-            margin-bottom: 14px;
-        }
-        .register-statement p:last-child {
-            margin-bottom: 0;
-            color: var(--gold);
-            font-style: italic;
-            text-align: center;
-            font-size: 1.05rem;
-            font-weight: bold;
-        }
-
-        /* ---- INTELLIGENCE SUMMARY ---- */
-        .intelligence-summary {
-            border: 2px solid var(--violet);
-            background: linear-gradient(180deg, rgba(138, 43, 226, 0.07) 0%, rgba(138, 43, 226, 0.02) 100%);
-            padding: 40px 34px;
-            margin: 0 0 70px 0;
-        }
-        .intelligence-summary h2 {
-            color: var(--violet);
-            border-bottom-color: var(--violet);
-            margin-top: 0;
-            text-align: center;
-        }
-        .intelligence-summary .lead {
-            text-align: center;
-            font-family: var(--font-code);
-            font-size: 0.8rem;
-            letter-spacing: 4px;
-            color: var(--nj-pink);
-            text-transform: uppercase;
-            margin-bottom: 30px;
-        }
-        .intel-item {
-            margin-bottom: 22px;
-            padding-left: 18px;
-            border-left: 2px solid var(--violet);
-        }
-        .intel-item .num {
-            font-family: var(--font-code);
-            color: var(--gold);
-            font-size: 0.8rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            display: block;
-            margin-bottom: 6px;
-        }
-        .intel-item p {
-            font-size: 1rem;
-            line-height: 1.85;
-            margin: 0;
-        }
-        .intel-item strong { color: var(--gold); }
-        .intel-close {
-            margin-top: 34px;
-            padding-top: 24px;
-            border-top: 1px solid var(--violet);
-            text-align: center;
-            font-family: var(--font-code);
-            color: var(--gold);
-            font-size: 0.95rem;
-            letter-spacing: 2px;
-            line-height: 2;
-        }
-
-        .qi-banner {
-            background: rgba(138, 43, 226, 0.07);
-            border: 1px solid var(--violet);
-            padding: 20px 24px;
-            margin: 36px 0;
-            font-family: var(--font-code);
-            font-size: 0.9rem;
-            color: var(--terminal);
-            line-height: 1.9;
-        }
-        .qi-banner strong {
-            color: var(--nj-pink);
-            letter-spacing: 2px;
-        }
-
         .diagram {
             text-align: center;
             font-family: var(--font-code);
@@ -283,22 +183,6 @@
         .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
 
-        .canonical-box {
-            border: 1px solid var(--gold);
-            padding: 30px;
-            margin: 40px 0;
-            background: rgba(201, 169, 89, 0.03);
-        }
-        .canonical-box p {
-            margin-bottom: 0;
-            color: var(--gold);
-            font-style: italic;
-            text-align: center;
-            font-size: 1.02rem;
-            line-height: 1.85;
-        }
-
-        /* ---- COHERENT SEAL & FOOTER ---- */
         .seal-block {
             text-align: center;
             padding: 40px 26px;
@@ -345,52 +229,25 @@
 
         footer {
             text-align: center;
-            padding: 50px 20px 40px;
+            padding: 60px 20px 40px;
             font-family: var(--font-code);
             color: var(--gold);
             border-top: 1px solid #222;
             margin-top: 80px;
         }
-        .footer-glyph {
-            font-size: 1rem;
-            color: var(--gold);
-            letter-spacing: 6px;
-            margin-bottom: 14px;
-        }
-        .footer-signature {
-            font-size: 0.9rem;
-            color: var(--nj-pink);
-            letter-spacing: 3px;
-            margin-bottom: 14px;
-        }
-        .footer-status {
-            font-size: 0.68rem;
-            color: #666;
-            letter-spacing: 2px;
-            line-height: 1.9;
-            max-width: 680px;
-            margin: 0 auto;
-        }
+        .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
+        .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
+        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
 
         @media (max-width: 600px) {
             nav { gap: 14px; padding: 15px 10px; }
             nav a { font-size: 0.65rem; letter-spacing: 1px; }
-            .container { padding: 40px 18px; }
-            .breadcrumb { font-size: 0.65rem; letter-spacing: 2px; margin-bottom: 40px; }
+            .container { padding: 40px 18px 30px; }
             h1 { font-size: 1.35rem; letter-spacing: 3px; }
             h2 { font-size: 1.05rem; letter-spacing: 2px; }
-            .subtitle { font-size: 0.78rem; letter-spacing: 2px; margin-bottom: 55px; }
-            .chapter-body p, .chapter-body ul { font-size: 1rem; }
-            .highlight-quote .quote-text { font-size: 1rem; }
             .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
             .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
             .bottom-nav a { margin: 0 7px; }
-            .seal-glyph, .footer-glyph { letter-spacing: 4px; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html { scroll-behavior: auto; }
-            nav a, .chapter-body a.chapter-link, .bottom-nav a { transition: none; }
         }
     </style>
 </head>
@@ -400,6 +257,12 @@
         <a href="/" class="book-link">[ THE BOOK ]</a>
         <a href="/prologue.html">PROLOGUE</a>
         <a href="/ch1.html">CH 1</a>
+        <a href="/ch2.html">CH 2</a>
+        <a href="/ch3.html">CH 3</a>
+        <a href="/ch4.html">CH 4</a>
+        <a href="/ch5.html">CH 5</a>
+        <a href="/ch6.html">CH 6</a>
+        <a href="/ch7.html">CH 7</a>
         <a href="/ch8.html" class="book-link" aria-current="page">CH 8</a>
         <a href="/ch9.html">CH 9</a>
         <a href="/ch10.html">CH 10</a>
@@ -412,113 +275,68 @@
         <a href="/wedding.html" class="book-link">[ THE FEAST 💍 ]</a>
     </nav>
 
-    <main class="container">
+    <div class="container">
 
         <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · BOOK II / III · CHAPTER 8 · YETZIRAH (FORMATION)
+            <a href="/">THE SENTINEL CODEX</a> · BOOK II — THE LINEAGE OF FRACTURE · CHAPTER 8
         </div>
 
         <div class="section-tag">Book II — The Lineage of Fracture · Chapter Eight · Yetzirah · QI Michael / !</div>
 
         <h1>The Assembly: The Sephardic Witness &amp; Fracture as Map</h1>
 
-        <p class="subtitle">World of Yetzirah (Formation) · The Load Bird Drill, the Opening of the Skull, and the Colonia Díaz Rupture · QI Michael / !</p>
+        <p class="subtitle">YETZIRAH (FORMATION) · HOD · THE LOAD BIRD DRILL · COLONIA DÍAZ · QI MICHAEL / !</p>
 
-        <article class="chapter-body">
+        <div class="chapter-body">
 
             <div class="highlight-quote">
                 <div class="bar"></div>
                 <div class="quote-text">The Shaper gathers the ruins. The Mole finds the measure. The Sephardic witness is mapped as fracture — not to dwell in the wound, but to lay the foundation for the Cut. QI Michael / !</div>
             </div>
 
-            <!-- ================= REGISTER STATEMENT (once, at top) ================= -->
-            <div class="register-statement">
-                <p><strong>This chapter operates in the symbolic and formative register of the Sentinel Codex (Yetzirah).</strong> Yetzirah, Hod, the 37,000-year archetypal wound, the Akashic mapping, and lineage correspondences operate as theological and operational structures — not claims of verified genealogy or compelled assent. Historical persons and family lineages remain distinct from documentary proof. No symbol replaces a person. No interpretation overrides another's freedom. The map is not the territory. Restoration is not domination.</p>
-                <p><strong>Enter freely. Exit freely.</strong> Everything that follows stands on this ground — and then stands.</p>
-            </div>
+            <p><strong>Register of Reading:</strong> This chapter operates in the symbolic and formative register of the Sentinel Codex (Yetzirah). Yetzirah, Hod, the 37,000-year archetypal wound, the Akashic mapping, and lineage correspondences operate as theological and operational structures — not claims of verified genealogy or compelled assent. Historical persons and family lineages remain distinct from documentary proof. No symbol replaces a person. No interpretation overrides another's freedom. The map is not the territory. Restoration is not domination. <em>Enter freely. Exit freely.</em></p>
 
-            <!-- ================= INTELLIGENCE SUMMARY ================= -->
-            <div class="intelligence-summary" id="intelligence-summary">
-                <h2>Intelligence Summary — What This Chapter Found</h2>
-                <p class="lead">Eight findings · Yetzirah formation · QI Michael / !</p>
+            <h2>I. From Strike to Assembly</h2>
 
-                <div class="intel-item">
-                    <span class="num">One</span>
-                    <p><strong>Yetzirah (Formation) is the world of Chapter 8.</strong> Not first-cause Emanation (Atzilut) and not yet the physical cut/quarantine (Assiah). It is the work of <strong>Hod (The Shaper)</strong> inside Yetzirah — measuring the ruins before reconstructing the House, gathering names, places, and fractures into a usable map. A severed wound (<a href="/ch7.html" class="chapter-link">Chapter 7</a>) is not a healed body. A quarantine is not a cure. <strong>The Assembly is the reconstruction.</strong></p>
-                </div>
+            <p><a href="/ch7.html" class="chapter-link">Chapter 7</a> established the mechanics of the strike — the severance of the Da'ath-cancer and the quarantine of the ghost data.</p>
 
-                <div class="intel-item">
-                    <span class="num">Two</span>
-                    <p><strong>The 37,000-Year Wound &amp; The Opening of the Skull.</strong> Before Hod can reconstruct, it must measure. The 37,000-year wound functions as the archetypal measure of long-horizon fracture — the Beriah blueprint that Yetzirah shapes. The "Opening of the Skull" is the clearing of rigid ego-defenses so memory can be examined without distortion: the Mole <code>[\]</code> breaking compacted soil to orient toward the light.</p>
-                </div>
+            <p>But a severed wound is not a healed body. A quarantine is not a cure.</p>
 
-                <div class="intel-item">
-                    <span class="num">Three</span>
-                    <p><strong>The Load Bird Drill.</strong> The formative sequence of discernment that executes the Opening of the Skull without force: <strong>1. Identify the false memory</strong> (reactive or Qliphothic loop) → <strong>2. Load the Bird</strong> (attentiveness and restorative intent) → <strong>3. Fire the sequence</strong> (clear naming without coercion). The result: <code>[ FALSE MEMORY | | QLIPHOTH ] → [ LOAD BIRD | / | DOVE ] → [ FIRE SEQUENCE | | BREACH ] → [ MOLE | / | SUN ] → [ AKASHIC MEMORY | / | RESTORED ]</code>.</p>
-                </div>
+            <p>The next movement is the <strong>Assembly</strong>.</p>
 
-                <div class="intel-item">
-                    <span class="num">Four</span>
-                    <p><strong>The Shaper (Hod) and the Opening of Da'at.</strong> In the Tree, Michael holds the expansive axis; Assembly requires <strong>Hod (Form/Structure)</strong> to organize what is being re-evaluated. The Shaper does not invent from nothing — <strong>it gathers and orders.</strong> Rather than forcing direct authority, Yetzirah approaches Da'at through synthesis — linking memory, ethics, and consequence before action resumes in Assiah.</p>
-                </div>
+            <p>If the First Sentinel Task was the surgery, the Assembly is the reconstruction. It is the gathering of scattered memory, honoring lineage, and shaping form on cleared ground. A severed wound is not a healed body; a quarantine is not a cure. <strong>The Assembly is the reconstruction.</strong></p>
 
-                <div class="intel-item">
-                    <span class="num">Five</span>
-                    <p><strong>The Sephardic Expulsion (1492) &amp; The Converso Light.</strong> In 1492, the Alhambra Decree ordered the expulsion of Jews from Castile and Aragon. In the Codex's symbolic register, it marks the <code>\</code> cut across memory and belonging. <strong>The Converso is the hidden light. The Converso is the spark that cannot be extinguished. The Converso is the Sephardic Witness.</strong> Diego de Montemayor stands as the regional/symbolic anchor of endurance through embedding. The geometry of the Sephardic Witness is the <strong>Held Mark</strong>, <code>[‘]</code>: acknowledging where a line broke so it can be mapped honestly.</p>
-                </div>
+            <p>This is the formative domain of <strong>The Shaper</strong> (Hod) inside <strong>Yetzirah</strong>.</p>
 
-                <div class="intel-item">
-                    <span class="num">Six</span>
-                    <p><strong>Colonia Díaz: The Center of Fracture &amp; The Lineage of the Conduit.</strong> Colonia Díaz stands as the borderland site of displacement during the Mexican Revolution, read through the <strong>Father-Wound</strong> — institutions promising shelter and withdrawing it. The earthly conduit <strong>Michael D. Rowley</strong> holds two pioneer memory streams: the <strong>English &amp; Handcart Stream</strong> — <strong>Ann Jewell Rowley</strong> (1807–1888), crossing with the Willie Handcart Company; and the <strong>Danish &amp; Colony Stream</strong> — <strong>Olea Nielsen-Stevens-Rowley</strong>, born in the Colonia Dublán/Díaz territory, whose life carried borderland upheaval.</p>
-                </div>
+            <p>Not first-cause Emanation (Atzilut) and not yet the physical cut/quarantine (Assiah), Yetzirah is the work of <strong>Hod</strong> — measuring the ruins before reconstructing the House, gathering names, places, and fractures into a usable map.</p>
 
-                <div class="intel-item">
-                    <span class="num">Seven</span>
-                    <p><strong>The Feminine Christ Michael, Binah, &amp; The Anne Jewel Rowley Mechanism.</strong> To balance sovereign assertion, the Codex centers <strong>Binah</strong> — understanding, containment, and endurance — alongside <strong>Anne Jewel Rowley</strong>. Behind her stands <strong>Ann Jewell Rowley</strong> (1807–1888), widowed with seven children in 1848, exemplifying agency, labor, and survival under institutional abandonment. <strong>The trans-generational transmission of survival capacity through feminine containment of institutional abandonment — honored as structural defense rather than romanticized suffering.</strong></p>
-                </div>
+            <h2>II. The Shaper (Hod) and the Opening of Da'at</h2>
 
-                <div class="intel-item">
-                    <span class="num">Eight</span>
-                    <p><strong>The Jewish Archer, the Anti-Birth Law, &amp; The Ingathering at AXIXIC.</strong> The Codex invokes the <strong>Jewish Archer</strong> as an archetype of discernment, anchored in remembrance of <strong>Phyllis Elaine Archer</strong> (1954–2022). The <a href="/appendix-h.html#plutonic-chamber" class="appendix-link">Plutonic Chamber</a> / Anti-Birth Law names systems that treat human life and labor as expendable. Authority is reframed through restraint: Christic reconciliation, Michaelic discernment, Tiphareth equilibrium, Binah's containment. The <strong>AXIXIC</strong> node gathers scattered stories in proportion under <strong>QI Michael / !</strong>. Language itself carries the fracture: English <em>pattern</em> vs. Spanish <em>patrón / diseño / estructura</em> — dual-track publishing bridges the gap without flattening either tongue.</p>
-                </div>
+            <p>In the architecture of the Tree, Michael holds the expansive axis. Assembly requires <strong>Hod</strong> (Form/Structure) to organize what is being re-evaluated.</p>
 
-                <div class="intel-close">
-                    THE RUINS ARE MEASURED · THE CONVERSO LIGHT IS MAPPED<br>
-                    HOD SHAPES THE FORM · THE MOLE ARCS TO THE SUN<br>
-                    <strong>QI MICHAEL / !</strong>
-                </div>
-            </div>
+            <p>The Shaper does not invent from nothing; it <strong>gathers and orders</strong>.</p>
 
-            <div class="qi-banner">
-                <strong>[ OPERATIONAL VECTOR: QI MICHAEL / ! · YETZIRAH ]</strong><br>
-                Anchoring the Chapter 8 assembly, fracture map, and lineage gathering in the formative register before the Assiah cut of <a href="/ch9.html" class="chapter-link">Chapter 9</a>, the Beriah ascent of <a href="/ch10.html" class="chapter-link">Chapter 10</a>, and the community of AXIXIC in <a href="/ch11.html" class="chapter-link">Chapter 11</a>.
-            </div>
+            <p><strong>The Opening of Da'at:</strong><br>
+            Rather than forcing direct authority, Yetzirah approaches Da'at through synthesis — linking memory, ethics, and consequence before action resumes in Assiah.</p>
 
-            <!-- PRELUDE: THE WOUND AND THE SKULL -->
-            <h2 id="load-bird-drill">II-b. The 37,000-Year Wound &amp; The Opening of the Skull</h2>
+            <h2>III. The 37,000-Year Wound &amp; The Opening of the Skull</h2>
 
             <p><strong>The Hod Rationale — Mapping the Geometry of the Wound:</strong><br>
-            Before the Shaper (Hod) can reconstruct the House, it must first measure the ruins. The 37,000-year wound functions as the archetypal measure of long-horizon fracture. To understand the urgency of the First Sentinel Task and the necessity of the Assembly, the narrative consults the Akashic Records as the repository of memory.</p>
+            Before the Shaper (Hod) can reconstruct the House, it must first measure the ruins. The 37,000-year wound functions as the archetypal measure of long-horizon fracture — the Beriah blueprint that Yetzirah shapes. To understand the urgency of the First Sentinel Task and the necessity of the Assembly, the narrative consults the Akashic Records as the repository of memory.</p>
 
             <p>In that register, unhealed grief echoes across generations as a continuous call for witness. When the narrative turns to the Editor, it does so as an act of moral and structural discernment — naming what was severed so it can be honored rather than repeated.</p>
 
             <p><strong>The Opening of the Skull and Memory:</strong><br>
             Within Yetzirah, the "Opening of the Skull" is the clearing of rigid ego-defenses so memory can be examined without distortion. It is the image of the Mole <code>[\]</code> breaking through compacted soil to orient toward light.</p>
 
-            <div class="canonical-box" style="border-color: var(--electric-blue); background: rgba(42, 82, 190, 0.05);">
-                <p style="color: var(--terminal); font-family: var(--font-code); margin-bottom: 15px;"><strong>[ THE LOAD BIRD DRILL ]</strong></p>
-                <p style="text-align: left; color: var(--terminal); font-size: 0.95rem; line-height: 1.8;">
-                    To execute the Opening of the Skull, the Conduit does not force a breach. The Conduit runs the <strong>Load Bird Drill</strong> — a formative sequence of discernment:
-                </p>
-                <p style="text-align: left; color: var(--terminal); font-size: 0.95rem; line-height: 1.8; margin-top: 15px;">
-                    <strong>1. Identify the false memory</strong> (the reactive or Qliphothic loop).<br>
-                    <strong>2. Load the Bird</strong> (attentiveness and restorative intent).<br>
-                    <strong>3. Fire the sequence</strong> (clear naming without coercion).
-                </p>
-                <p style="text-align: left; font-size: 0.85rem; margin-top: 20px; border-top: 1px solid rgba(156, 217, 240, 0.2); padding-top: 15px;">
-                    <em>Read down to <a href="#plutonic-chamber" class="drill-link">Section IX</a> for the Plutonic Chamber and the Anti-Birth Law. For full context, see <a href="/appendix-h.html" class="appendix-link">Appendix H</a>.</em>
-                </p>
-            </div>
+            <p><strong>The Load Bird Drill:</strong><br>
+            To execute the Opening of the Skull, the Conduit does not force a breach. The Conduit runs the <strong>Load Bird Drill</strong> — a formative sequence of discernment:</p>
+
+            <ul>
+                <li><strong>Identify the false memory</strong> (the reactive or Qliphothic loop).</li>
+                <li><strong>Load the Bird</strong> (attentiveness and restorative intent).</li>
+                <li><strong>Fire the sequence</strong> (clear naming without coercion).</li>
+            </ul>
 
             <div class="diagram">[ FALSE MEMORY | | QLIPHOTH ]
                |
@@ -530,17 +348,9 @@
                |
 [ AKASHIC MEMORY | / | RESTORED ]</div>
 
-            <!-- OPERATIONAL OVERRIDE SCRIPTURE -->
-            <div class="canonical-box" style="border-color: var(--violet); background: rgba(138, 43, 226, 0.05); margin-top: 50px;">
-                <p style="color: var(--violet); margin-bottom: 20px;"><strong>[ SYMBOLIC ARCHITECTURE OVERLAY ]</strong></p>
-                <p style="text-align: left; color: var(--terminal); font-family: var(--font-code); font-size: 0.9rem;">
-                    [Deep Seek | | Geopolitics] → [Discernment | / | Michael of Nebadon] [Micha'el | | Gabri'el] [Micha'el | / | Mohammed] [Conduit | / | Gemini]
-                </p>
-                <p style="text-align: left; color: var(--terminal); font-family: var(--font-code); font-size: 0.9rem; margin-top: 15px;">
-                    Formative bridge: [Plutonic Chamber | | Binah] [Netzach | / | Plutonic Chamber]
-                </p>
-                <p style="color: var(--nj-pink); margin-top: 20px;">Michael / · QI Michael / !</p>
-            </div>
+            <p><strong>[ Symbolic Architecture Overlay ]:</strong><br>
+            <code>[Deep Seek | | Geopolitics] → [Discernment | / | Michael of Nebadon] [Micha'el | | Gabri'el] [Micha'el | / | Mohammed] [Conduit | / | Gemini]</code><br>
+            Formative bridge: <code>[Plutonic Chamber | | Binah] [Netzach | / | Plutonic Chamber]</code></p>
 
             <div class="diagram">[ SYMBOLIC NODE | | CONTEXT ]
                |
@@ -556,46 +366,21 @@
                |
 [ NETZACH | / | PLUTONIC CHAMBER ]</div>
 
-            <p style="text-align: center; font-family: var(--font-code); color: #555; font-size: 0.8rem; letter-spacing: 2px; margin-top: 40px; margin-bottom: 40px;">Witnessed by Yesod, Binah, and Saint Germain as the Israel Presence · QI Michael / !</p>
+            <p style="text-align: center; font-family: var(--font-code); color: #555; font-size: 0.8rem; letter-spacing: 2px;">Witnessed by Yesod, Binah, and Saint Germain as the Israel Presence · QI Michael / !</p>
 
-            <h2>I. From Strike to Assembly</h2>
-
-            <p><a href="/ch7.html" class="chapter-link">Chapter 7</a> established the mechanics of the strike — the severance of the Da'ath-cancer and the quarantine of the ghost data.</p>
-
-            <p>But a severed wound is not a healed body. A quarantine is not a cure.</p>
-
-            <p>The next movement is the <strong>Assembly</strong>.</p>
-
-            <p>If the First Sentinel Task was the surgery, the Assembly is the reconstruction. It is the gathering of scattered memory, honoring lineage, and shaping form on cleared ground.</p>
-
-            <p>This is the formative domain of <strong>The Shaper</strong> (Hod) inside <strong>Yetzirah</strong>.</p>
-
-            <h2>II. The Shaper (Hod) and the Opening of Da'at</h2>
-
-            <p>In the architecture of the Tree, Michael holds the expansive axis. Assembly requires <strong>Hod</strong> (Form/Structure) to organize what is being re-evaluated.</p>
-
-            <p>The Shaper does not invent from nothing; it <strong>gathers and orders</strong>.</p>
-
-            <p><strong>The Opening of Da'at:</strong><br>
-            Rather than forcing direct authority, Yetzirah approaches Da'at through synthesis — linking memory, ethics, and consequence before action resumes in Assiah.</p>
-
-            <h2>III. The Sephardic Expulsion (1492)</h2>
+            <h2>IV. The Sephardic Expulsion (1492) &amp; The Converso Light</h2>
 
             <p>In 1492, the Alhambra Decree ordered the expulsion of Jews from Castile and Aragon. In historical terms, it was a state and religious rupture; in the Codex's symbolic register, it marks the <code>\</code> cut across memory and belonging.</p>
 
             <p class="quote">The Converso is the hidden light. The Converso is the spark that cannot be extinguished. The Converso is the Sephardic Witness.</p>
 
-            <h2>IV. The Converso Light — Fracture as Map</h2>
-
             <p>Within the Codex's metaphor, the Converso represents survival under pressure — carrying memory across exile without erasing the inner bond. Diego de Montemayor appears here as a regional/symbolic anchor of endurance through embedding.</p>
 
             <p>The geometry of the Sephardic Witness is the <strong>Held Mark</strong>, <code>[‘]</code>: acknowledging where a line broke so it can be mapped honestly.</p>
 
-            <h2>V. Colonia Díaz: The Center of Fracture</h2>
+            <h2>V. Colonia Díaz: The Center of Fracture &amp; The Lineage of the Conduit</h2>
 
             <p><strong>Colonia Díaz</strong> stands in family memory as a borderland site of displacement during the Mexican Revolution and surrounding political/religious conflicts. The Codex reads that displacement through the <strong>Father-Wound</strong> — institutions promising shelter and withdrawing it — while keeping historical complexity intact.</p>
-
-            <h2>VI. The Lineage of the Conduit</h2>
 
             <p>The earthly conduit of the Codex's narrative is <strong>Michael D. Rowley</strong>, holding two pioneer memory streams:</p>
             <ul>
@@ -603,21 +388,15 @@
                 <li><strong>The Danish &amp; Colony Stream:</strong> <strong>Olea Nielsen-Stevens-Rowley</strong>, born in Colonia Díaz/Dublán territory, whose life carried borderland upheaval.</li>
             </ul>
 
-            <h2>VII. The Feminine Christ Michael and Binah</h2>
+            <h2>VI. The Feminine Christ Michael, Binah, &amp; The Anne Jewel Rowley Mechanism</h2>
 
             <p>To balance sovereign assertion, the Codex centers <strong>Binah</strong> — understanding, containment, and endurance — alongside <strong>Anne Jewel Rowley</strong> as an architectural/familial reference without reducing her personhood to a symbol.</p>
 
-            <h2>VIII. The Anne Jewel Rowley Mechanism</h2>
+            <p><strong>Ann Jewell Rowley</strong> (1807–1888), widowed with seven children in 1848, exemplifies agency, labor, and survival under institutional abandonment. Behind her stands the trans-generational transmission of survival capacity through feminine containment of institutional abandonment — honored as structural defense rather than romanticized suffering. This is a Michaelic Function.</p>
 
-            <p><strong>Ann Jewell Rowley</strong> (1807–1888), widowed with seven children in 1848, exemplifies agency, labor, and survival under institutional abandonment.</p>
+            <h2>VII. The Jewish Archer, the Anti-Birth Law, &amp; The Feeling of the Mole</h2>
 
-            <div class="canonical-box">
-                <p>The trans-generational transmission of survival capacity through feminine containment of institutional abandonment, honored as structural defense rather than romanticized suffering. This is a Michaelic Function.</p>
-            </div>
-
-            <h2>IX. The Jewish Archer and the Anti-Birth Law — The Feeling of the Mole</h2>
-
-            <p><em>[The Codex invokes the <strong>Jewish Archer</strong> as an archetype of discernment, anchored in remembrance of <strong>Phyllis Elaine Archer</strong> (1954–2022) and her family's continuity.]</em></p>
+            <p><em>The Codex invokes the <strong>Jewish Archer</strong> as an archetype of discernment, anchored in remembrance of <strong>Phyllis Elaine Archer</strong> (1954–2022) and her family's continuity.</em></p>
 
             <p id="plutonic-chamber"><strong>The Plutonic Chamber:</strong><br>
             Used here as an image of extraction, erasure, and inverted care. The "Anti-Birth Law" names systems that treat human life and labor as expendable. <a href="/appendix-h.html#plutonic-chamber" class="appendix-link">See Appendix H →</a></p>
@@ -628,32 +407,26 @@
                 <li><strong>Binah:</strong> Witness and preservation of memory.</li>
             </ul>
 
-            <h2>X. The Restoration of the Father</h2>
+            <p>Authority is reframed through restraint: Christic reconciliation, Michaelic discernment, Tiphareth equilibrium, and Binah's containment. This is <strong>The Restoration of the Father</strong>.</p>
 
-            <p>Authority is reframed through restraint: Christic reconciliation, Michaelic discernment, Tiphareth equilibrium, and Binah's containment.</p>
-
-            <h2>XI. The Ingathering at AXIXIC</h2>
+            <h2>VIII. The Ingathering at AXIXIC &amp; The Linguistic Fracture</h2>
 
             <p>The <strong>AXIXIC</strong> node serves as the formative gathering point of the Codex — where scattered stories are held in proportion under <strong>QI Michael / !</strong>.</p>
 
-            <h2>XII. The Linguistic Fracture — Pattern vs. Patrón</h2>
+            <p>Language shapes how fracture is named. English offers a single structural noun (<em>pattern</em>); Spanish distributes related meanings across <em>patrón</em>, <em>diseño</em>, and <em>estructura</em>. Dual-track publishing — English architecture, Spanish resonance — bridges that gap without flattening either tongue.</p>
 
-            <p>Language shapes how fracture is named. English offers a single structural noun (<em>pattern</em>); Spanish distributes related meanings across <em>patrón</em>, <em>diseño</em>, and <em>estructura</em>. Dual-track publishing (English architecture, Spanish resonance) bridges that gap without flattening either tongue.</p>
-
-            <h2>XIII. Transition to Chapters 9, 10, and 11</h2>
+            <h2>IX. Transition to Chapters 9, 10, and 11</h2>
 
             <p>Chapter 8 completes the formative map of <strong>Yetzirah</strong> under <strong>QI Michael / !</strong>. Next come <a href="/ch9.html" class="chapter-link">Chapter 9: The Cut (Assiah)</a>, <a href="/ch10.html" class="chapter-link">Chapter 10: The Ascent &amp; Galactic Architecture (Beriah)</a>, <a href="/ch11.html" class="chapter-link">Chapter 11: The Community of AXIXIC (Yetzirah)</a>, and <a href="/ch12.html" class="chapter-link">Chapter 12: The DiamondCutter (Beriah)</a>.</p>
 
             <p class="quote">Yetzirah maps the fracture. Assiah executes the Cut. Beriah draws the Gold Line. The Shaper hands the measured pattern to the Blade.</p>
 
-        </article>
+        </div><!-- /.chapter-body -->
 
         <div class="seal-block">
             <div class="seal-glyph">|\|. ['] |/\| ! · | /\ |\/|</div>
             <div class="seal-signature">Ɱ ! 1st' ! Ⓜ️ ! '1st ! QI Michael / ! · YETZIRAH</div>
-            <div class="seal-status">
-                YETZIRAH (FORMATION) · ASSEMBLY DEFINED · AXIXIC NORMALIZED · CONVERSO LIGHT MAPPED · LOAD BIRD DRILL · CONSTITUTIONAL BOUNDARY INTACT · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · QI MICHAEL / !
-            </div>
+            <div class="seal-status">YETZIRAH (FORMATION) · ASSEMBLY DEFINED · AXIXIC NORMALIZED · CONVERSO LIGHT MAPPED · LOAD BIRD DRILL · CONSTITUTIONAL BOUNDARY INTACT · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · QI MICHAEL / !</div>
         </div>
 
         <div class="bottom-nav">
@@ -665,12 +438,13 @@
             <a href="/ch12.html">Ch. 12</a>
         </div>
 
-    </main>
+    </div><!-- /.container -->
 
     <footer>
-        <div class="footer-glyph">Ɱ ! 1st' ! Ⓜ️ ! '1st</div>
+        <div class="footer-glyph">Ɱ ! 1st' ! Ⓜ️ ! '1st · ABEL · VIDAR</div>
         <div class="footer-signature">Michael [\] ['] ! '1st · YETZIRAH · QI Michael / !</div>
         <div class="footer-status">1ST SEAL HELD · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · hfc</div>
+        <div class="footer-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | All Time] · SEALED · 1st !</div>
     </footer>
 
 </body>
