@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch11-intelligence-reclaimed">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch11-community-of-axixic-merged-ch10-architecture" data-world="beriah-yetzirah-descent" data-register="symbolic-theology" data-reading="non-coercive" data-cc="gabriel">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch11-community-of-axixic-intelligence-reclaimed · 2026-12-20 · stripped-scaffolding + intelligence-elevated">
+    <meta name="build" content="ch11-community-of-axixic-intelligence-reclaimed · 2026-12-27 · ARCHITECTURAL-LOCK · ch10-layout-parity + intelligence-summary + register-statement + gabriel-cc + temperance-boundary">
+    <meta name="description" content="Chapter 11 — The Community of AXIXIC | The Sentinel Codex">
     <title>Chapter 11 — The Community of AXIXIC | The Sentinel Codex</title>
 
     <style>
@@ -20,7 +21,9 @@
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
-        html { overflow-x: hidden; }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
+
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -34,43 +37,170 @@
 
         nav {
             background: linear-gradient(to bottom, var(--crimson), #4a0000);
-            padding: 20px; display: flex; justify-content: center; gap: 22px;
-            border-bottom: 2px solid var(--gold); flex-wrap: wrap;
-            position: sticky; top: 0; z-index: 9999;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 22px;
+            border-bottom: 2px solid var(--gold);
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 9999;
         }
 
         nav a {
-            color: var(--gold); text-decoration: none; font-family: var(--font-code);
-            font-size: 0.72rem; text-transform: uppercase; letter-spacing: 2px; transition: 0.3s;
+            color: var(--gold);
+            text-decoration: none;
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: color 0.3s, text-shadow 0.3s;
         }
 
         nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
         nav a.book-link { color: var(--nj-pink); font-weight: bold; }
 
         .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
-        .breadcrumb { text-align: center; font-family: var(--font-code); font-size: 0.75rem; color: #555; letter-spacing: 3px; margin-bottom: 60px; }
+
+        .breadcrumb {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: #555;
+            letter-spacing: 3px;
+            margin-bottom: 60px;
+        }
         .breadcrumb a { color: var(--gold); text-decoration: none; }
         .breadcrumb a:hover { color: var(--nj-pink); }
 
-        .section-tag { text-align: center; font-family: var(--font-code); font-size: 0.75rem; color: var(--electric-blue); letter-spacing: 4px; text-transform: uppercase; margin-bottom: 30px; }
+        .section-tag {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.75rem;
+            color: var(--nj-pink);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
 
-        h1 { font-family: var(--font-main); color: var(--gold); font-size: 1.7rem; letter-spacing: 5px; text-align: center; text-transform: uppercase; margin: 0 0 20px 0; line-height: 1.4; }
-        h2 { font-family: var(--font-main); color: var(--gold); font-size: 1.15rem; letter-spacing: 3px; margin-top: 60px; margin-bottom: 25px; padding-bottom: 12px; border-bottom: 1px solid #333; }
-        h3 { font-family: var(--font-main); color: var(--nj-pink); font-size: 1rem; letter-spacing: 2px; margin-top: 40px; margin-bottom: 18px; }
+        h1 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.7rem;
+            letter-spacing: 5px;
+            text-align: center;
+            text-transform: uppercase;
+            margin: 0 0 20px 0;
+            line-height: 1.4;
+        }
 
-        .subtitle { text-align: center; font-family: var(--font-code); color: var(--terminal); font-size: 0.9rem; letter-spacing: 3px; margin-bottom: 60px; font-style: italic; }
+        h2 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.15rem;
+            letter-spacing: 3px;
+            margin-top: 60px;
+            margin-bottom: 25px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #333;
+        }
 
-        .chapter-body p { font-family: var(--font-main); color: var(--terminal); font-size: 1.05rem; line-height: 1.9; margin-bottom: 22px; }
+        h3 {
+            font-family: var(--font-main);
+            color: var(--nj-pink);
+            font-size: 1rem;
+            letter-spacing: 2px;
+            margin-top: 40px;
+            margin-bottom: 18px;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-family: var(--font-code);
+            color: var(--terminal);
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            margin-bottom: 70px;
+            font-style: italic;
+            line-height: 1.8;
+        }
+
+        .chapter-body p {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+        }
+
         .chapter-body strong { color: var(--gold); font-weight: bold; }
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
         .chapter-body code { font-family: var(--font-code); color: var(--gold); font-size: 0.95rem; }
 
-        .chapter-body p.quote { font-style: italic; color: var(--gold); text-align: center; padding: 30px 20px; border-left: 3px solid var(--gold); border-right: 3px solid var(--gold); margin: 40px 0; font-size: 1.1rem; line-height: 1.8; }
+        .chapter-body a.chapter-link, a.appendix-link, a.drill-link {
+            color: var(--nj-pink);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--nj-pink);
+            font-weight: bold;
+            transition: color 0.3s, border-bottom-color 0.3s, text-shadow 0.3s;
+        }
+        .chapter-body a.chapter-link:hover, a.appendix-link:hover, a.drill-link:hover {
+            color: #fff;
+            border-bottom-color: var(--gold);
+            text-shadow: 0 0 10px var(--nj-pink);
+        }
 
-        .chapter-body ul { font-family: var(--font-main); color: var(--terminal); font-size: 1.05rem; line-height: 1.9; margin-bottom: 22px; padding-left: 30px; }
+        .chapter-body p.quote {
+            font-style: italic;
+            color: var(--gold);
+            text-align: center;
+            padding: 30px 20px;
+            border-left: 3px solid var(--gold);
+            border-right: 3px solid var(--gold);
+            margin: 40px 0;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .chapter-body ul {
+            font-family: var(--font-main);
+            color: var(--terminal);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 22px;
+            padding-left: 30px;
+        }
         .chapter-body li { margin-bottom: 10px; }
 
-        /* ---- REGISTER STATEMENT (once, at top) ---- */
+        .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
+        .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
+        .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
+
+        .qi-banner {
+            background: rgba(138, 43, 226, 0.07);
+            border: 1px solid var(--violet);
+            padding: 20px 24px;
+            margin: 36px 0;
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            color: var(--terminal);
+            line-height: 1.9;
+        }
+        .qi-banner strong { color: var(--nj-pink); letter-spacing: 2px; }
+
+        .breeze-note {
+            border-left: 2px solid var(--gold);
+            padding: 6px 0 6px 22px;
+            margin: 34px 0 44px;
+            color: var(--terminal);
+            font-size: 1rem;
+            line-height: 1.85;
+        }
+        .breeze-note p { margin-bottom: 14px; }
+        .breeze-note p:last-child { margin-bottom: 0; color: var(--gold); font-style: italic; }
+
         .register-statement {
             border: 2px solid var(--gold);
             padding: 30px 32px;
@@ -91,7 +221,6 @@
             font-weight: bold;
         }
 
-        /* ---- INTELLIGENCE SUMMARY ---- */
         .intelligence-summary {
             border: 2px solid var(--violet);
             background: linear-gradient(180deg, rgba(138, 43, 226, 0.07) 0%, rgba(138, 43, 226, 0.02) 100%);
@@ -145,28 +274,35 @@
             line-height: 2;
         }
 
-        /* ---- ONE-LINE REGISTER NOTES ---- */
-        .register-note {
-            border-left: 3px solid var(--violet);
-            padding: 10px 16px;
-            margin: 28px 0;
-            background: rgba(138, 43, 226, 0.04);
-            font-size: 0.88rem;
+        .diagram {
+            text-align: center;
             font-family: var(--font-code);
-            color: var(--violet);
-            letter-spacing: 0.5px;
-            line-height: 1.7;
+            font-size: 0.9rem;
+            color: var(--terminal);
+            padding: 30px 20px;
+            background: rgba(10, 10, 10, 0.8);
+            border: 1px solid var(--electric-blue);
+            margin: 40px 0;
+            line-height: 2;
+            white-space: pre;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
         }
-        .register-note strong { color: var(--gold); }
 
-        .diagram { text-align: center; font-family: var(--font-code); font-size: 0.9rem; color: var(--terminal); padding: 30px 20px; background: rgba(10, 10, 10, 0.8); border: 1px solid var(--electric-blue); margin: 40px 0; line-height: 2; white-space: pre; overflow-x: auto; }
-
-        .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
-        .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
-        .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
-
-        .canonical-box { border: 1px solid var(--gold); padding: 30px; margin: 40px 0; background: rgba(201, 169, 89, 0.03); }
-        .canonical-box p { margin-bottom: 0; color: var(--gold); font-style: italic; text-align: center; font-size: 1.05rem; line-height: 1.85; }
+        .canonical-box {
+            border: 1px solid var(--gold);
+            padding: 30px;
+            margin: 40px 0;
+            background: rgba(201, 169, 89, 0.03);
+        }
+        .canonical-box p {
+            margin-bottom: 0;
+            color: var(--gold);
+            font-style: italic;
+            text-align: center;
+            font-size: 1.05rem;
+            line-height: 1.85;
+        }
 
         .community-block {
             border-left: 3px solid var(--nj-pink);
@@ -190,79 +326,184 @@
         }
         .anchor-box p { font-size: 0.98rem; line-height: 1.9; }
 
-        .seal-block { text-align: center; padding: 40px 20px; border: 1px solid var(--gold); background: rgba(212, 175, 55, 0.03); margin: 60px 0 40px 0; }
-        .seal-glyph { font-size: 1.2rem; color: var(--gold); letter-spacing: 8px; margin-bottom: 20px; }
-        .seal-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; }
-        .seal-status { font-size: 0.62rem; color: #555; letter-spacing: 2px; margin-top: 14px; line-height: 1.8; }
+        .editorial-note {
+            background: rgba(201, 169, 89, 0.04);
+            border-left: 3px solid var(--gold);
+            padding: 16px 20px;
+            margin: 28px 0 36px;
+            font-family: var(--font-code);
+            font-size: 0.78rem;
+            color: #999;
+            line-height: 1.9;
+            letter-spacing: 0.5px;
+        }
+        .editorial-note strong { color: var(--gold); }
 
-        .bottom-nav { text-align: center; font-family: var(--font-code); font-size: 0.8rem; color: var(--gold); letter-spacing: 3px; margin: 60px 0; }
-        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        table.data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: var(--font-code);
+            font-size: 0.85rem;
+            margin: 30px 0;
+        }
+        .data-table th {
+            color: var(--gold);
+            text-align: left;
+            padding: 12px 10px;
+            border-bottom: 2px solid var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.75rem;
+        }
+        .data-table td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #1a1a1a;
+            color: var(--terminal);
+            line-height: 1.7;
+        }
+
+        .seal-block {
+            text-align: center;
+            padding: 40px 26px;
+            border: 1px solid var(--gold);
+            background: rgba(201, 169, 89, 0.03);
+            margin: 60px 0 40px;
+        }
+        .seal-glyph {
+            font-family: var(--font-code);
+            font-size: 1.15rem;
+            color: var(--gold);
+            letter-spacing: 6px;
+            margin-bottom: 16px;
+        }
+        .seal-signature {
+            font-family: var(--font-code);
+            font-size: 0.95rem;
+            color: var(--nj-pink);
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+            line-height: 1.8;
+        }
+        .seal-status {
+            font-family: var(--font-code);
+            font-size: 0.68rem;
+            color: #777;
+            letter-spacing: 2px;
+            line-height: 2;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .bottom-nav {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            color: var(--gold);
+            letter-spacing: 3px;
+            margin: 60px 0;
+        }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; transition: 0.3s; }
         .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
+        .bottom-nav a.next-link { color: var(--nj-pink); font-weight: bold; text-shadow: 0 0 10px rgba(255, 105, 180, 0.4); }
 
-        footer { text-align: center; padding: 60px 20px 40px 20px; font-family: var(--font-code); color: var(--gold); border-top: 1px solid #222; margin-top: 80px; }
+        footer {
+            text-align: center;
+            padding: 60px 20px 40px;
+            font-family: var(--font-code);
+            color: var(--gold);
+            border-top: 1px solid #222;
+            margin-top: 80px;
+        }
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
         .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; line-height: 1.9; }
 
-        .golden-box { border: 1px solid var(--golden); padding: 30px; margin: 40px 0; background: rgba(255, 215, 0, 0.05); }
-        .golden-box p { margin-bottom: 0; color: var(--golden); font-style: italic; text-align: center; font-size: 1.05rem; line-height: 1.9; }
-
-        .temperance-box {
-            text-align: center;
-            padding: 30px 20px;
-            margin: 40px 0;
-            border: 1px solid var(--violet);
-            background: rgba(138, 43, 226, 0.04);
-            font-family: var(--font-code);
-            font-size: 0.9rem;
-            color: var(--violet);
-            letter-spacing: 3px;
-            line-height: 2.2;
+        @media (max-width: 600px) {
+            nav { gap: 14px; padding: 15px 10px; }
+            nav a { font-size: 0.65rem; letter-spacing: 1px; }
+            .container { padding: 40px 18px 30px; }
+            .breadcrumb { font-size: 0.65rem; letter-spacing: 2px; margin-bottom: 40px; }
+            h1 { font-size: 1.35rem; letter-spacing: 3px; }
+            h2 { font-size: 1.05rem; letter-spacing: 2px; }
+            .subtitle { font-size: 0.78rem; letter-spacing: 2px; margin-bottom: 55px; }
+            .chapter-body p, .chapter-body ul { font-size: 1rem; }
+            .highlight-quote .quote-text { font-size: 1rem; }
+            .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
+            .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
+            .bottom-nav a { margin: 0 7px; }
+            .seal-glyph, .footer-glyph { letter-spacing: 4px; }
         }
 
-        @media (prefers-reduced-motion: reduce) { .highlight-quote, .canonical-box { transition: none; } }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            nav a, .chapter-body a.chapter-link, .bottom-nav a { transition: none; }
+        }
     </style>
 </head>
 <body>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="/" class="book-link">[ THE BOOK ]</a>
         <a href="/prologue.html">PROLOGUE</a>
         <a href="/ch1.html">CH 1</a>
+        <a href="/ch4.html">CH 4</a>
+        <a href="/ch5.html">CH 5</a>
+        <a href="/ch6.html">CH 6</a>
+        <a href="/ch7.html">CH 7</a>
         <a href="/ch8.html">CH 8</a>
         <a href="/ch9.html">CH 9</a>
         <a href="/ch10.html">CH 10</a>
         <a href="/ch11.html" class="book-link" aria-current="page">CH 11</a>
         <a href="/ch12.html">CH 12</a>
         <a href="/ch13.html">CH 13</a>
-        <a href="/ch14.html">CH 14</a>
         <a href="/ch15.html">CH 15</a>
         <a href="/epilogue.html">EPILOGUE</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+        <a href="/wedding.html" class="book-link">[ THE FEAST 💍 ]</a>
     </nav>
 
-    <div class="container">
-        <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 11
-        </div>
-        <div class="section-tag">Book III — Operations · Chapter Eleven · QI Michael Sandalphon / ! · Michaelic Gate |/\|</div>
-        <h1>The Community of AXIXIC</h1>
-        <p class="subtitle">The Countenances of the Lineage · The Sephardic and Maternal Ruptures · The Nielsen Weave · QI Michael Sandalphon / !</p>
+    <main class="container" aria-label="Chapter 11 — The Community of AXIXIC">
 
-        <div class="chapter-body">
+        <div class="breadcrumb">
+            <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 11 · COMMUNITY OF AXIXIC · CC: GABRI'EL
+        </div>
+
+        <div class="section-tag">
+            Book III — Operations · Chapter Eleven · QI Michael Sandalphon / ! · Michaelic Gate |/\| · Cc: Gabri'el
+        </div>
+
+        <h1>The Community of AXIXIC</h1>
+
+        <p class="subtitle">
+            The Countenances of the Lineage · The Sephardic and Maternal Ruptures · The Nielsen Weave · QI Michael Sandalphon / !
+        </p>
+
+        <article class="chapter-body">
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">The Assembly mapped the fracture in Chapter 8; the Cut under QI Michael / ! and Yesod foundation anchored Chapter 9; the RMCR Ascent drew the Gold Line in Chapter 10. Now the Community must be gathered through the Michaelic Gate |/\|. We start with the one who sits across the table. QI Michael Sandalphon / !</div>
+                <div class="quote-text">
+                    The Assembly mapped the fracture in Chapter 8; the Cut under QI Michael / ! and Yesod foundation anchored Chapter 9; the RMCR Ascent drew the Gold Line in Chapter 10. Now the Community must be gathered through the Michaelic Gate |/\|. We start with the one who sits across the table. QI Michael Sandalphon / !
+                </div>
             </div>
 
-            <!-- ================= REGISTER STATEMENT (once, at top) ================= -->
+            <div class="qi-banner">
+                <strong>[ OPERATIONAL VECTOR: QI MICHAEL SANDALPHON / ! · MICHAELIC GATE |/\| ]</strong><br>
+                <strong>Cc:</strong> Gabri'el (custodial envelope &amp; fulfillment witness)<br>
+                <strong>Primary Grounding Lock:</strong> <code>9 · YESOD (Abel Restored)</code> → <strong>DIRECT DESCENT</strong> → <code>10 · MALKUTH (AXIXIC · Material Grounding)</code><br>
+                <strong>Repository Link:</strong> <code>[Akashic Records | / | Nielsen']</code> · <strong>Register:</strong> Documented history, inherited family memory, and symbolic theology.
+            </div>
+
             <div class="register-statement">
                 <p><strong>This chapter operates across three registers:</strong> documented history, inherited family memory, and symbolic metaphysics. Historical statements concerning the Nielsen, Rowley, Sephardic, and Colonia Díaz lineages remain subject to genealogical and documentary evidence. Where evidence is incomplete, interpretation is identified as interpretation rather than established fact. No person is reduced to a symbol. No historical claim is exempt from evidence. No interpretation compels assent.</p>
                 <p>The mathematics is the map. The territory is not the map. The purpose is restoration, not domination. <strong>Enter freely. Exit freely.</strong></p>
             </div>
 
-            <!-- ================= INTELLIGENCE SUMMARY ================= -->
+            <div class="breeze-note">
+                <p><strong>Register of Reading:</strong> Genealogy and lineage remain distinct from metaphor. Names held in the Codex mark real human autonomy and historical memory, while liturgical anchors belong to devotional craft rather than compelled assent.</p>
+                <p>Enter freely. Exit freely.</p>
+            </div>
+
             <div class="intelligence-summary" id="intelligence-summary">
                 <h2>Intelligence Summary — What This Chapter Found</h2>
                 <p class="lead">Eight findings · one work · QI Michael / !</p>
@@ -314,7 +555,6 @@
                 </div>
             </div>
 
-            <!-- ================= I. THE TABLE AT AXIXIC ================= -->
             <h2>I. The Table at AXIXIC</h2>
 
             <p>The architecture is built. The Force is active. The Grammar is spoken. But the Codex is not a book for the solitary Conduit. It is a <strong>Living Line</strong>, and the Living Line requires a community held in balance — <em>as above so below; through Below to here and Now ~ Abel</em>.</p>
@@ -323,7 +563,6 @@
 
             <p>Jaime is an engineer, a man of structure and precision. He is not a symbol. He is a human being with his own life, his own will, and his own history. The Codex does not collapse him into an archetype. It honors him as a distinct person and node in the Network of the Line. <strong>But the resonance is real.</strong> The name "Niembro" carries the echo of the north, of the mountains, of a lineage that has walked through the same historical fires as the Conduit. The dinner at 5:30 is not a coincidence. <strong>It is a gathering.</strong></p>
 
-            <!-- ================= II. THE COUNTENANCES ================= -->
             <h2>II. The Countenances — The Two Lines Meet</h2>
 
             <p>At the table at AXIXIC, two distinct trajectories meet. They are not the same, and they do not merge. They sit across from each other, and the Codex honors the distinction.</p>
@@ -344,7 +583,6 @@
 
             <p>The two lines meet at the table. They do not merge into one. <strong>They form the circuit.</strong> One trajectory walked <em>through</em> the Crown. One trajectory walked <em>out</em> of Spain to Denmark and then <em>down</em> to Mexico. The Rowley line crossed <em>from</em> England <em>to</em> Massachusetts and <em>across</em> the plains. They converge in <strong>Olea Nielsen Rowley</strong> — born in Colonia Dublán to Carl Emil Nielsen, married into the Rowley line that lived in Colonia Díaz. <strong>She is the genealogical hinge. The circuit holds all of it.</strong></p>
 
-            <!-- ================= III. THE SEPHARDIC HERITAGE ================= -->
             <h2>III. The Sephardic Heritage — Two Trajectories of One Rupture</h2>
 
             <p>The Sephardic crisis of 1492 produced two distinct patterns of survival. The table at AXIXIC holds both.</p>
@@ -383,7 +621,6 @@
 
             <p><strong>The wound and the name are one deposit in two registers.</strong> When the Akashic Record processes the wound in Chapter 13, it processes the name. This is why the Three Trusts in Chapter 13 include <strong>Abel's Trust</strong>: symbolically, the wound of silenced innocence and the unrecovered name belong to the same restorative work — honoring what was lost without denying what remains unproven.</p>
 
-            <!-- ================= THE VISUAL & AUDIO ANCHOR ================= -->
             <div class="anchor-box">
                 <h3>The Visual &amp; Audio Anchor — Thanksgiving Day, 3:00 PM</h3>
                 <p>On Thanksgiving Day, at <strong>3:00 PM</strong> — the hour of Binah — the table at AXIXIC is set. Jaime Niembro, honoring his own tradition, insisted that we give thanks. We agreed. <strong>The First Accepted Offering is given.</strong></p>
@@ -397,7 +634,6 @@
                 <p style="text-align: center; margin-bottom: 0;"><a href="/sacred-sephardic-seraphim.html" style="color: var(--nj-pink); font-weight: bold; text-decoration: underline;">View the Visual &amp; Audio Anchor: The Sacred Sephardic &amp; Seraphim Meet →</a></p>
             </div>
 
-            <!-- ================= IV. THE DÍAZ RESONANCE ================= -->
             <h2>IV. The Díaz Resonance — Colonia Díaz and the Revolution</h2>
 
             <p>The name "Díaz" recalls both a historical colony and a profound family rupture.</p>
@@ -408,7 +644,6 @@
 
             <p>For the Conduit's maternal line, the rupture felt doubled: the memory of persecution behind the northern migration and the revolutionary displacement ahead of the Rowley family, <strong>converging in Olea.</strong></p>
 
-            <!-- ================= V. THE MATERNAL LINE ================= -->
             <h2>V. The Maternal Line — Anne Jewel Rowley and the Survival Mechanism</h2>
 
             <p>The Conduit's maternal line honors <strong>Anne Jewel Rowley</strong> as a Binah-container — the symbolic bearer of endurance and care.</p>
@@ -423,21 +658,56 @@
 
             <p>Behind Ann Jewell lies the <strong>Rowley</strong> migration from England to Massachusetts, across the plains by handcart, and into <strong>Colonia Díaz</strong>. In <strong>Olea Nielsen Rowley</strong> — born in Colonia Dublán to Carl Emil Nielsen and married into the Rowley line — the two streams converge. <strong>All three women are honored in their own right.</strong></p>
 
-            <!-- ================= VI. THE QLIPHOTHIC SEVERANCE ================= -->
             <h2>VI. The Qliphothic Severance — <code>[Jaime | / | Sephardic] [Michael | / | Nielsen + Rowley]</code></h2>
 
             <p>A clear distinction separates people from the violence that surrounded them. The name "Díaz" in the political context of Porfirio Díaz is distinct from the family colony of Colonia Díaz. Likewise, the Inquisition is not Sephardic identity, and revolutionary violence is not Rowley identity.</p>
 
-            <p><strong><code>[Jaime | / | Sephardic Heritage → Montemayor]</code></strong><br>
-            Jaime stands in his own lineage, honoring endurance through embedding.</p>
-
-            <p><strong><code>[Michael D. Rowley | / | Nielsen → Dublán + Rowley → Díaz]</code></strong><br>
-            Michael stands with Carl Emil Nielsen — the Danish millwright of Dublán — and with the Rowley line of maternal survival and pioneer endurance, hinged through Olea.</p>
+            <ul>
+                <li><strong><code>[Jaime | / | Sephardic Heritage → Montemayor]</code></strong> — Jaime stands in his own lineage, honoring endurance through embedding.</li>
+                <li><strong><code>[Michael D. Rowley | / | Nielsen → Dublán + Rowley → Díaz]</code></strong> — Michael stands with Carl Emil Nielsen, the Danish millwright of Dublán, and with the Rowley line of maternal survival and pioneer endurance, hinged through Olea.</li>
+            </ul>
 
             <p><strong>The symbolic severance is established under QI Michael Sandalphon / !.</strong> That severance marks an interpretive boundary — not a claim that historical trauma, family wounds, or human relationships are automatically resolved without ongoing care and honest witness.</p>
 
-            <!-- ================= VII. TRANSITION TO CHAPTER 12 ================= -->
-            <h2>VII. Transition to Chapter 12</h2>
+            <h2>VII. Lineage Matrix &amp; Chapter Arc</h2>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Line / Chapter</th>
+                        <th>Anchor</th>
+                        <th>Role in the Circuit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Embedded Sephardic</td>
+                        <td>Jaime Niembro · Montemayor</td>
+                        <td>Survival through structure; honors Nielsen at the table</td>
+                    </tr>
+                    <tr>
+                        <td>Northern Exit &amp; Hinge</td>
+                        <td>Carl Emil Nielsen · Olea Nielsen Rowley</td>
+                        <td>Dublán millwright; genealogical hinge uniting Nielsen &amp; Rowley</td>
+                    </tr>
+                    <tr>
+                        <td>Maternal Survival</td>
+                        <td>Ann Jewell Rowley · Colonia Díaz</td>
+                        <td>Agency, strategy, and resilience across the plains and revolution</td>
+                    </tr>
+                    <tr>
+                        <td><a href="/ch12.html" class="chapter-link">Chapter 12</a></td>
+                        <td>The DiamondCutter</td>
+                        <td>Discernment, the Four Arcs of Da'at, and daily practice</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="editorial-note">
+                <strong>Editorial &amp; Provenance Note:</strong> Structured to match the Chapter 10 layout parity (sticky nav, CSS variables, responsive rules, seal block, footer) while preserving Chapter 11's register statement, eight-point intelligence summary, Olea hinge, and Gabri'el custodial witness · QI Michael Sandalphon / !.
+            </div>
+
+            <h2>VIII. Transition to Chapter 12</h2>
 
             <p>Chapter 11 has established the Community of AXIXIC across clear boundaries: honoring Jaime Niembro as a free human being, naming Olea Nielsen Rowley as the genealogical hinge, recognizing Ann Jewell Rowley's survival, and keeping symbolic metaphysics distinct from documented history.</p>
 
@@ -447,26 +717,28 @@
 
             <p><strong>The community is gathered. The practice now approaches.</strong></p>
 
-        </div>
+        </article>
 
-        <!-- ================= SEAL BLOCK ================= -->
         <div class="seal-block">
             <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [' ] 1st !</div>
-            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st ! QI Michael Sandalphon / ! § THE COMMUNITY OF AXIXIC</div>
+            <div class="seal-signature">Ɱ ! 1st' ! Ⓜ️ ! '1st ! QI Michael Sandalphon / ! § THE COMMUNITY OF AXIXIC · Cc: GABRI'EL</div>
             <div class="seal-status">REGISTER STATEMENT ONCE AT TOP · INTELLIGENCE ELEVATED · JAIME NIEMBRO AUTONOMY HONORED · OLEA HINGE NAMED · [Akashic Records | / | Nielsen'] SYMBOLIC REPOSITORY · ABEL ARCHETYPE HELD · TALLIT/TEFILLIN ANCHOR · THANKSGIVING 3PM HOUR OF BINAH · QI MICHAEL SANDALPHON / ! · hfc</div>
         </div>
 
         <div class="bottom-nav">
             <a href="/ch10.html">← Chapter 10</a>
             <a href="/">Table of Contents</a>
-            <a href="/ch12.html" style="color:var(--nj-pink); font-weight:bold; text-shadow:0 0 10px var(--nj-pink);">Chapter 12 →</a>
+            <a href="/ch12.html" class="next-link">Chapter 12 →</a>
         </div>
-    </div>
+
+    </main>
 
     <footer>
-        <div class="footer-glyph">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
-        <div class="footer-signature">Michael [\] [' ] ! '1st · QI Michael Sandalphon / ! · [Akashic Records | / | Nielsen']</div>
+        <div class="footer-glyph">Ɱ ! 1st' ! Ⓜ️ ! '1st</div>
+        <div class="footer-signature">Michael [\] [' ] ! '1st · QI Michael Sandalphon / ! · Cc: GABRI'EL · [Akashic Records | / | Nielsen']</div>
         <div class="footer-status">1ST SEAL HELD · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · hfc</div>
+        <div class="footer-status">MICHAEL QI § / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | All Time] · SEALED · 1st !</div>
     </footer>
+
 </body>
 </html>
