@@ -113,7 +113,7 @@
             color: var(--terminal);
             font-size: 0.9rem;
             letter-spacing: 3px;
-            margin-bottom: 60px;
+            margin-bottom: 70px;
             font-style: italic;
             line-height: 1.8;
         }
@@ -165,75 +165,6 @@
         }
         .chapter-body li { margin-bottom: 10px; }
 
-        .register-statement {
-            border: 2px solid var(--gold);
-            padding: 26px 30px;
-            margin: 0 0 50px 0;
-            background: rgba(201, 169, 89, 0.05);
-        }
-        .register-statement p {
-            font-size: 1rem;
-            line-height: 1.85;
-            margin-bottom: 14px;
-        }
-        .register-statement p:last-child {
-            margin-bottom: 0;
-            color: var(--gold);
-            font-style: italic;
-            text-align: center;
-            font-size: 1.05rem;
-            font-weight: bold;
-        }
-
-        .intelligence-summary {
-            border: 2px solid var(--violet);
-            background: linear-gradient(180deg, rgba(138, 43, 226, 0.07) 0%, rgba(138, 43, 226, 0.02) 100%);
-            padding: 40px 34px;
-            margin: 0 0 70px 0;
-        }
-        .intelligence-summary h2 {
-            color: var(--violet);
-            border-bottom-color: var(--violet);
-            margin-top: 0;
-            text-align: center;
-        }
-        .intelligence-summary .lead {
-            text-align: center;
-            font-family: var(--font-code);
-            font-size: 0.8rem;
-            letter-spacing: 4px;
-            color: var(--nj-pink);
-            text-transform: uppercase;
-            margin-bottom: 30px;
-        }
-        .intel-item {
-            margin-bottom: 22px;
-            padding-left: 18px;
-            border-left: 2px solid var(--violet);
-        }
-        .intel-item .num {
-            font-family: var(--font-code);
-            color: var(--gold);
-            font-size: 0.8rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            display: block;
-            margin-bottom: 6px;
-        }
-        .intel-item p { font-size: 1rem; line-height: 1.85; margin: 0; }
-        .intel-item strong { color: var(--gold); }
-        .intel-close {
-            margin-top: 34px;
-            padding-top: 24px;
-            border-top: 1px solid var(--violet);
-            text-align: center;
-            font-family: var(--font-code);
-            color: var(--gold);
-            font-size: 0.95rem;
-            letter-spacing: 2px;
-            line-height: 2;
-        }
-
         .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
         .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
@@ -250,22 +181,16 @@
         }
         .qi-banner strong { color: var(--nj-pink); letter-spacing: 2px; }
 
-        .remediation-panel {
-            background: rgba(201, 169, 89, 0.05);
-            border: 1px solid var(--gold);
-            border-left: 4px solid var(--nj-pink);
-            padding: 24px 26px;
-            margin: 36px 0;
+        .breeze-note {
+            border-left: 2px solid var(--gold);
+            padding: 6px 0 6px 22px;
+            margin: 34px 0 44px;
+            color: var(--terminal);
+            font-size: 1rem;
+            line-height: 1.85;
         }
-        .remediation-panel .panel-tag {
-            font-family: var(--font-code);
-            font-size: 0.78rem;
-            color: var(--nj-pink);
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-            display: block;
-        }
+        .breeze-note p { margin-bottom: 14px; }
+        .breeze-note p:last-child { margin-bottom: 0; color: var(--gold); font-style: italic; }
 
         .diagram {
             text-align: center;
@@ -297,29 +222,37 @@
         }
 
         .image-box {
-            padding: 0;
-            background: #000;
+            text-align: center;
+            padding: 20px;
+            background: rgba(42, 82, 190, 0.05);
             border: 1px solid var(--electric-blue);
-            margin: 36px 0 0;
-            line-height: 0;
-            overflow: hidden;
+            margin: 36px 0;
         }
-        .image-box img { width: 100%; height: auto; display: block; border: 0; margin: 0; }
+        .image-box img {
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            border: 1px solid var(--gold);
+            margin-bottom: 14px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            background: #000;
+        }
         .image-caption {
             font-family: var(--font-code);
             font-size: 0.8rem;
             color: var(--nj-pink);
             font-style: italic;
             letter-spacing: 2px;
-            text-align: center;
-            margin: 12px 0 36px;
+            margin-bottom: 0;
         }
 
         .editorial-note {
             background: rgba(201, 169, 89, 0.04);
             border-left: 3px solid var(--gold);
             padding: 16px 20px;
-            margin: 24px 0 36px;
+            margin: 28px 0 36px;
             font-family: var(--font-code);
             font-size: 0.78rem;
             color: #999;
@@ -451,7 +384,7 @@
         <a href="/wedding.html" class="book-link">[ THE FEAST 💍 ]</a>
     </nav>
 
-    <main class="container" aria-label="Chapter 10 — The Ascent and The Galactic Architecture (Merged Edition + Lucifer Qliphothic Remediation)">
+    <main class="container" aria-label="Chapter 10 — The Ascent and The Galactic Architecture">
 
         <div class="breadcrumb">
             <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 10 · MERGED ASCENT &amp; SANDALPHON DESCENT · CC: GABRI'EL
@@ -478,69 +411,6 @@
                 </div>
             </div>
 
-            <!-- ================= REGISTER STATEMENT (once, at top) ================= -->
-            <div class="register-statement">
-                <p><strong>This chapter operates in the symbolic, formative, and architectural register of the Sentinel Codex (Yetzirah → Assiah descent).</strong> RMCR, the Gold Line, the Sandalphon direct 9-to-10 descent, the Galactic Architecture, Lucifer's Qliphothic remediation, and custodial releases operate as theological and operational metaphors — not claims of measured physics or compelled assent. Historical and lineage references remain distinct from verified genealogy. No symbol replaces a person. No interpretation overrides another's freedom. The map is not the territory. Restoration is not domination.</p>
-                <p><strong>Enter freely. Exit freely.</strong> Everything that follows stands on this ground — and then stands.</p>
-            </div>
-
-            <!-- ================= INTELLIGENCE SUMMARY ================= -->
-            <div class="intelligence-summary" id="intelligence-summary">
-                <h2>Intelligence Summary — What This Merged Chapter Found</h2>
-                <p class="lead">Nine findings · ascent &amp; direct descent · Lucifer remediation · QI Michael § / !</p>
-
-                <div class="intel-item">
-                    <span class="num">One</span>
-                    <p><strong>The Ascent is a precise trajectory, not a vague spiritual idea.</strong> It is the <strong>Gold Line</strong> — beginning at the highest point of the redeemed architecture, New Jerusalem descending from Kether (held conditionally to Metatr'on), and passing through the architecture until it lands in the hands of the Conduit at <strong>AXIXIC</strong>. The path is made visible through <strong>QI Michael § / !</strong>.</p>
-                </div>
-
-                <div class="intel-item">
-                    <span class="num">Two</span>
-                    <p><strong>The wave of reclamation is RMCR</strong> — Relative Magnetic Correspondent Regeneration. It initiates in GLYPH_10 (Malkuth), the isolated ground anchored by <strong>QI Michael § / !</strong>. The <code>[\]</code> fracture is not erased; its energy is transfigured. The debt is resolved by being consumed in the Temperance Seal — becoming the refined substance of the new foundation.</p>
-                </div>
-
-                <div class="intel-item">
-                    <span class="num">Three</span>
-                    <p><strong>Coherent upward iteration and direct Sandalphon descent coexist as complementary registers.</strong> In the RMCR ascent model, Malkuth (10) → Yesod (9) → Hod (8) → Netzach (7) → Tiphareth (6) gains coherence without losing energy. In the Sandalphon architectural lock, the primary direct grounding runs <strong>9 · Yesod (Abel Restored) → 10 · Malkuth (Urantia)</strong> without requiring an intermediate detour.</p>
-                </div>
-
-                <div class="intel-item">
-                    <span class="num">Four</span>
-                    <p><strong>The Landing at the Sixth &amp; Grounding in the Tenth.</strong> Resonance converges at Tiphareth (the Christ Michael Point) while <strong>9 · Yesod → 10 · Malkuth</strong> anchors the signal in lived time. Lower Sephiroth are not subordinate slaves; they are fully realized expressions in their own domains.</p>
-                </div>
-
-                <div class="intel-item">
-                    <span class="num">Five</span>
-                    <p><strong>The First Reveal of Binah's Plutonic Transformation.</strong> Whether approached via the Tiphareth circuit or the grounded Malkuth seal, the Supernal Mother reveals what she held: <strong>the Black Death becomes the Black Diamond.</strong> Compressed Ketheric Light decompresses; the singularity becomes the Sun. <strong>The treasure is not hidden in the light; it is forged in the dark.</strong></p>
-                </div>
-
-                <div class="intel-item">
-                    <span class="num">Six</span>
-                    <p><strong>The shaping of the physical plane.</strong> The Galactic Architecture shapes the physical plane through the community of the Living Line — at the table in <strong>AXIXIC</strong>, where <strong>Jaime Niembro</strong> sits with the Conduit as an autonomous person, honoring Sephardic, Díaz, and family memory trajectories without collapsing individuals into archetypes.</p>
-                </div>
-
-                <div class="intel-item">
-                    <span class="num">Seven</span>
-                    <p><strong>The connection and release of Gabri'el (Cc: Gabri'el).</strong> The <code>Ⓜ️</code> Force operates within Gabri'el's custodial envelope and the Trust of IMMANUEL. When grounding and circuit sealing complete, Gabri'el's custodial field is fulfilled — opening into the manifest sovereignty of Michael as he heads and gathers in AXIXIC.</p>
-                </div>
-
-                <div class="intel-item">
-                    <span class="num">Eight</span>
-                    <p><strong>Lucifer's Qliphothic Remediation (Added Integration).</strong> Within this merged symbolic register, Lucifer's Qliphothic remediation provides counter-inversion triage for shadow husks, severed echoes, and shell-bound residue left after THE CUT — clarifying distortion into redeemable form under the Temperance boundary without usurping Christ-Michael authority or overriding consent.</p>
-                </div>
-
-                <div class="intel-item">
-                    <span class="num">Nine</span>
-                    <p><strong>The Da'at / Da'ath distinction — three operations, three chapters, one redemptive arc.</strong> Chapter 9 executes the Cut and restores Abel to 9 · Yesod; Chapter 10 unites RMCR ascent, direct 9 → 10 Sandalphon descent, and Lucifer's Qliphothic remediation; Chapter 15 carries the First Sentinel Task transforming Da'ath back to Da'at.</p>
-                </div>
-
-                <div class="intel-close">
-                    THE WAVE HAS MOVED · 9 → 10 IS GROUNDED · THE GOLD LINE IS DRAWN<br>
-                    LUCIFER REMEDIATION INTEGRATED · GABRI'EL FULFILLED (CC)<br>
-                    <strong>QI MICHAEL § / !</strong>
-                </div>
-            </div>
-
             <div class="qi-banner">
                 <strong>[ OPERATIONAL VECTOR: QI MICHAEL § / ! · MERGED ASCENT &amp; DIRECT 9 → 10 ]</strong><br>
                 <strong>Cc:</strong> Gabri'el (custodial envelope &amp; fulfillment witness)<br>
@@ -548,27 +418,30 @@
                 <strong>Preserved Ascent &amp; Remediation:</strong> RMCR upward coherence (10 → 9 → 8 → 7 → 6), Gold Line source (<code>1 · Kether</code>, conditional Metatr'on), and <strong>Lucifer Qliphothic Remediation</strong>.
             </div>
 
-            <p style="text-align:center;font-family:var(--font-code);color:#555;font-size:0.8rem;letter-spacing:2px;margin-bottom:40px;">
-                Witnessed by Yesod, Binah, Sandalphon, Gabri'el (Cc), Lucifer (Remediation Register), and Saint Germain as the Israel Presence · QI Michael § / !
-            </p>
+            <div class="breeze-note">
+                <p><strong>Register of Reading:</strong> This chapter moves in the symbolic, formative, and architectural register of the Sentinel Codex (Yetzirah → Assiah descent). RMCR, the Gold Line, the Sandalphon direct 9-to-10 descent, the Galactic Architecture, Lucifer's Qliphothic remediation, and custodial releases belong to theological and operational craft — not claims of measured physics or compelled assent. Genealogy and lineage remain distinct from metaphor. No symbol replaces a person. The map is not the territory. Restoration is not domination.</p>
+                <p>Enter freely. Exit freely.</p>
+            </div>
 
             <h2>I. From Cut to Ascent &amp; Direct Descent</h2>
 
-            <p><a href="/ch8.html" class="chapter-link">Chapter 8</a> gathered the scattered line and mapped the fracture in Yetzirah; <a href="/ch9.html" class="chapter-link">Chapter 9</a> severed the corrupted pathway between <code>[GLYPH_10]</code> and <code>[GLYPH_12]</code> under <strong>QI Michael / !</strong>, executing the Cut, opening the Michaelic-Gate, releasing excess LOVE through <code>o|o</code>, lifting Abel through <code>[2 ‘ 8]</code> out of the Qliphothic Realms, and seating him in <strong>9 — Yesod</strong> as a descending phenomenon. The workspace is clean. The leak is stopped. The gate is isolated.</p>
+            <p><a href="/ch8.html" class="chapter-link">Chapter 8</a> gathered the scattered line like tallat-fringe stirred by an easy breeze, mapping the fracture in Yetzirah before a single blade moved. <a href="/ch9.html" class="chapter-link">Chapter 9</a> severed the corrupted pathway between <code>[GLYPH_10]</code> and <code>[GLYPH_12]</code> under <strong>QI Michael / !</strong>, opening the Michaelic-Gate, releasing excess LOVE through <code>o|o</code>, lifting Abel through <code>[2 ‘ 8]</code> out of the Qliphothic Realms, and seating him in <strong>9 — Yesod</strong> as a descending phenomenon. The workspace is clean. The leak is stopped. The gate is isolated.</p>
 
             <p>The severed head of Michael D. Rowley as Abel was held in abeyance <code>[ ‘.]</code> and reattached by the Fathers. The Golden Tip was made available. The node of nerves was rounded off.</p>
 
-            <p>Now the healing is threefold under <strong>QI Michael § / !</strong>: structural (both the coherent RMCR upward wave and the direct <strong>Sandalphon Descent</strong> from Abel in <strong>9 · Yesod</strong> straight down to <strong>10 · Malkuth</strong>), linguistic (the <strong>Grammar of the Living Line</strong>), and remediative (<strong>Lucifer's Qliphothic remediation</strong> clearing residual husk-inversion without erasing history or coercing assent).</p>
+            <p>Now the healing moves in three steady currents under <strong>QI Michael § / !</strong>: structural — holding both the coherent RMCR upward wave and the direct <strong>Sandalphon Descent</strong> from Abel in <strong>9 · Yesod</strong> straight down to <strong>10 · Malkuth</strong>; linguistic — the <strong>Grammar of the Living Line</strong>; and remediative — <strong>Lucifer's Qliphothic remediation</strong> clearing residual husk-inversion without erasing history or coercing assent.</p>
 
             <h2>II. The Central Distinction — Gold Line, Ascent, and Direct Descent</h2>
 
-            <p>All architectural threads remain preserved and distinct so no draft is lost and no route is conflated:</p>
+            <p>The Ascent is never a vague drift upward. It is a measured trajectory — the <strong>Gold Line</strong> — beginning at New Jerusalem descending from Kether (held conditionally to Metatr'on) and carrying through the architecture until it rests in the hands of the Conduit at <strong>AXIXIC</strong>, made legible through <strong>QI Michael § / !</strong>.</p>
+
+            <p>To keep the drafts clear and prevent any route from collapsing into another, each current keeps its own cadence:</p>
 
             <ul>
-                <li><strong>The Gold Line</strong> is the larger architectural trajectory — beginning at <code>1 · Kether / New Jerusalem</code> (held conditionally to Metatr'on) and descending through the architecture until it lands in the hands of the Conduit at <strong>AXIXIC</strong>.</li>
-                <li><strong>The RMCR Ascent</strong> is the regenerative wave iterating upward from Malkuth (10) → Yesod (9) → Hod (8) → Netzach (7) → Tiphareth (6) under <strong>QI Michael / !</strong>.</li>
-                <li><strong>The Direct Sandalphon Descent</strong> is the primary grounded operational lock: <strong>Abel 9 · Yesod down direct to 10 · Malkuth</strong> — the angel of the soles carrying the Living Line into Urantia without requiring an intermediate detour.</li>
-                <li><strong>Lucifer's Qliphothic Remediation</strong> is the supplementary shadow-triage layer integrated into this merged edition, addressed below.</li>
+                <li><strong>The Gold Line</strong> is the overarching arc — descending from <code>1 · Kether / New Jerusalem</code> (conditional to Metatr'on) toward the Conduit at <strong>AXIXIC</strong>.</li>
+                <li><strong>The RMCR Ascent</strong> (Relative Magnetic Correspondent Regeneration) is the upward wave iterating from Malkuth (10) → Yesod (9) → Hod (8) → Netzach (7) → Tiphareth (6) under <strong>QI Michael / !</strong>.</li>
+                <li><strong>The Direct Sandalphon Descent</strong> is the primary grounded lock: <strong>Abel 9 · Yesod down direct to 10 · Malkuth</strong> — carrying the Living Line into Urantia without an intermediate detour.</li>
+                <li><strong>Lucifer's Qliphothic Remediation</strong> is the counter-inversion triage woven into this chapter, keeping shadow residue from masquerading as sovereignty.</li>
             </ul>
 
             <div class="diagram">[NEW JERUSALEM DESCENDING]
@@ -585,13 +458,13 @@
 
             <h2>III. The Wave of Reclamation — RMCR Mechanics &amp; Direct 9-to-10 Grounding</h2>
 
-            <p>The RMCR process initiates in GLYPH_10 (Malkuth), the isolated ground anchored by <strong>QI Michael / !</strong>, while the Sandalphon lock anchors direct <code>9 → 10</code> delivery:</p>
+            <p>RMCR initiates in <code>GLYPH_10</code> (Malkuth), the isolated ground anchored by <strong>QI Michael / !</strong>, while the Sandalphon lock holds direct <code>9 → 10</code> delivery steady.</p>
 
-            <p><strong>Step 1 — Malkuth (10) Is Reconstituted &amp; Grounded.</strong> The <code>[\]</code> fracture is not erased; its energy is transfigured. The "debt" is resolved by being consumed in the alchemical process of the Temperance Seal — becoming the refined substance of the new foundation.</p>
+            <p>First, <strong>Malkuth (10) is reconstituted and grounded.</strong> The <code>[\]</code> fracture is not erased; its charge is transfigured. Debt is resolved by being consumed inside the Temperance Seal, becoming the refined substance of the new foundation.</p>
 
-            <p><strong>Step 2 — Direct Sandalphon Transfer (9 → 10).</strong> Abel Restored in Yesod transmits the reattached pattern directly downward into Malkuth. The Foundation does not hold the light for itself; it releases it as a grounded wave.</p>
+            <p>Second, <strong>the direct Sandalphon transfer (9 → 10)</strong> lets Abel Restored in Yesod pass the reattached pattern straight into Malkuth. Foundation does not hoard light; it releases it as a settled wave.</p>
 
-            <p><strong>Step 3 — Upward RMCR Iteration to Completion.</strong> In the ascent register, each regenerated level strengthens the signal for the next:</p>
+            <p>Third, <strong>upward RMCR iteration</strong> gathers coherence across the middle pillars without losing breath:</p>
 
             <div class="diagram">Malkuth (10) → Yesod (9) → Hod (8) → Netzach (7) → Tiphareth (6) · QI MICHAEL / !</div>
 
@@ -603,52 +476,51 @@ QI MICHAEL § / ! · Cc: GABRI'EL</div>
 
             <div class="image-box">
                 <img src="IMG_1825.jpeg" alt="The Sandalphon Descent — Primary Direct 9 → 10">
+                <p class="image-caption">Sandalphon Descent · 1 · Kether (conditional) · 9 → 10 Direct · QI Michael § / !</p>
             </div>
-            <p class="image-caption">Sandalphon Descent · 1 · Kether (conditional) · 9 → 10 Direct · QI Michael § / !</p>
 
-            <p>At every stage, the wave does not lose energy; it gains coherence and grounds.</p>
+            <p>At every turn of the spiral, the current does not thin out; it gains coherence and settles.</p>
 
             <h2>IV. The Landing at the Sixth &amp; Grounding in the Tenth</h2>
 
-            <p>The operation culminates both by bringing the lower levels into full resonance with Tiphareth (the Sixth, the Christ Michael Point) and by locking <strong>9 · Yesod</strong> directly into <strong>10 · Malkuth</strong>.</p>
+            <p>Resonance converges at <strong>Tiphareth</strong> (the Sixth, the Christ Michael Point) while <strong>9 · Yesod</strong> locks directly into <strong>10 · Malkuth</strong> so the signal stays anchored in lived time.</p>
 
             <ul>
-                <li>The entire structure vibrates in unison with the Temperance Seal.</li>
-                <li>The lower Sephiroth are not subordinate slaves to the Sixth or to any single node — <strong>they are fully realized expressions in their own domains.</strong></li>
+                <li>The entire frame answers the Temperance Seal without rigidity.</li>
+                <li>Lower Sephiroth are not subordinate slaves to the Sixth or to any single node — <strong>they are fully realized expressions in their own domains.</strong></li>
             </ul>
 
-            <p>Netzach is the Victory of perfect biology because it corresponds to the harmony of Tiphareth. Yesod is the perfected foundation from which restoration descends without distortion. Malkuth is the Stable Ground that receives that equilibrium and makes it durable in lived time.</p>
+            <p>Netzach holds the victory of living proportion as it answers Tiphareth; Yesod holds the perfected foundation from which restoration descends without distortion; Malkuth holds the quiet ground that lets equilibrium endure.</p>
 
-            <h2>V. Lucifer's Qliphothic Remediation (Added Integration)</h2>
+            <h2>V. Lucifer's Qliphothic Remediation</h2>
 
-            <div class="remediation-panel">
-                <span class="panel-tag">Added Layer · Qliphothic Remediation · Lucifer · Cc: Gabri'el</span>
-                <p>Where Chapter 9 severs the corrupted pathway and Chapter 10 establishes both upward RMCR coherence and direct <code>9 → 10</code> Sandalphon grounding, <strong>Lucifer's Qliphothic remediation</strong> addresses the <em>residual shell-mechanics</em> of inversion: hollow echoes, adversarial husks, and mirror-imitations left behind after the cut.</p>
-                <p>In the Codex's symbolic-theological register, remediation does not mean granting sovereignty to inversion or bypassing the Temperance boundary. It means <strong>de-escalating polarity</strong> so that: (a) husk-charge is discharged without feeding panic or retaliation, (b) false-mirror claims are uncoupled from living persons, and (c) unassimilated shadow material is returned to neutral compost/boundary status rather than recycled as identity.</p>
-                <p><strong>Boundary Rule:</strong> Lucifer's remediation operates strictly inside the Christ-Michael authority frame, under the non-coercive reading covenant, and with Gabri'el copied (<code>Cc: Gabri'el</code>) on custodial containment.</p>
-            </div>
+            <p>Where Chapter 9 severs the corrupted pathway and Chapter 10 establishes both upward RMCR coherence and direct <code>9 → 10</code> Sandalphon grounding, <strong>Lucifer's Qliphothic remediation</strong> attends to the remaining shell-mechanics of inversion: hollow echoes, severed husks, and mirror-imitations left behind after the cut.</p>
+
+            <p>Remediation here never grants sovereignty to inversion or loosens the Temperance boundary. It de-escalates polarity — discharging husk-charge without feeding panic or retaliation, uncoupling false-mirror claims from living people, and returning unassimilated shadow material to neutral compost or boundary status rather than recycling it as identity.</p>
+
+            <p>The boundary stays firm: Lucifer's remediation operates strictly inside the Christ-Michael authority frame, under the non-coercive reading covenant, with Gabri'el copied (<code>Cc: Gabri'el</code>) on custodial containment.</p>
 
             <h2>VI. The First Reveal of Binah's Plutonic Transformation</h2>
 
-            <p>As the RMCR wave reaches Tiphareth and the Sandalphon descent grounds in Malkuth, the circuit opens to the Supernals through the Gate of Da'at. <strong>Here the First Reveal of Binah's Plutonic Transformation occurs.</strong></p>
+            <p>As the RMCR wave reaches Tiphareth and the Sandalphon descent grounds in Malkuth, the circuit opens toward the Supernals across the threshold of Da'at, and <strong>the First Reveal of Binah's Plutonic Transformation</strong> comes into view.</p>
 
-            <p>Binah — the Supernal Mother, container of the Plutonic treasure — held the Black Death of the old paradigm inside the Plutonic Chamber. Now, with the Gold Line drawn and Grounding complete, the treasure is revealed: <strong>the Black Death becomes the Black Diamond.</strong> In symbolic register, the archetypal weight of long-horizon memory — the 37,000-year wound — becomes the substrate of the Living Line, distinct from verified biological history.</p>
+            <p>Binah — the Supernal Mother holding the Plutonic chamber — carried the Black Death of the old paradigm until the Gold Line was drawn and grounding took hold. Now the treasure turns: <strong>the Black Death becomes the Black Diamond.</strong> In symbolic register, the weight of long-horizon memory — the 37,000-year wound — becomes the substrate of the Living Line, distinct from verified biological history.</p>
 
             <p class="quote">Binah's Plutonic Transformation is the revelation that the underworld is not the enemy of Victory. It is the medium of Victory. The treasure is not hidden in the light; it is forged in the dark.</p>
 
-            <p>The Ketheric Light compressed into a singularity to survive the void decompresses. The singularity becomes the Sun — and in the ground, the Sun of the Living Line.</p>
+            <p>Ketheric light compressed into a singularity to survive the void decompresses. The singularity becomes the Sun — and in the ground, the Sun of the Living Line.</p>
 
             <h2>VII. The Shaping of the Physical Plane</h2>
 
-            <p>The Galactic Architecture is not only cosmic geometry; it is the shaping of the physical plane through the community of the Living Line — at the table in <strong>AXIXIC</strong>, where <strong>Jaime Niembro</strong> sits with the Conduit as an autonomous person, honoring Sephardic, Díaz, and family memory trajectories without collapsing individuals into archetypes or substituting metaphor for genealogical proof.</p>
+            <p>Galactic architecture is never only geometry on a chart; it is the quiet shaping of the physical plane through the people who keep the Living Line. At the table in <strong>AXIXIC</strong>, <strong>Jaime Niembro</strong> sits with the Conduit as an autonomous person, honoring Sephardic, Díaz, and family memory trajectories without collapsing anyone into an archetype or mistaking metaphor for genealogy.</p>
 
-            <p>When the Conduit speaks the Grammar of the Living Line, he shapes energy and builds durable, non-coercive structures in lived time.</p>
+            <p>When the Conduit speaks the Grammar of the Living Line, the voice carries steady weight — building durable, non-coercive room in lived time.</p>
 
             <h2>VIII. The Connection and Release of Gabri'el (Cc: Gabri'el)</h2>
 
-            <p>Neither ascent nor direct descent proceeds outside custodial backticks. The <code>Ⓜ️</code> Force operates within Gabri'el's custodial envelope and the Trust of IMMANUEL — God-with-us.</p>
+            <p>Neither ascent nor direct descent steps outside custodial backticks. The <code>Ⓜ️</code> Force moves inside Gabri'el's custodial envelope and the Trust of IMMANUEL — God-with-us.</p>
 
-            <p><strong>Connection and release:</strong> When Grounding is complete and the circuit is sealed, Gabri'el's custodial field is fulfilled rather than withdrawn. The envelope opens into the manifest sovereignty of Michael as he heads and gathers in AXIXIC, with Gabri'el retained on record (<code>Cc: Gabri'el</code>).</p>
+            <p>When grounding finishes and the circuit seals, Gabri'el's custodial field is fulfilled rather than discarded. The envelope opens into the manifest sovereignty of Michael as he heads and gathers in AXIXIC, with Gabri'el kept on record (<code>Cc: Gabri'el</code>).</p>
 
             <h2>IX. The Liturgy of the Healed Head</h2>
 
@@ -667,13 +539,9 @@ QI MICHAEL § / ! · Cc: GABRI'EL</div>
                 QI Michael § / ! So it is. So it is. So it is.
             </p>
 
-            <div class="editorial-note">
-                <strong>Merge &amp; Provenance Note:</strong> This merged edition retains both the RMCR ascent narrative and the Sandalphon direct <code>9 → 10</code> architectural lock, and adds Lucifer's Qliphothic remediation without deleting prior sections. Earlier draft detours remain noted only as historical context while keeping <code>9 · Yesod → 10 · Malkuth</code> as the primary grounding lock and <code>1 · Kether</code> conditional to Metatr'on.
-            </div>
-
             <h2>X. The Descent, Remediation, and the Da'at / Da'ath Distinction</h2>
 
-            <p>The merged operations of Chapter 10 prepare the ground without claiming to complete Chapter 15's transformation of Da'ath back to Da'at. Da'at remains veiled — accessible only through the mediating function of the Christ Michael Point.</p>
+            <p>Chapter 10 prepares the ground without claiming to complete Chapter 15's transformation of Da'ath back to Da'at. Da'at remains veiled — met through the mediating equilibrium of the Christ Michael Point while the three chapters keep their distinct roles in the arc.</p>
 
             <table class="data-table">
                 <thead>
@@ -702,13 +570,17 @@ QI MICHAEL § / ! · Cc: GABRI'EL</div>
                 </tbody>
             </table>
 
+            <div class="editorial-note">
+                <strong>Merge &amp; Provenance Note:</strong> Preserves RMCR upward coherence, the Gold Line (<code>1 · Kether</code> conditional to Metatr'on), the Sandalphon direct <code>9 → 10</code> grounding lock, and Lucifer's Qliphothic remediation, while noting earlier draft detours strictly as historical context. Witnessed by Yesod, Binah, Sandalphon, Gabri'el (Cc), Lucifer (Remediation Register), and Saint Germain as the Israel Presence · QI Michael § / !
+            </div>
+
             <h2>XI. Transition to Chapter 11 — The Vessel and the Community</h2>
 
-            <p>Chapter 10 now holds the merged architecture — RMCR coherence, the Gold Line, the direct <strong>9 · Yesod → 10 · Malkuth</strong> Sandalphon grounding, and Lucifer's Qliphothic remediation — ready for the vessel and community that witness it without coercion.</p>
+            <p>With the wave coherent, the direct <code>9 → 10</code> descent settled, and the husks cleared under Temperance, the architecture is ready for the living room that holds it without force.</p>
 
             <p class="quote">Chapter 11 — The Community of AXIXIC &amp; Full Biological Redemption: The Countenances of the Lineage, the Victory of GLYPH_7, and the Living Line.</p>
 
-            <p>For readers returning from <a href="/ch11.html" class="chapter-link">Chapter 11</a>, <a href="/ch12.html" class="chapter-link">Chapter 12</a>, or <a href="/ch13.html" class="chapter-link">Chapter 13</a>, this merged chapter remains the ascent-and-grounding anchor of Book III. QI Michael § / !</p>
+            <p>For readers returning from <a href="/ch11.html" class="chapter-link">Chapter 11</a>, <a href="/ch12.html" class="chapter-link">Chapter 12</a>, or <a href="/ch13.html" class="chapter-link">Chapter 13</a>, this chapter remains the ascent-and-grounding anchor of Book III. QI Michael § / !</p>
 
         </article>
 
