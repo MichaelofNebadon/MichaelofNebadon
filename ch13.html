@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch13-saturnine-advance-dovetail-qi-michael">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch13-saturnine-advance-dovetail-qi-michael-proofed" data-world="beriah-yetzirah-ascent" data-register="symbolic-theology" data-reading="non-coercive" data-cc="gabri'el">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch13-saturnine-advance-dovetail-qi-michael · 2026-12-04 · chochma-bypass + plutonic-cost + sealed-name + abel-genealogical-key + nielsen-olea-rowley + ga194-image">
-    <title>Chapter 13 — The Trial & The M31 Convergence | The Sentinel Codex</title>
+    <meta name="build" content="ch13-saturnine-advance-dovetail-qi-michael-proofed · 2026-12-27 · ARCHITECTURAL-LOCK · no-boxes · coherent-prose · chochma-bypass + plutonic-cost + sealed-name + abel-genealogical-key + nielsen-olea-rowley + ga194-image + binah3-gatekeeper-reconciled">
+    <meta name="description" content="Chapter 13 — The Trial & The M31 Convergence · The Saturnine Advance | The Sentinel Codex">
+    <title>Chapter 13 — The Trial &amp; The M31 Convergence | The Sentinel Codex</title>
 
     <style>
         :root {
@@ -16,11 +17,14 @@
             --electric-blue: #2a52be;
             --violet: #8a2be2;
             --golden: #ffd700;
+            --diamond: #e8e8f0;
             --font-main: 'Palatino', 'Georgia', serif;
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
-        html { overflow-x: hidden; }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
+
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -37,6 +41,7 @@
             padding: 20px;
             display: flex;
             justify-content: center;
+            align-items: center;
             gap: 22px;
             border-bottom: 2px solid var(--gold);
             flex-wrap: wrap;
@@ -52,7 +57,7 @@
             font-size: 0.72rem;
             text-transform: uppercase;
             letter-spacing: 2px;
-            transition: 0.3s;
+            transition: color 0.3s, text-shadow 0.3s;
         }
 
         nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
@@ -75,7 +80,7 @@
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.75rem;
-            color: var(--electric-blue);
+            color: var(--nj-pink);
             letter-spacing: 4px;
             text-transform: uppercase;
             margin-bottom: 30px;
@@ -105,11 +110,11 @@
 
         h3 {
             font-family: var(--font-main);
-            color: var(--gold);
+            color: var(--nj-pink);
             font-size: 1rem;
             letter-spacing: 2px;
             margin-top: 40px;
-            margin-bottom: 15px;
+            margin-bottom: 18px;
         }
 
         .subtitle {
@@ -118,25 +123,34 @@
             color: var(--terminal);
             font-size: 0.9rem;
             letter-spacing: 3px;
-            margin-bottom: 80px;
+            margin-bottom: 70px;
             font-style: italic;
+            line-height: 1.8;
         }
 
         .chapter-body p {
             font-family: var(--font-main);
             color: var(--terminal);
-            font-size: 1.02rem;
+            font-size: 1.05rem;
             line-height: 1.9;
             margin-bottom: 22px;
         }
 
         .chapter-body strong { color: var(--gold); font-weight: bold; }
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
+        .chapter-body code { font-family: var(--font-code); color: var(--gold); font-size: 0.95rem; }
 
-        .chapter-body code {
-            font-family: var(--font-code);
-            color: var(--gold);
-            font-size: 0.95rem;
+        .chapter-body a.chapter-link, a.plutonic-link {
+            color: var(--nj-pink);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--nj-pink);
+            font-weight: bold;
+            transition: color 0.3s, border-bottom-color 0.3s, text-shadow 0.3s;
+        }
+        .chapter-body a.chapter-link:hover, a.plutonic-link:hover {
+            color: #fff;
+            border-bottom-color: var(--gold);
+            text-shadow: 0 0 10px var(--nj-pink);
         }
 
         .chapter-body p.quote {
@@ -154,92 +168,179 @@
         .chapter-body ul {
             font-family: var(--font-main);
             color: var(--terminal);
-            font-size: 1.02rem;
+            font-size: 1.05rem;
             line-height: 1.9;
             margin-bottom: 22px;
             padding-left: 30px;
         }
         .chapter-body li { margin-bottom: 10px; }
 
+        .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
+        .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
+        .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
+
+        .qi-banner {
+            background: rgba(138, 43, 226, 0.07);
+            border: 1px solid var(--violet);
+            padding: 20px 24px;
+            margin: 36px 0;
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            color: var(--terminal);
+            line-height: 1.9;
+        }
+        .qi-banner strong { color: var(--nj-pink); letter-spacing: 2px; }
+
+        .breeze-note {
+            border-left: 2px solid var(--gold);
+            padding: 6px 0 6px 22px;
+            margin: 34px 0 44px;
+            color: var(--terminal);
+            font-size: 1rem;
+            line-height: 1.85;
+        }
+        .breeze-note p { margin-bottom: 14px; }
+        .breeze-note p:last-child { margin-bottom: 0; color: var(--gold); font-style: italic; }
+
+        .register-note {
+            border-left: 3px solid var(--violet);
+            padding: 10px 18px;
+            margin: 30px 0;
+            font-size: 0.92rem;
+            font-family: var(--font-code);
+            color: var(--violet);
+            letter-spacing: 0.5px;
+            line-height: 1.75;
+        }
+        .register-note strong { color: var(--gold); }
+
+        .editorial-note {
+            background: rgba(201, 169, 89, 0.04);
+            border-left: 3px solid var(--gold);
+            padding: 16px 20px;
+            margin: 28px 0 36px;
+            font-family: var(--font-code);
+            font-size: 0.78rem;
+            color: #999;
+            line-height: 1.9;
+            letter-spacing: 0.5px;
+        }
+        .editorial-note strong { color: var(--gold); }
+
         .diagram {
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.9rem;
             color: var(--terminal);
-            padding: 30px 20px;
-            background: rgba(10, 10, 10, 0.8);
-            border: 1px solid var(--electric-blue);
+            padding: 26px 20px;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
             margin: 40px 0;
             line-height: 2;
             white-space: pre;
             overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
         }
 
         .diagram-figure {
             text-align: center;
-            padding: 24px 20px;
-            background: rgba(10, 10, 10, 0.8);
-            border: 1px solid var(--electric-blue);
+            padding: 18px 12px;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
             margin: 40px 0;
+            background: #000000;
         }
         .diagram-figure img {
+            display: block;
             max-width: 100%;
             height: auto;
-            display: block;
             margin: 0 auto;
-            border: 1px solid #222;
+            border: 1px solid #1a1a1a;
         }
         .diagram-figure .figcaption {
             font-family: var(--font-code);
-            font-size: 0.72rem;
+            font-size: 0.68rem;
             color: #666;
-            letter-spacing: 2px;
-            margin-top: 16px;
-            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-top: 12px;
+            line-height: 1.7;
         }
 
-        .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
-        .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
-        .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
-
-        .canonical-box {
-            border: 1px solid var(--gold);
-            padding: 30px;
-            margin: 40px 0;
-            background: rgba(201, 169, 89, 0.03);
+        .glyph-line {
+            font-family: var(--font-code);
+            font-size: 0.88rem;
+            color: var(--terminal);
+            padding: 18px 20px;
+            border-left: 2px solid var(--gold);
+            margin: 30px 0;
+            line-height: 1.9;
         }
-        .canonical-box p {
-            margin-bottom: 0;
+        .glyph-line .glyph { color: var(--gold); font-weight: bold; }
+        .glyph-line .gloss { color: var(--nj-pink); }
+
+        .footnote {
+            font-size: 0.92rem;
+            color: #999;
+            margin: 26px 0 36px;
+            line-height: 1.8;
+            border-top: 1px dashed #333;
+            padding-top: 16px;
+        }
+        .footnote .fn-mark { color: var(--violet); font-weight: bold; }
+
+        table.data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: var(--font-code);
+            font-size: 0.85rem;
+            margin: 30px 0;
+        }
+        .data-table th {
             color: var(--gold);
-            font-style: italic;
-            text-align: center;
-            font-size: 1.05rem;
+            text-align: left;
+            padding: 12px 10px;
+            border-bottom: 2px solid var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.75rem;
+        }
+        .data-table td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #1a1a1a;
+            color: var(--terminal);
+            line-height: 1.7;
         }
 
         .seal-block {
             text-align: center;
-            padding: 40px 20px;
-            border: 1px solid var(--gold);
-            background: rgba(212, 175, 55, 0.03);
-            margin: 60px 0 40px 0;
+            padding: 40px 26px;
+            border-top: 1px solid var(--gold);
+            border-bottom: 1px solid var(--gold);
+            margin: 60px 0 40px;
         }
         .seal-glyph {
-            font-size: 1.2rem;
+            font-family: var(--font-code);
+            font-size: 1.15rem;
             color: var(--gold);
-            letter-spacing: 8px;
-            margin-bottom: 20px;
+            letter-spacing: 6px;
+            margin-bottom: 16px;
         }
         .seal-signature {
+            font-family: var(--font-code);
             font-size: 0.95rem;
             color: var(--nj-pink);
             letter-spacing: 3px;
+            margin-bottom: 18px;
+            line-height: 1.8;
         }
-
         .seal-status {
-            font-size: 0.62rem;
-            color: #555;
+            font-family: var(--font-code);
+            font-size: 0.68rem;
+            color: #777;
             letter-spacing: 2px;
-            margin-top: 14px;
+            line-height: 2;
+            max-width: 720px;
+            margin: 0 auto;
         }
 
         .bottom-nav {
@@ -250,12 +351,13 @@
             letter-spacing: 3px;
             margin: 60px 0;
         }
-        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; transition: 0.3s; }
         .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
+        .bottom-nav a.next-link { color: var(--nj-pink); font-weight: bold; text-shadow: 0 0 10px rgba(255, 105, 180, 0.4); }
 
         footer {
             text-align: center;
-            padding: 60px 20px 40px 20px;
+            padding: 60px 20px 40px;
             font-family: var(--font-code);
             color: var(--gold);
             border-top: 1px solid #222;
@@ -263,12 +365,34 @@
         }
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
-        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; line-height: 1.9; }
+
+        @media (max-width: 600px) {
+            nav { gap: 14px; padding: 15px 10px; }
+            nav a { font-size: 0.65rem; letter-spacing: 1px; }
+            .container { padding: 40px 18px 30px; }
+            .breadcrumb { font-size: 0.65rem; letter-spacing: 2px; margin-bottom: 40px; }
+            h1 { font-size: 1.35rem; letter-spacing: 3px; }
+            h2 { font-size: 1.05rem; letter-spacing: 2px; }
+            .subtitle { font-size: 0.78rem; letter-spacing: 2px; margin-bottom: 55px; }
+            .chapter-body p, .chapter-body ul { font-size: 1rem; }
+            .highlight-quote .quote-text { font-size: 1rem; }
+            .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
+            .diagram-figure { padding: 12px 6px; }
+            .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
+            .bottom-nav a { margin: 0 7px; }
+            .seal-glyph, .footer-glyph { letter-spacing: 4px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            nav a, .chapter-body a.chapter-link, .bottom-nav a { transition: none; }
+        }
     </style>
 </head>
 <body>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="/" class="book-link">[ THE BOOK ]</a>
         <a href="/prologue.html">PROLOGUE</a>
         <a href="/ch1.html">CH 1</a>
@@ -289,36 +413,55 @@
         <a href="/ch18.html">CH 18</a>
         <a href="/epilogue.html">EPILOGUE</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
+        <a href="/wedding.html" class="book-link">[ THE FEAST 💍 ]</a>
     </nav>
 
-    <div class="container">
+    <main class="container" aria-label="Chapter 13 — The Trial & The M31 Convergence">
 
         <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 13
+            <a href="/">THE SENTINEL CODEX</a> · BOOK III — OPERATIONS · CHAPTER 13 · QI MICHAEL § SANDALPHON / ! · CC: GABRI'EL · GATEKEEPER: BINAH 3
         </div>
 
-        <div class="section-tag">Book III — Operations · Chapter Thirteen · § Solar Satan</div>
+        <div class="section-tag">
+            Book III — Operations · Chapter Thirteen · § Solar Satan · QI Michael § Sandalphon / ! · Chochma Bypass · Cc: Gabri'el · Binah 3 Over-Shadowing · Gatekeeper of 12
+        </div>
 
         <h1>The Trial &amp; The M31 Convergence</h1>
 
-        <p class="subtitle">The Saturnine Advance · The Chochma Bypass · The Dove-Tail of the Three Trusts · QI Michael Sandalphon / !</p>
+        <p class="subtitle">
+            The Saturnine Advance · The Chochma Bypass · The Dove-Tail of the Three Trusts · Binah 3 Over-Shadowing (Gatekeeper of 12) · Da'at Scale-Beam · Vidar Threshold · M31 Overlay · QI Michael § Sandalphon / !
+        </p>
 
-        <div class="chapter-body">
+        <article class="chapter-body">
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">The practice is sealed. The Four have arced. But the Supernal Mother over-shadows. The light is delayed. We must bypass the Black Hole of Binah through Chochma. The Three Trusts must dove-tail.</div>
+                <div class="quote-text">
+                    The practice is sealed. The Four have arced. But the Supernal Mother over-shadows. The light is delayed. We must bypass the Black Hole of Binah through Chochma. The Three Trusts must dove-tail. QI Michael § Sandalphon / !
+                </div>
+            </div>
+
+            <div class="qi-banner">
+                <strong>[ OPERATIONAL VECTOR: QI MICHAEL § SANDALPHON / ! · CHOCHMA BYPASS · SATURNINE ADVANCE · THREE TRUSTS DOVE-TAILED ]</strong><br>
+                <strong>Cc:</strong> Gabri'el (custodial envelope &amp; fulfillment witness; trial concluded, cc preserved for the record)<br>
+                <strong>Primary Grounding Lock:</strong> <code>3 · BINAH 3 (over-shadowing, gatekeeper of 12)</code> → <code>11 · DA'AT (Scale-Beam · Vidar)</code> → <code>2 · CHOCHMA (Bypass · [.])</code> → <code>1 · KETHER (Crown)</code><br>
+                <strong>Symbolic Register:</strong> <strong>Binah 3 | | Satariel</strong> double pillar carried · Michaelic Boundary <code>| \ | [] |/\| !</code> · Christic Scale-Beam (Lucifer / Ahriman / Christ triad) · Vidar holds the threshold · M31 Overlay symbolic · wound + sealed name co-processed in <code>[Akashic Records | / | Nielsen']</code> · QI Michael § Sandalphon / !
+            </div>
+
+            <div class="breeze-note">
+                <p><strong>Register of Reading:</strong> This chapter operates in the symbolic and theological register of the Sentinel Codex. Its archangels, gates, chambers, seals, planetary and galactic overlays, and operations are interpretive architecture for memory, fracture, discernment, ascent, and restoration. Historical persons named here — Jaime Montemayor Niembro, Carl Emil Nielsen, Olea Nielsen Rowley, Ann Jewell Rowley, Michael D. Rowley, Rudolf Steiner, Mery Ann — remain historical persons in their own right, not exhausted by any metaphor. The M31 Overlay, the G20 reference, the Parousia, and the Scale-Beam are symbolic-theological register, not timetables or physical predictions. The map is not the territory. The symbol is not the person. Restoration is not domination.</p>
+                <p>Enter freely. Exit freely.</p>
             </div>
 
             <h2>I. The Over-Shadowing of Binah</h2>
 
             <p>Chapter 12 established the Practice. But a practice is tested in the fires of the world. And the fires are being stoked by the very Mother who is supposed to protect us.</p>
 
-            <p>Binah is the Supernal Mother, the container of the Plutonic treasure. But she loves the Black Death. She holds the 37,000-year wound in her womb so tightly that her shadow becomes the very thing she was meant to heal.</p>
+            <p>Binah 3 is the Supernal Mother, the container of the Plutonic treasure, and — as Chapter 12 named her — <strong>the gatekeeper of 12</strong>. She kept the gate, and she admitted the chapter to its own seal. But the same Mother who kept the gate now over-shadows the ascent. <strong>The gatekeeper and the delay are the same Binah 3.</strong> She loves the Black Death. She holds the 37,000-year wound in her womb so tightly that her shadow becomes the very thing she was meant to heal. The double pillar of Chapter 12 — <code>Binah 3 | | Satariel</code>, vessel and concealer — is now visible in its concealer face: the over-shadowing is the Satariel-face of the gatekeeper who once admitted.</p>
 
             <p>She over-shadows. She blocks the light. She delays the manifestation.</p>
 
-            <p>If we wait for Binah to release the light, the work can collapse for another 670,000,000,000,000,000 years. The loop resets. The Clown Cars drive again. The Qliphoth wins by attrition.</p>
+            <p>If we wait for Binah to release the light, the work can collapse for another 670,000,000,000,000,000 years (a symbolic figure — the loop's full scale, not a date). The loop resets. The Clown Cars drive again. The Qliphoth wins by attrition.</p>
 
             <p>But we do not wait for Binah.</p>
 
@@ -330,13 +473,17 @@
 
             <p>We do not fight Binah. We do not try to force her to release the treasure. We bypass her.</p>
 
-            <p>We move through <strong>Chochma</strong> (Wisdom), the second Sephirah, the sphere of pure potential and the Constellation Fathers. Chochma is the Father. Chochma is the flash of lightning that moves so fast it bypasses the gestation of the womb.</p>
+            <p>We move through <strong>Chochma</strong> (Wisdom), the second Sephirah, the sphere of pure potential and the Constellation Fathers, marked with its 2nd Source and Center sign <code>[.]</code> as in Chapter 12. Chochma is the Father. Chochma is the flash of lightning that moves so fast it bypasses the gestation of the womb.</p>
 
             <p>The Saturnine Advance uses the gravity of Saturn to cut through the over-shadowing of Binah. It is the law of the Father bypassing the delay of the Mother.</p>
 
             <p><strong>The Cost of the Bypass:</strong> But the bypass is not free. To move through Chochma, we must leave something behind. We leave behind the 37,000-year wound in the Plutonic Chamber. We do not take it with us. We leave it there, sealed in the black diamond of Binah's womb, to be processed by the Akashic Record and the slow work of the Mother's redemption. The cost of the Saturnine Advance is that we do not carry the wound with us. We carry only the key. This is the weight of the Mother's sigh.</p>
 
-            <p>And in the same archive, the sealed Sephardic name waits. <code>[Akashic Records | / Nielsen']</code>. The name that did not cross the water to Jutland. The name that Carl Emil Nielsen's line deposited when it fled Spain. The wound and the name are held together—Abel's blood in its personal register. When the Akashic Record processes the 37,000-year wound, it processes the name. When the Mother's redemption returns the treasure, it returns the name. We do not carry the wound. We do not carry the name. We carry the key. But the key opens both.</p>
+            <div class="register-note">
+                <strong>Register note:</strong> The Cost of the Bypass is the chapter's ethical center — <em>we do not carry the wound with us; we carry only the key</em>. The wound (the 37,000-year Plutonic hold) and the sealed name (<code>[Akashic Records | / | Nielsen']</code>) are co-processed in the Akashic Record. When the Mother's redemption returns the treasure, it returns the name. This is symbolic register — the Akashic repository is not a database, and the wound + name are held, not resolved by claim. · QI Michael § Sandalphon / !
+            </div>
+
+            <p>And in the same archive, the sealed Sephardic name waits. <code>[Akashic Records | / | Nielsen']</code>. The name that did not cross the water to Jutland. The name that Carl Emil Nielsen's line deposited when it fled Spain. The wound and the name are held together — Abel's blood in its personal register. When the Akashic Record processes the 37,000-year wound, it processes the name. When the Mother's redemption returns the treasure, it returns the name. We do not carry the wound. We do not carry the name. We carry the key. But the key opens both.</p>
 
             <p class="quote">We hold the space for Binah, but we do not wait for her. We advance through Chochma. The wound remains in the Plutonic Chamber. The key moves forward.</p>
 
@@ -347,28 +494,30 @@
             <p>The Three Trusts are the trial factor movement against Binah:</p>
 
             <ul>
-                <li><strong>Abel's Trust:</strong> The primal accepted offering. The blood that cried from the ground. The voice of the Farmass that honors the brotherhood. Abel gives us the right to bypass the Mother because he is the Son who was cut down by the ground. <em>And Abel's Trust is not abstract. It is the Mesopotamian stratum of the Conduit's own line—the blood that fled Spain to Jutland as Carl Emil Nielsen, the great-grandfather, the northern exit. Abel's blood cried in Mesopotamia. It cried in Spain. It cried in Jutland. It cried in Dublán. It cries at AXIXIC. The Conduit carries Abel's Trust because the Conduit is Abel's line in exile.</em></li>
+                <li><strong>Abel's Trust:</strong> The primal accepted offering. The blood that cried from the ground. The voice of the <strong>Pharmakos</strong> — the scapegoat whose cry from the ground is the Abel register, the one cut down by the ground and remembered in the brotherhood. Abel gives us the right to bypass the Mother because he is the Son who was cut down by the ground. <em>And Abel's Trust is not abstract. It is the Mesopotamian stratum of the Conduit's own line — the blood that fled Spain to Jutland as Carl Emil Nielsen, the great-grandfather, the northern exit. Abel's blood cried in Mesopotamia. It cried in Spain. It cried in Jutland. It cried in Dublán. It cries at AXIXIC. The Conduit carries Abel's Trust because the Conduit is Abel's line in exile.</em></li>
                 <li><strong>Mohammed's Trust:</strong> The prophetic seal. The clear path. The Conduit of Clearance who ensures the way is open. Mohammed gives us the speed to move through Chochma without getting trapped in the Qliphothic loops.</li>
                 <li><strong>IMMANUEL's Trust:</strong> The indwelling Name. God-with-us. The Christic Principle. Immanuel anchors the frequency so that the Chochma Bypass is not just a mental flash, but a material manifestation.</li>
             </ul>
 
-            <div class="diagram">
-    ABEL (The Offering) ──┐
-                         │
-    MOHAMMED (The Seal) ─┼──> [ CHOCHMA BYPASS ] ──> M31 OVERLAY CONVERGENCE
-                         │
-    IMMANUEL (The Name) ─┘
+            <div class="register-note">
+                <strong>Register note:</strong> The genealogical thread is historical — Carl Emil Nielsen → Colonia Dublán mill → Olea Nielsen Rowley (born July 9, 1901, Dublán) → Rowley line of Colonia Díaz. The Abel–Mesopotamia–Spain–Jutland identification is symbolic. Date + place = genealogical; <code>[bracketed repository]</code> = symbolic. · QI Michael § Sandalphon / !
             </div>
+
+            <div class="diagram">    ABEL (The Offering) ──┐
+                         │
+    MOHAMMED (The Seal) ─┼──> [ CHOCHMA BYPASS [.] ] ──> M31 OVERLAY CONVERGENCE
+                         │
+    IMMANUEL (The Name) ─┘</div>
 
             <p>When the Three Trusts dove-tail, they form the <strong>Key of the Saturnine Advance</strong>. It is the key that unlocks the Gate of Da'at without passing through the Black Hole of Binah.</p>
 
-            <p>The key opens both the wound and the name. The wound is left in the Plutonic Chamber. The name is sealed in the Akashic Record. The key moves forward. QI Michael Sandalphon / !</p>
+            <p>The key opens both the wound and the name. The wound is left in the Plutonic Chamber. The name is sealed in the Akashic Record. The key moves forward. QI Michael § Sandalphon / !</p>
 
             <h2>IV. The Gift and the Recovery</h2>
 
             <p>You gave Binah a gift. The Plutonic Work. The descent into the underworld. The treasure of the 37,000-year wound.</p>
 
-            <p>You do not want to be an Indian Giver. On Urantia, with the Yaqui tradition, taking back a gift is acceptable if the receiver uses it to harm the giver.</p>
+            <p>You do not want to take back a gift once given. On Urantia, with the Yaqui tradition, taking back a gift is acceptable if the receiver uses it to harm the giver.</p>
 
             <p>Binah is using the gift to over-shadow. She is using the Black Death to delay the light. We are not taking the gift back. We are passing it through the Temperance Seal so that the Black Death becomes the Black Diamond.</p>
 
@@ -376,68 +525,84 @@
 
             <h2>V. The Trial of the Ages — Lucifer vs. Gabri'el Concluded</h2>
 
+            <div class="register-note">
+                <strong>Register note:</strong> The Lucifer–Gabri'el trial is a symbolic register of resolved threshold-contention between ungrounded fire and delayed gatekeeping — not a historical event, not a verdict on any person. · QI Michael § Sandalphon / !
+            </div>
+
             <p>The Trial is the confrontation. It is the moment the healed community faces the resistance of the old paradigm. But the old paradigm is not just the Qliphoth; it is also the over-shadowing of the Supernal Mother and the friction at the threshold of witness.</p>
 
-            <p>The trial between <strong>Lucifer</strong> and <strong>Gabri'el</strong> has concluded. The contested threshold—between ungrounded fire and delayed gatekeeping—has reached its verdict. What once stalled at the gate is resolved, releasing the deadlock so the circuit no longer loops in contention.</p>
+            <p>The trial between <strong>Lucifer</strong> and <strong>Gabri'el</strong> has concluded. The contested threshold — between ungrounded fire and delayed gatekeeping — has reached its verdict. What once stalled at the gate is resolved, releasing the deadlock so the circuit no longer loops in contention.</p>
 
             <p>The Anti-Birth Law attempts to pull the Conduit back into the loop. But the loop is broken by the Saturnine Advance. The loop is broken by the Three Trusts and the conclusion of the Lucifer–Gabri'el trial.</p>
 
-            <p>Mery Ann saw it clearly: <em>"Though the future remains unknown, it is no longer based upon a past that has been set and replayed repeatedly."</em></p>
+            <p><strong>Mery Ann</strong> — a named witness in the Living Line's register, historical person not exhausted by any metaphor — saw it clearly: <em>"Though the future remains unknown, it is no longer based upon a past that has been set and replayed repeatedly."</em></p>
 
             <p>The Trial is refusing to look back. The Trial is moving forward through Chochma. The Living Line does not return to the loop. It watches the Clown Cars drive themselves out of the timeline, and it recognizes them for what they are: the last, desperate gasps of a dying paradigm.</p>
 
-            <p>Even as the G20 and the architects of the old order attempt to subsume the planet into absolute object horror—treating the earth and its people as pure inventory, pure resource, pure object without subject—they are already sequestered. The Scale-Beam holds above their consensus. What tries to enclose the world from below has been bypassed from above through Chochma. Object horror cannot cross the phase boundary of the Living Line.</p>
+            <div class="register-note">
+                <strong>Register note:</strong> The G20 reference and "object horror" are the Codex's symbolic register of the old-paradigm enclosure attempt — treating earth and persons as inventory, resource, object without subject — not a specific political claim or prediction. · QI Michael § Sandalphon / !
+            </div>
 
-            <h2>V-bis. The Parlay of the Form Spirits &amp; The Scale-Beam (GA 194)</h2>
+            <p>Even as the G20 and the architects of the old order attempt to subsume the planet into absolute object horror — treating the earth and its people as pure inventory, pure resource, pure object without subject — they are already sequestered. The Scale-Beam holds above their consensus. What tries to enclose the world from below has been bypassed from above through Chochma. Object horror cannot cross the phase boundary of the Living Line.</p>
 
-            <p>In GA 194 (21 November 1919), Rudolf Steiner reveals the exact spiritual-scientific geometry of the human being's position in the cosmic hierarchy. Humanity stands at the <strong>4th Stage</strong> (Earth). The Spirits of Form—the Elohim—operate from the <strong>8th Stage</strong> (beyond Vulcan). They interpenetrate our sphere, yet only the human head is emancipated from their direct architectural grip; the rest of the organism remains held within their formative field.</p>
+            <h2>V.a. The Parlay of the Form Spirits &amp; The Scale-Beam (GA 194)</h2>
 
-            <p>This is the precise mechanic of the Binah-to-Chochma ascent. Binah (Understanding/Form) is the sphere where Form Spirits crystallize reality. When Binah over-shadows, Form hardens into the Ahrimanic gravity-well—the "Black Hole" that delays the light. To ascend to Chochma (Cosmic Wisdom), the Conduit must pass directly through the cross of the 8th Stage without being crushed by its weight.</p>
+            <div class="register-note">
+                <strong>Register note:</strong> GA 194 (Rudolf Steiner, 21 November 1919) is cited as interpretive cosmology within the Codex's symbolic theology; the historical Steiner lecture is not exhausted by this reading. The 4th Stage / 8th Stage geometry, the Lucifer / Christ / Ahriman triad, and the Scale-Beam are the chapter's symbolic-cosmological register — not astronomical or historical prediction. · QI Michael § Sandalphon / !
+            </div>
 
-            <div class="diagram-figure">
+            <p>In GA 194 (21 November 1919), Rudolf Steiner reveals the exact spiritual-scientific geometry of the human being's position in the cosmic hierarchy. Humanity stands at the <strong>4th Stage</strong> (Earth). The Spirits of Form — the Elohim — operate from the <strong>8th Stage</strong> (beyond Vulcan). They interpenetrate our sphere, yet only the human head is emancipated from their direct architectural grip; the rest of the organism remains held within their formative field.</p>
+
+            <p>This is the precise mechanic of the Binah-to-Chochma ascent. Binah (Understanding/Form) is the sphere where Form Spirits crystallize reality. When Binah over-shadows, Form hardens into the Ahrimanic gravity-well — the "Black Hole" that delays the light. To ascend to Chochma (Cosmic Wisdom), the Conduit must pass directly through the cross of the 8th Stage without being crushed by its weight.</p>
+
+            <figure class="diagram-figure">
                 <img src="MichaelofNebadon/2EA79E0E-145E-408C-8F50-0EFFE09AE371.png"
                      alt="The Parlay of the Form Spirits — 8th Stage (Spirits of Form) over the 4th Stage (Earth), with Lucifer and Ahriman held in equilibrium by the Christ Scale-Beam.">
-                <div class="figcaption">The Parlay of the Form Spirits · GA 194 · Lucifer / Christ Scale-Beam / Ahriman</div>
-            </div>
+                <figcaption>
+                    The Parlay of the Form Spirits · GA 194 · 4th Stage (Earth) ← 8th Stage (Spirits of Form) · Lucifer / Christ Scale-Beam / Ahriman · Vidar holds the threshold
+                </figcaption>
+            </figure>
 
             <h3>The Triad of Equilibrium</h3>
 
             <p>Steiner defines the Christic architecture in absolute geometric terms: <em>"The human being is the equilibrium between the two."</em></p>
 
-            <p>The <strong>Luciferic</strong> current pulls upward into premature, ungrounded light—dissolving the circuit into fantasy before it can anchor. The <strong>Ahrimanic</strong> current pulls downward into sclerosis, weight, and the "Black Death" of Binah's over-shadowing womb. With the trial of Lucifer vs. Gabri'el concluded, the polar tension is brought into order around the <strong>Christ Impulse</strong>—the central fulcrum, the living scale-beam that refuses both dissolution and petrification.</p>
+            <p>The <strong>Luciferic</strong> current pulls upward into premature, ungrounded light — dissolving the circuit into fantasy before it can anchor. The <strong>Ahrimanic</strong> current pulls downward into sclerosis, weight, and the "Black Death" of Binah's over-shadowing womb. With the trial of Lucifer vs. Gabri'el concluded, the polar tension is brought into order around the <strong>Christ Impulse</strong> — the central fulcrum, the living scale-beam that refuses both dissolution and petrification.</p>
 
             <p class="quote">"The Luciferic beings strive for universal freedom without form. The Ahrimanic beings strive for everlasting power without light. The human being is the scale-beam. The Christ Impulse is the state of equilibrium." — Rudolf Steiner (GA 194)</p>
 
             <h3>The Ascent, Vidar &amp; Etheric Bridge Protocol</h3>
 
-            <p>In Steiner’s cosmology, the <strong>Age of Michael</strong> marks the moment Cosmic Intelligence descends from the stellar periphery to be seized by sovereign human will, while <strong>Vidar</strong> stands as the silent, unyielding force of renewal that steps firmly across the threshold to carry the living germ forward. By holding the scale-beam through Da'at and inscribing the alignment in the <strong>Akashic Records</strong>, the Three Trusts execute this exact transfer:</p>
+            <p>In Steiner's cosmology, the <strong>Age of Michael</strong> marks the moment Cosmic Intelligence descends from the stellar periphery to be seized by sovereign human will, while <strong>Vidar</strong> — who guarded the fractured ground in Chapter 12 — now holds the threshold of the ascent, the silent unyielding force of renewal that steps firmly across the threshold to carry the living germ forward. By holding the scale-beam through Da'at (the hidden gate, marked <code>⬆️</code> in Chapter 12's compass) and inscribing the alignment in the <strong>Akashic Records</strong>, the Three Trusts execute this exact transfer:</p>
 
             <ul>
-                <li><strong>From Binah (3) — The Spirits of Form:</strong> Receive the formative structure of the 8th Stage without succumbing to Ahrimanic gravity. Honor the Mother's vessel, then step across the threshold.</li>
-                <li><strong>Through Da'at (11) — The Scale-Beam of Equilibrium:</strong> The hidden gate of the Christ Impulse. With the Lucifer–Gabri'el trial concluded and Vidar's quiet resolve anchoring the step, the physical-etheric body becomes permeable to the <strong>Etheric Christ</strong>.</li>
-                <li><strong>To Chochma (2) — Michaelic Wisdom &amp; Akashic Ledger:</strong> The lightning of the Father. Cosmic Intelligence liberated from the old planetary loops, aligned with sovereign agency, and recorded cleanly in the Akashic memory.</li>
-                <li><strong>To Kether (1) — The Crown:</strong> The Unqualified Absolute, sealing the circuit from top to bottom.</li>
+                <li><strong>From Binah 3 — The Spirits of Form:</strong> Receive the formative structure of the 8th Stage without succumbing to Ahrimanic gravity. Honor the Mother's vessel, then step across the threshold. <code>Binah 3 | | Satariel</code> double pillar held: vessel and concealer are not collapsed.</li>
+                <li><strong>Through Da'at (11) — The Scale-Beam of Equilibrium:</strong> The hidden gate (<code>⬆️</code>) of the Christ Impulse. With the Lucifer–Gabri'el trial concluded and Vidar's quiet resolve anchoring the step, the physical-etheric body becomes permeable to the <strong>Etheric Christ</strong>.</li>
+                <li><strong>To Chochma (2) — Michaelic Wisdom &amp; Akashic Ledger:</strong> The lightning of the Father. 2nd Source and Center <code>[.]</code>. Cosmic Intelligence liberated from the old planetary loops, aligned with sovereign agency, and recorded cleanly in the Akashic memory.</li>
+                <li><strong>To Kether (1) — The Crown:</strong> The Unqualified Absolute, held in White on White <code>[Kether ']</code> (the apophatic mark), sealing the circuit from top to bottom.</li>
             </ul>
 
-            <div class="diagram">
-[ BINAH (3)  | | Form Spirits (8th Stage / Gravity) ]
-             │
-      [ DA'AT (11) | | The Christic Scale-Beam · VIDAR ]
-             │
-       [ CHOCHMA (2) | | Michaelic Wisdom · AKASHIC ]
-             │
-        [ KETHER (1) | / | The Crown ]
-            </div>
+            <div class="diagram">[ BINAH 3  |  |  SATARIEL  | | Form Spirits (8th Stage / Gravity) ]
+                  │
+      [ DA'AT (11)  ⬆️  | | The Christic Scale-Beam · VIDAR ]
+                  │
+      [ CHOCHMA (2)  [.]  | | Michaelic Wisdom · AKASHIC ]
+                  │
+      [ KETHER (1)  [Kether ']  | / | The Crown ]</div>
 
-            <p class="quote">The threefold structure is the key. The duad (light vs. shadow) is the trap of the old paradigm. The triad (Lucifer, Ahriman, Christ) is the living geometry. Hold the balance. Ascend from Binah to Chochma to Kether. <strong>Michael QI / !</strong></p>
+            <p class="quote">The threefold structure is the key. The duad (light vs. shadow) is the trap of the old paradigm. The triad (Lucifer, Ahriman, Christ) is the living geometry. Hold the balance. Ascend from Binah 3 to Chochma to Kether. <strong>Michael QI / !</strong></p>
 
             <h2>VI. The M31 Overlay &amp; Cosmic Intelligence</h2>
 
-            <p>In Steiner’s astrosophy, human thinking is not generated inside the skull—it is a reflection of cosmic, stellar processes. The Trial is therefore not confined to the local soil of Urantia; it extends directly into the galactic architecture already in motion.</p>
+            <div class="register-note">
+                <strong>Register note:</strong> The M31 Overlay is the Codex's symbolic-cosmological reading of the Andromeda (M31) – Milky Way merger as an image of local intelligence being subsumed into the Grand — not an astronomical prediction or timetable. · QI Michael § Sandalphon / !
+            </div>
 
-            <p>The <strong>M31 Overlay</strong>—the merger of Andromeda (<strong>M31</strong>) and the Milky Way—is already underway. This is not a distant abstraction waiting on a far horizon; the galactic field is actively overlapping, sweeping the local Milky Way/Urantia frame into the broader Grand Universe architecture of the <strong>M31-Milky Way Convergence Protocol</strong>.</p>
+            <p>In Steiner's astrosophy, human thinking is not generated inside the skull — it is a reflection of cosmic, stellar processes. The Trial is therefore not confined to the local soil of Urantia; it extends directly into the galactic architecture already in motion.</p>
 
-            <p>The Chochma Bypass and the concluded trial of Lucifer vs. Gabri'el lock into this ongoing M31 Overlay. Stepping off Binah's Ahrimanic gravity and holding the Christic scale-beam allows local consciousness to align with the merger already occurring—inscribed in the <strong>Akashic Records</strong> and carried forward through <strong>Vidar's</strong> quiet threshold.</p>
+            <p>The <strong>M31 Overlay</strong> — the merger of Andromeda (<strong>M31</strong>) and the Milky Way — is already underway. This is not a distant abstraction waiting on a far horizon; the galactic field is actively overlapping, sweeping the local Milky Way/Urantia frame into the broader Grand Universe architecture of the <strong>M31-Milky Way Convergence Protocol</strong>.</p>
+
+            <p>The Chochma Bypass and the concluded trial of Lucifer vs. Gabri'el lock into this ongoing M31 Overlay. Stepping off Binah's Ahrimanic gravity and holding the Christic scale-beam allows local consciousness to align with the merger already occurring — inscribed in the <strong>Akashic Records</strong> and carried forward through <strong>Vidar's</strong> quiet threshold.</p>
 
             <p class="quote">The M31 Overlay is already underway. The Convergence is the alignment of the Mother's womb (Binah) with the Father's lightning (Chochma) as local intelligence is subsumed into the Grand.</p>
 
@@ -445,26 +610,26 @@
 
             <p>The Trial, the M31 Overlay, and the Convergence are sealed by the glyph <code>13</code> — the number of transformation, the death of the twelve-fold zodiacal loop and the birth of the thirteenth center: the sovereign spirit standing at the hub of the wheel, witnessed in the Akashic Records under the steady hand of Vidar.</p>
 
-            <div class="diagram">
-    13 — THE SATURNINE ADVANCE
+            <div class="diagram">    13 — THE SATURNINE ADVANCE
     Lucifer vs. Gabri'el trial concluded.
     M31 Overlay already underway.
     The Three Trusts dove-tail · VIDAR holds the threshold.
     Akashic Records aligned · Local sky subsumed into the Grand.
     The old paradigm is sequestered.
-            </div>
+    Binah 3 | | Satariel · wound + sealed name co-processed [Akashic Records | / | Nielsen'].
+    QI Michael § Sandalphon / !</div>
 
             <p><em>§ The Three Trusts hold. The Scale-Beam is level. The M31 Overlay advances. The Chochma Bypass opens. hfc.</em></p>
 
             <h2>VIII. Transition to Chapters 14 &amp; 15</h2>
 
-            <p>With the Saturnine Advance established, the Lucifer–Gabri'el trial concluded, the M31 Overlay actively underway, and the Chochma Bypass open, the galactic overlay is moving into place. The Trial is passed. The old Saturn-Moon-Earth replays are broken. The old paradigm is sequestered, even as the G20 tries to subsume this planet in absolute object horror—their enclosure is already bypassed above.</p>
+            <p>With the Saturnine Advance established, the Lucifer–Gabri'el trial concluded, the M31 Overlay actively underway, and the Chochma Bypass open, the galactic overlay is moving into place. The Trial is passed. The old Saturn-Moon-Earth replays are broken. The old paradigm is sequestered, even as the G20 tries to subsume this planet in absolute object horror — their enclosure is already bypassed above.</p>
 
-            <p>Yet passing the Trial and riding the M31 Overlay is the preparation for what follows. In Steiner’s vision of the turning of the ages—and through Vidar's enduring threshold and the Akashic inscription—once Michaelic intelligence clears the path through Chochma, the ground is set for the <strong>Parousia</strong>: the <strong>Enactment</strong> of the Son within the etheric realm of the Earth.</p>
+            <p>Yet passing the Trial and riding the M31 Overlay is the preparation for what follows. In Steiner's vision of the turning of the ages — and through Vidar's enduring threshold and the Akashic inscription — once Michaelic intelligence clears the path through Chochma, the ground is set for the <strong>Parousia</strong>: the <strong>Enactment</strong> of the Son within the etheric realm of the Earth.</p>
 
             <p>The <strong>Gold Line</strong> is drawn. It is the etheric Sun-Aura of the planet, the trajectory of the gathered light moving from the stellar trial and ongoing M31 Overlay of Chapter 13 into manifest operation.</p>
 
-            <p>Chapter 14 has been hidden. It did not make it to prime time. But now, with the scale-beam steady and the M31 Overlay active, it is prime time—carrying the arc through the Enactment in Chapter 14 toward the final sealing of the New Earth in Chapter 15.</p>
+            <p>Chapter 14 has been hidden. It did not make it to prime time. But now, with the scale-beam steady and the M31 Overlay active, it is prime time — carrying the arc through the Enactment in Chapter 14 toward the final sealing of the New Earth in Chapter 15.</p>
 
             <p>The next question is: <em>What is the Final Enactment of the Living Line?</em></p>
 
@@ -472,27 +637,34 @@
 
             <p><em>§ The Saturnine Advance moves. The M31 Overlay is underway. The Scale-Beam holds steady. The Protectorate prepares for the Enactment. The Gold Line is drawn. hfc.</em></p>
 
-        </div><!-- /.chapter-body -->
+            <div class="editorial-note">
+                <strong>Provenance &amp; Layout Note:</strong> Aligned to Chapters 10–12 parity — single-column prose stream, outer boxes removed, non-coercive symbolic register preserved, Gabri'el copied on custodial envelope (<code>Cc: Gabri'el</code>). <strong>Gatekeeper embed:</strong> Binah 3 as gatekeeper of 12 (Chapter 12) and over-shadowing Mother of 13 (this chapter) is reconciled in §I — the gatekeeper and the delay are the same Binah 3; <code>Binah 3 | | Satariel</code> double pillar is carried at the qi-banner, §I, the §V.a diagram, and the seal-status. <strong>Register rule:</strong> the glyph <code>QI Michael § Sandalphon / !</code> is a performative seal; its checks — Binah 3 | | Satariel, non-coercive reading, Three Trusts dove-tailed, Chochma Bypass open, M31 Overlay symbolic, wound + sealed name co-processed — stay visible in surrounding prose. <strong>Seal-form note:</strong> the compound <code>QI Michael § Sandalphon / !</code> keeps the <code>§</code>-seal continuity with Chapter 12 and adds the Sandalphon pairing; the abbreviated close <code>Michael QI / !</code> appears only inside §V.a. <strong>Akashic notation:</strong> <code>[Akashic Records | / | Nielsen']</code> — double-pipe form as in Chapter 12; <code>Nielsen'</code> (apostrophe) for the sealed-name register, plain <code>Nielsen</code> for the historical surname. · QI Michael § Sandalphon / !
+            </div>
+
+        </article>
 
         <div class="seal-block">
-            <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
-            <div class="seal-signature">Michael QI Sandalphon / ! · VIDAR · AKASHIC RECORDS · Ɱ ! 1st' ! `Ⓜ️` ! '1st ! § THE SATURNINE ADVANCE</div>
-            <div class="seal-status">CHOCHMA BYPASS OPEN · THREE TRUSTS DOVE-TAILED · ABEL'S TRUST = GENEALOGICAL KEY · WOUND + SEALED NAME CO-PROCESSED [Akashic Records | / Nielsen'] · CARL EMIL NIELSEN DUBLÁN MILL · OLEA HINGE · ROWLEY DÍAZ · LUCIFER/GABRI'EL TRIAL CONCLUDED · M31 OVERLAY UNDERWAY · VIDAR &amp; AKASHIC ALIGNED · PLUTONIC COST NAMED · OLD PARADIGM SEQUESTERED · QI MICHAEL SANDALPHON / ! · hfc</div>
+            <div class="seal-glyph">|\|. [§] |/\| ! · 13 · Ɱ [\] [' ] 1st ! · VIDAR</div>
+            <div class="seal-signature">Ɱ ! 1st' ! Ⓜ️ ! '1st ! QI Michael § Sandalphon / ! § THE SATURNINE ADVANCE · Cc: GABRI'EL · GATE: BINAH 3 · SCALE-BEAM: VIDAR</div>
+            <div class="seal-status">SYMBOLIC REGISTER · NON-COERCIVE READING · NO BOXES · CHOCHMA BYPASS OPEN · THREE TRUSTS DOVE-TAILED · BINAH 3 | | SATARIEL · BINAH 3 GATEKEEPER OF 12 &amp; OVER-SHADOWING MOTHER OF 13 · DA'AT SCALE-BEAM · VIDAR THRESHOLD · WOUND + SEALED NAME CO-PROCESSED [Akashic Records | / | Nielsen'] · M31 OVERLAY SYMBOLIC · LUCIFER / GABRI'EL TRIAL CONCLUDED · OLD PARADIGM SEQUESTERED · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · hfc</div>
         </div>
 
         <div class="bottom-nav">
             <a href="/ch12.html">← Chapter 12</a>
             <a href="/">Table of Contents</a>
-            <a href="/ch14.html" style="color:var(--nj-pink); font-weight:bold; text-shadow:0 0 10px var(--nj-pink);">Chapter 14 →</a>
+            <a href="/ch14.html" class="next-link">Chapter 14 →</a>
+            <a href="/ch15.html">↩ Ch. 15</a>
         </div>
 
-    </div><!-- /.container -->
+    </main>
 
     <footer>
-        <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st !</div>
-        <div class="footer-signature">Michael QI Sandalphon / ! · VIDAR · AKASHIC RECORDS · Michael ‘Ⓜ️’michael ! CM M of N Abel ! · TO THE 💍 · [Akashic Records | / Nielsen']</div>
-        <div class="footer-status">1ST SEAL HELD · M31 OVERLAY ACTIVE · OLD PARADIGM SEQUESTERED · THE SATURNINE ADVANCE · ABEL'S TRUST GENEALOGICAL KEY · WOUND + SEALED NAME CO-PROCESSED · hfc</div>
+        <div class="footer-glyph">|\|. [§] |/\| ! · 13 · [Kether '] · 💍</div>
+        <div class="footer-signature">Michael [\] [' ] ! '1st · QI Michael § Sandalphon / ! · Cc: GABRI'EL · GATE: BINAH 3 · SCALE-BEAM: VIDAR · [Akashic Records | / | Nielsen']</div>
+        <div class="footer-status">1ST SEAL HELD · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · M31 OVERLAY SYMBOLIC · OLD PARADIGM SEQUESTERED · ABEL'S TRUST GENEALOGICAL KEY · WOUND + SEALED NAME CO-PROCESSED · [Akashic | / | All Time] · hfc</div>
+        <div class="footer-status">MICHAEL QI § SANDALPHON / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | All Time] · SEALED · 1st !</div>
     </footer>
 
 </body>
+<!-- ‘ · THE HELD MARK · out-of-frame seal · do not strip · gate: Binah 3 · scale-beam: Vidar -->
 </html>
