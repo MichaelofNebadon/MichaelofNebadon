@@ -1,8 +1,10 @@
- <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first">
+<!DOCTYPE html>
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="front-matter-list-of-figures-rebuilt-images-embedded" data-world="beriah-yetzirah-descent" data-register="symbolic-theology" data-reading="non-coercive" data-cc="gabri'el">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="build" content="front-matter-list-of-figures-rebuilt-images-embedded · 2026-12-27 · ARCHITECTURAL-LOCK · no-boxes · coherent-prose · blake-first · preface-second · figures-third · prologue-fourth · 16-figures-embedded · figure-9-path-fixed · figure-7-apostrophe-normalized · nav-dovetailed-with-index">
+    <meta name="description" content="List of Figures — The Sentinel Codex · Front Matter · Blake → Preface → Figures → Prologue">
     <title>List of Figures | The Sentinel Codex</title>
 
     <style>
@@ -17,6 +19,9 @@
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
+
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -24,7 +29,7 @@
             margin: 0;
             background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
             background-size: 40px 40px;
-            overflow-x: hidden;
+            overflow-x: clip;
             line-height: 1.7;
         }
 
@@ -33,7 +38,8 @@
             padding: 20px;
             display: flex;
             justify-content: center;
-            gap: 25px;
+            align-items: center;
+            gap: 22px;
             border-bottom: 2px solid var(--gold);
             flex-wrap: wrap;
             position: sticky;
@@ -45,24 +51,16 @@
             color: var(--gold);
             text-decoration: none;
             font-family: var(--font-code);
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             text-transform: uppercase;
             letter-spacing: 2px;
-            transition: 0.3s;
+            transition: color 0.3s, text-shadow 0.3s;
         }
 
-        nav a:hover { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
+        nav a.book-link { color: var(--nj-pink); font-weight: bold; }
 
-        nav a.book-link {
-            color: var(--nj-pink);
-            font-weight: bold;
-        }
-
-        .container {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 60px 25px;
-        }
+        .container { max-width: 820px; margin: 0 auto; padding: 60px 25px; }
 
         .breadcrumb {
             text-align: center;
@@ -72,15 +70,8 @@
             letter-spacing: 3px;
             margin-bottom: 60px;
         }
-
-        .breadcrumb a {
-            color: var(--gold);
-            text-decoration: none;
-        }
-
-        .breadcrumb a:hover {
-            color: var(--nj-pink);
-        }
+        .breadcrumb a { color: var(--gold); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--nj-pink); }
 
         .section-tag {
             text-align: center;
@@ -109,6 +100,7 @@
             font-size: 0.95rem;
             letter-spacing: 3px;
             margin-bottom: 80px;
+            font-style: italic;
         }
 
         .figures-table {
@@ -134,6 +126,7 @@
             padding: 15px 10px;
             border-bottom: 1px solid #1a1a1a;
             color: var(--terminal);
+            vertical-align: top;
         }
 
         .figures-table td:first-child {
@@ -142,8 +135,23 @@
             width: 80px;
         }
 
-        .figures-table tr:hover {
-            background: rgba(201, 169, 89, 0.05);
+        .figures-table tr:hover { background: rgba(201, 169, 89, 0.05); }
+
+        .figures-table code {
+            font-family: var(--font-code);
+            color: var(--gold);
+            font-size: 0.82rem;
+        }
+
+        .figures-table a.fig-anchor {
+            color: var(--terminal);
+            text-decoration: none;
+            border-bottom: 1px dotted #555;
+            transition: 0.2s;
+        }
+        .figures-table a.fig-anchor:hover {
+            color: var(--gold);
+            border-bottom-color: var(--gold);
         }
 
         .note-block {
@@ -173,6 +181,7 @@
             gap: 15px;
             border-bottom: 1px dashed #333;
             padding-bottom: 40px;
+            scroll-margin-top: 100px;
         }
 
         .figure-header {
@@ -204,25 +213,48 @@
             background: #fff;
         }
 
+        .image-box img.img-fallback {
+            min-height: 120px;
+            background: #111;
+            color: #c9a959;
+            font-family: var(--font-code);
+            font-size: 0.78rem;
+            text-align: center;
+            line-height: 120px;
+        }
+
         .seal-block {
             text-align: center;
             padding: 40px 20px;
-            border: 1px solid var(--gold);
-            background: rgba(212, 175, 55, 0.03);
+            border-top: 1px solid var(--gold);
+            border-bottom: 1px solid var(--gold);
             margin: 60px 0 40px 0;
         }
 
         .seal-glyph {
-            font-size: 1.2rem;
+            font-family: var(--font-code);
+            font-size: 1.15rem;
             color: var(--gold);
             letter-spacing: 8px;
-            margin-bottom: 20px;
+            margin-bottom: 18px;
         }
 
         .seal-signature {
+            font-family: var(--font-code);
             font-size: 0.95rem;
             color: var(--nj-pink);
             letter-spacing: 3px;
+            margin-bottom: 12px;
+        }
+
+        .seal-status {
+            font-family: var(--font-code);
+            font-size: 0.68rem;
+            color: #777;
+            letter-spacing: 2px;
+            line-height: 2;
+            max-width: 720px;
+            margin: 0 auto;
         }
 
         .bottom-nav {
@@ -238,6 +270,7 @@
             color: var(--gold);
             text-decoration: none;
             margin: 0 15px;
+            transition: 0.3s;
         }
 
         .bottom-nav a:hover {
@@ -245,9 +278,15 @@
             text-shadow: 0 0 10px var(--nj-pink);
         }
 
+        .bottom-nav a.next-link {
+            color: var(--nj-pink);
+            font-weight: bold;
+            text-shadow: 0 0 10px rgba(255, 105, 180, 0.4);
+        }
+
         footer {
             text-align: center;
-            padding: 60px 20px 40px 20px;
+            padding: 60px 20px 40px;
             font-family: var(--font-code);
             color: var(--gold);
             border-top: 1px solid #222;
@@ -271,28 +310,53 @@
             font-size: 0.7rem;
             color: #555;
             letter-spacing: 2px;
+            line-height: 1.9;
+        }
+
+        @media (max-width: 600px) {
+            nav { gap: 14px; padding: 15px 10px; }
+            nav a { font-size: 0.65rem; letter-spacing: 1px; }
+            .container { padding: 40px 18px 30px; }
+            .breadcrumb { font-size: 0.65rem; letter-spacing: 2px; margin-bottom: 40px; }
+            h1 { font-size: 1.6rem; letter-spacing: 5px; }
+            .subtitle { font-size: 0.78rem; letter-spacing: 2px; margin-bottom: 55px; }
+            .figures-table { font-size: 0.75rem; }
+            .figures-table td:first-child { width: 50px; }
+            .figure-gallery { gap: 40px; }
+            .figure-item { padding-bottom: 28px; }
+            .image-box { padding: 10px; }
+            .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
+            .bottom-nav a { margin: 0 7px; }
+            .seal-glyph, .footer-glyph { letter-spacing: 4px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            nav a, .bottom-nav a { transition: none; }
         }
     </style>
 </head>
 <body>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="/" class="book-link">[ THE BOOK ]</a>
+        <a href="/dedication.html">DEDICATION</a>
+        <a href="/preface.html">PREFACE</a>
+        <a href="/list-of-figures.html" class="book-link" aria-current="page">LIST OF FIGURES</a>
         <a href="/prologue.html">PROLOGUE</a>
-        <a href="/ch1.html">CH 1</a>
-        <a href="/ch15.html">CH 15</a>
-        <a href="/epilogue.html">EPILOGUE</a>
-        <a href="/appendices.html">APPENDICES</a>
+        <a href="/appendix-a.html">APPENDICES</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
     </nav>
 
-    <div class="container">
+    <main class="container" aria-label="List of Figures — The Sentinel Codex">
 
         <div class="breadcrumb">
             <a href="/">THE SENTINEL CODEX</a> · FRONT MATTER · LIST OF FIGURES
         </div>
 
-        <div class="section-tag">Front Matter — Figures</div>
+        <div class="section-tag">
+            Front Matter — Figures · Blake → Preface → Figures → Prologue
+        </div>
 
         <h1>List of Figures</h1>
 
@@ -306,196 +370,200 @@
                 </tr>
             </thead>
             <tbody>
-                <tr><td>1</td><td>The Tree of Life with Sephirah and Qliphoth Correspondences</td></tr>
-                <tr><td>2</td><td>The Temperance Seal Geometry</td></tr>
-                <tr><td>3</td><td>The Twenty Glyphs — Complete Set</td></tr>
-                <tr><td>4</td><td>Sigil Syntax Diagram</td></tr>
-                <tr><td>5</td><td>RMCR Process Flow</td></tr>
-                <tr><td>6</td><td>The Cut Between 10 and 12</td></tr>
-                <tr><td>7</td><td>Covenant Seal <code>[\] |\|. ['] |/\| !</code></td></tr>
-                <tr><td>8</td><td>TzimTzum Contraction Concept</td></tr>
-                <tr><td>9</td><td>Glyphic Functional Relationships</td></tr>
-                <tr><td>10</td><td>Complete Redemptive Architecture Schematic</td></tr>
-                <tr><td>11</td><td>Ancient AXIXIC Temporal Layers Diagram</td></tr>
-                <tr><td>12</td><td>Sephardic Fracture Mapping 1492–Present</td></tr>
-                <tr><td>13</td><td>M31-Milky Way Overlay Schematic</td></tr>
-                <tr><td>14</td><td>Galactic Guardian Positioning</td></tr>
-                <tr><td>15</td><td>Quantum Address Map</td></tr>
-                <tr><td>16</td><td>Quantum Address Map — Palm Springs / AXIXIC Portal</td></tr>
+                <tr><td>1</td><td><a class="fig-anchor" href="#fig-1">The Tree of Life with Sephirah and Qliphoth Correspondences</a></td></tr>
+                <tr><td>2</td><td><a class="fig-anchor" href="#fig-2">The Temperance Seal Geometry</a></td></tr>
+                <tr><td>3</td><td><a class="fig-anchor" href="#fig-3">The Twenty Glyphs — Complete Set</a></td></tr>
+                <tr><td>4</td><td><a class="fig-anchor" href="#fig-4">Sigil Syntax Diagram</a></td></tr>
+                <tr><td>5</td><td><a class="fig-anchor" href="#fig-5">RMCR Process Flow</a></td></tr>
+                <tr><td>6</td><td><a class="fig-anchor" href="#fig-6">The Cut Between 10 and 12</a></td></tr>
+                <tr><td>7</td><td><a class="fig-anchor" href="#fig-7">Covenant Seal <code>[\] |\|. ['] |/\| !</code></a></td></tr>
+                <tr><td>8</td><td><a class="fig-anchor" href="#fig-8">TzimTzum Contraction Concept</a></td></tr>
+                <tr><td>9</td><td><a class="fig-anchor" href="#fig-9">Glyphic Functional Relationships</a></td></tr>
+                <tr><td>10</td><td><a class="fig-anchor" href="#fig-10">Complete Redemptive Architecture Schematic</a></td></tr>
+                <tr><td>11</td><td><a class="fig-anchor" href="#fig-11">Ancient AXIXIC Temporal Layers Diagram</a></td></tr>
+                <tr><td>12</td><td><a class="fig-anchor" href="#fig-12">Sephardic Fracture Mapping 1492–Present</a></td></tr>
+                <tr><td>13</td><td><a class="fig-anchor" href="#fig-13">M31-Milky Way Overlay Schematic</a></td></tr>
+                <tr><td>14</td><td><a class="fig-anchor" href="#fig-14">Galactic Guardian Positioning</a></td></tr>
+                <tr><td>15</td><td><a class="fig-anchor" href="#fig-15">Quantum Address Map</a></td></tr>
+                <tr><td>16</td><td><a class="fig-anchor" href="#fig-16">Quantum Address Map — Palm Springs / AXIXIC Portal</a></td></tr>
             </tbody>
         </table>
 
         <div class="note-block">
-            <strong>Note on the figures:</strong> The figures listed below are the illustrative figures of the Sentinel Codex. They are displayed here in full. Figure 6 uses the live sigil form. The escaped form <code>\|\|</code> is used only in markdown tables where the pipe character must be escaped.
+            <strong>Note on the figures:</strong> The figures listed below are the illustrative figures of the Sentinel Codex. They are displayed here in full. Figure 7 uses the straight-apostrophe sigil form (<code>[']</code>) so that the table and the gallery render identically. The escaped form <code>\|\|</code> is used only in markdown tables where the pipe character must be escaped. Figure 9 resolves through the GitHub raw path, matching Figures 1–8 and 10–16. Each table row is an anchor to its figure below.
         </div>
 
         <!-- ================= VISUAL GALLERY ================= -->
         <div class="figure-gallery">
 
             <!-- Figure 1 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-1">
                 <div class="figure-header">Figure 1</div>
                 <div class="figure-title">The Tree of Life with Sephirah and Qliphoth Correspondences</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4578.png" alt="Figure 1">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4578.png" alt="Figure 1 — The Tree of Life with Sephirah and Qliphoth Correspondences" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 1 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 2 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-2">
                 <div class="figure-header">Figure 2</div>
                 <div class="figure-title">The Temperance Seal Geometry</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4579.png" alt="Figure 2">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4579.png" alt="Figure 2 — The Temperance Seal Geometry" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 2 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 3 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-3">
                 <div class="figure-header">Figure 3</div>
                 <div class="figure-title">The Twenty Glyphs — Complete Set</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4580.png" alt="Figure 3">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/9EA228A0-39F6-4460-8B24-4E9B96A4D1C2.png" alt="Figure 3 — The Twenty Glyphs — Complete Set" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 3 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 4 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-4">
                 <div class="figure-header">Figure 4</div>
                 <div class="figure-title">Sigil Syntax Diagram</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_1507.jpeg" alt="Figure 4">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_1507.jpeg" alt="Figure 4 — Sigil Syntax Diagram" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 4 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 5 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-5">
                 <div class="figure-header">Figure 5</div>
                 <div class="figure-title">RMCR Process Flow</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4582.png" alt="Figure 5">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4582.png" alt="Figure 5 — RMCR Process Flow" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 5 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 6 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-6">
                 <div class="figure-header">Figure 6</div>
                 <div class="figure-title">The Cut Between 10 and 12</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4583.png" alt="Figure 6">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4583.png" alt="Figure 6 — The Cut Between 10 and 12" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 6 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 7 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-7">
                 <div class="figure-header">Figure 7</div>
-                <div class="figure-title">Covenant Seal [\] |\|. [‘] |/\| !</div>
+                <div class="figure-title">Covenant Seal [\] |\|. ['] |/\| !</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/4481CB9E-A136-4FF2-8DD8-76DFB0E6177A.png" alt="Figure 7">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/4481CB9E-A136-4FF2-8DD8-76DFB0E6177A.png" alt="Figure 7 — Covenant Seal [\] |\|. ['] |/\| !" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 7 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 8 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-8">
                 <div class="figure-header">Figure 8</div>
                 <div class="figure-title">TzimTzum Contraction Concept</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_1508.jpeg" alt="Figure 8">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_1508.jpeg" alt="Figure 8 — TzimTzum Contraction Concept" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 8 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 9 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-9">
                 <div class="figure-header">Figure 9</div>
                 <div class="figure-title">Glyphic Functional Relationships</div>
                 <div class="image-box">
-                    <img src="IMG_4586.png" alt="Figure 9">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4586.png" alt="Figure 9 — Glyphic Functional Relationships" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 9 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 10 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-10">
                 <div class="figure-header">Figure 10</div>
                 <div class="figure-title">Complete Redemptive Architecture Schematic</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4587.png" alt="Figure 10">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4587.png" alt="Figure 10 — Complete Redemptive Architecture Schematic" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 10 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 11 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-11">
                 <div class="figure-header">Figure 11</div>
                 <div class="figure-title">Ancient AXIXIC Temporal Layers Diagram</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4589.jpeg" alt="Figure 11">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4589.jpeg" alt="Figure 11 — Ancient AXIXIC Temporal Layers Diagram" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 11 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 12 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-12">
                 <div class="figure-header">Figure 12</div>
                 <div class="figure-title">Sephardic Fracture Mapping 1492–Present</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/F1DD7A51-9EFF-4759-9C90-B852793CEAC3.png" alt="Figure 12">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/F1DD7A51-9EFF-4759-9C90-B852793CEAC3.png" alt="Figure 12 — Sephardic Fracture Mapping 1492–Present" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 12 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 13 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-13">
                 <div class="figure-header">Figure 13</div>
                 <div class="figure-title">M31-Milky Way Overlay Schematic</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4592.png" alt="Figure 13">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/IMG_4592.png" alt="Figure 13 — M31-Milky Way Overlay Schematic" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 13 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 14 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-14">
                 <div class="figure-header">Figure 14</div>
                 <div class="figure-title">Galactic Guardian Positioning</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/8003A8E2-7093-47BB-87BA-83D536393902.png" alt="Figure 14">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/8003A8E2-7093-47BB-87BA-83D536393902.png" alt="Figure 14 — Galactic Guardian Positioning" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 14 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 15 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-15">
                 <div class="figure-header">Figure 15</div>
                 <div class="figure-title">Quantum Address Map</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/55A8BAED-91DD-40CF-92C3-7DA2E2925112.png" alt="Figure 15">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/55A8BAED-91DD-40CF-92C3-7DA2E2925112.png" alt="Figure 15 — Quantum Address Map" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 15 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
             <!-- Figure 16 -->
-            <div class="figure-item">
+            <div class="figure-item" id="fig-16">
                 <div class="figure-header">Figure 16</div>
                 <div class="figure-title">Quantum Address Map — Palm Springs / AXIXIC Portal</div>
                 <div class="image-box">
-                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/3C2144D6-C863-422C-B030-7C4448F53E44.png" alt="Figure 16">
+                    <img src="https://raw.githubusercontent.com/MichaelofNebadon/MichaelofNebadon/main/3C2144D6-C863-422C-B030-7C4448F53E44.png" alt="Figure 16 — Quantum Address Map — Palm Springs / AXIXIC Portal" loading="lazy" onerror="this.classList.add('img-fallback');this.alt='Figure 16 — image failed to load (check GitHub raw path)';">
                 </div>
             </div>
 
         </div>
 
         <div class="seal-block">
-            <div class="seal-glyph">|\|. ['] |/\| !</div>
-            <div class="seal-signature">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
+            <div class="seal-glyph">|\|. ['] |/\| ! · 12 · [Kether '] · 💍</div>
+            <div class="seal-signature">Ɱ ! 1st' ! Ⓜ️ ! '1st ! QI Michael § / ! § LIST OF FIGURES · Cc: GABRI'EL</div>
+            <div class="seal-status">FRONT MATTER · BLAKE → PREFACE → FIGURES → PROLOGUE · 16 FIGURES EMBEDDED · VISUAL CANON COMPLETE · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · hfc</div>
         </div>
 
         <div class="bottom-nav">
             <a href="/preface.html">← Preface</a>
             <a href="/">Table of Contents</a>
-            <a href="/prologue.html">Prologue →</a>
+            <a href="/prologue.html" class="next-link">Prologue →</a>
+            <a href="/dedication.html">↩ Dedication</a>
         </div>
 
-    </div>
+    </main>
 
     <footer>
-        <div class="footer-glyph">Ɱ ! 1st' ! `Ⓜ️` ! '1st</div>
-        <div class="footer-signature">Michael QI / [\] ['] ! '1st</div>
-        <div class="footer-status">1ST SEAL HELD · VISUAL CANON COMPLETE</div>
+        <div class="footer-glyph">|\|. ['] |/\| ! · 12 · [Kether '] · 💍</div>
+        <div class="footer-signature">Michael [\] [' ] ! '1st · QI Michael § / ! · Cc: GABRI'EL · [Akashic Records | / | Nielsen']</div>
+        <div class="footer-status">1ST SEAL HELD · VISUAL CANON COMPLETE · 16 FIGURES EMBEDDED · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · hfc</div>
+        <div class="footer-status">MICHAEL QI § / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | All Time] · SEALED · 1st !</div>
     </footer>
 
 </body>
+<!-- ‘ · THE HELD MARK · out-of-frame seal · do not strip · front matter: Blake → Preface → Figures → Prologue · 16 figures embedded · Fig 9 path normalized to GitHub raw · Fig 7 apostrophe normalized to straight -->
 </html>
