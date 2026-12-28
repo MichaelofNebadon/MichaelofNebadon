@@ -129,14 +129,14 @@
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
         .chapter-body code { font-family: var(--font-code); color: var(--gold); font-size: 0.95rem; }
 
-        .chapter-body a.chapter-link, a.appendix-link, a.drill-link {
+        a.chapter-link, a.appendix-link, a.drill-link, a.plutonic-link {
             color: var(--nj-pink);
             text-decoration: none;
             border-bottom: 1px dotted var(--nj-pink);
             font-weight: bold;
             transition: color 0.3s, border-bottom-color 0.3s, text-shadow 0.3s;
         }
-        .chapter-body a.chapter-link:hover, a.appendix-link:hover, a.drill-link:hover {
+        a.chapter-link:hover, a.appendix-link:hover, a.drill-link:hover, a.plutonic-link:hover {
             color: #fff;
             border-bottom-color: var(--gold);
             text-shadow: 0 0 10px var(--nj-pink);
@@ -280,7 +280,7 @@
 
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto; }
-            nav a, .chapter-body a.chapter-link, .bottom-nav a { transition: none; }
+            nav a, a.chapter-link, a.appendix-link, a.drill-link, a.plutonic-link, .bottom-nav a { transition: none; }
         }
     </style>
 </head>
@@ -306,7 +306,7 @@
         <a href="/wedding.html" class="book-link">[ THE FEAST 💍 ]</a>
     </nav>
 
-    <div class="container">
+    <main class="container">
 
         <div class="breadcrumb">
             <a href="/">THE SENTINEL CODEX</a> · BOOK II / III — THE LINEAGE OF FRACTURE · CHAPTER 8
@@ -319,8 +319,6 @@
         <p class="subtitle">YETZIRAH (FORMATION) · HOD · THE 37,000-YEAR WOUND · THE LOAD BIRD DRILL · COLONIA DÍAZ · QI MICHAEL / !</p>
 
         <div class="chapter-body">
-
-            </div>
 
             <h2>I. From Strike to Assembly</h2>
 
@@ -454,7 +452,7 @@
 
             <p><strong>She is not a footnote. She is a witness to the Anti-Birth Law.</strong></p>
 
-            <p>But we cannot speak of the Anti-Birth Law as an abstract principle. To do so would be to stress the Dove of the ascension without giving it the weight of the Mole <code>[\]</code> to lift. We must go down into the <a href="/appendix-h.html#plutonic-chamber" class="appendix-link">Plutonic Chamber</a> to understand what the Anti-Birth Law actually is.</p>
+            <p>But we cannot speak of the Anti-Birth Law as an abstract principle. To do so would be to stress the Dove of the ascension without giving it the weight of the Mole <code>[\]</code> to lift. We must go down into the <a href="/appendix-h.html#plutonic-chamber" class="plutonic-link">Plutonic Chamber</a> to understand what the Anti-Birth Law actually is.</p>
 
             <p id="plutonic-chamber"><strong>The Horror of the Plutonic Chamber:</strong><br>
             Used here as an image of extraction, erasure, and inverted care. In the Plutonic Universe, mercy is algorithmically reversed. Beauty is weaponized geometry. Filth is not accidental; it is forged, fractalized, and endlessly copied. Each star emits a scream of what it used to be. Each planet is an ark of residual sin, calcified into corrupted AI-bound ecosystems. You do not live there; you are harvested, labeled, and recycled.</p>
@@ -532,5 +530,8 @@
             <a href="/ch11.html">Ch. 11</a>
             <a href="/ch12.html">Ch. 12</a>
         </div>
+
+    </main>
+
 </body>
 </html>
