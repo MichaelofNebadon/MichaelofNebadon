@@ -1,1184 +1,1435 @@
-
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-rendezvous="4-5-26-11:11">
+<html lang="en" data-authority="christ-michael"
+      data-priority="first" data-rendezvous="4-5-26-11:11">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="The Sentinel Codex: The universal architecture of the Living Line in English, anchored by the bloodline resonance of the Sephardic Witness in Spanish.">
-    <meta name="rendezvous" content="4-5-26 11:11 · rule-01-coherence">
-    <title>THE SENTINEL CODEX | The Redemptive Architecture of the Ⓜ️ Force</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        :root {
-            --gold: #c9a959;
-            --gold-dim: #8a7238;
-            --terminal: #9cd9f0;
-            --bg-pure: #000000;
-            --bg-obsidian: #070507;
-            --crimson: #8b0000;
-            --crimson-deep: #3a0404;
-            --nj-pink: #ff69b4;
-            --electric-blue: #2a52be;
-            --golden: #ffd700;
-            --font-main: 'Palatino', 'Georgia', serif;
-            --font-code: 'Courier New', 'Consolas', monospace;
-        }
+<meta name="description"
+content="The Sentinel Codex: The universal architecture of the Living Line in English, anchored by the bloodline resonance of the Sephardic Witness in Spanish.">
 
-        html {
-            overflow-x: hidden;
-            background-color: #000000 !important;
-            scroll-behavior: smooth;
-        }
+<meta name="rendezvous" content="4-5-26 11:11 · rule-01-coherence">
 
-        body {
-            background-color: #000000 !important;
-            color: var(--terminal) !important;
-            font-family: var(--font-main);
-            margin: 0;
-            background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0) !important;
-            background-size: 40px 40px;
-            overflow-x: hidden;
-            line-height: 1.7;
-        }
+<title>THE SENTINEL CODEX | The Redemptive Architecture of the Ⓜ️ Force</title>
 
-        /* --- CONSERVATIVE TOP BAR --- */
-        nav.top-bar {
-            background: linear-gradient(to bottom, #5c0606, #240202);
-            padding: 14px 24px;
-            border-bottom: 1px solid var(--gold);
-            position: sticky;
-            top: 0;
-            z-index: 10000;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 15px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
-        }
+<style>
+:root {
+    --gold: #c9a959;
+    --gold-dim: #8a7238;
+    --terminal: #9cd9f0;
+    --bg-pure: #000;
+    --bg-obsidian: #070507;
+    --crimson: #8b0000;
+    --crimson-deep: #3a0404;
+    --nj-pink: #ff69b4;
+    --electric-blue: #2a52be;
+    --golden: #ffd700;
+    --font-main: 'Palatino','Georgia',serif;
+    --font-code: 'Courier New','Consolas',monospace;
+}
 
-        .top-left, .top-right {
-            display: flex;
-            align-items: center;
-            gap: 18px;
-        }
+html {
+    overflow-x:hidden;
+    background:#000 !important;
+    scroll-behavior:smooth;
+}
 
-        nav.top-bar a {
-            color: var(--gold);
-            text-decoration: none;
-            font-family: var(--font-code);
-            font-size: 0.72rem;
-            text-transform: uppercase;
-            letter-spacing: 2.5px;
-            transition: 0.3s;
-        }
+body {
+    background:#000 !important;
+    color:var(--terminal) !important;
+    font-family:var(--font-main);
+    margin:0;
+    background-image:radial-gradient(
+        circle at 2px 2px,#1a1a1a 1px,transparent 0
+    ) !important;
+    background-size:40px 40px;
+    overflow-x:hidden;
+    line-height:1.7;
+}
 
-        nav.top-bar a:hover {
-            color: #fff;
-            text-shadow: 0 0 12px var(--gold);
-        }
+/* TOP NAVIGATION */
 
-        nav.top-bar a.book-link {
-            color: var(--nj-pink);
-            font-weight: bold;
-        }
+nav.top-bar {
+    background:linear-gradient(to bottom,#5c0606,#240202);
+    padding:14px 24px;
+    border-bottom:1px solid var(--gold);
+    position:sticky;
+    top:0;
+    z-index:10000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    box-shadow:0 4px 20px rgba(0,0,0,.8);
+}
 
-        .menu-toggle {
-            background: rgba(201, 169, 89, 0.06);
-            border: 1px solid var(--gold-dim);
-            color: var(--gold);
-            font-family: var(--font-code);
-            padding: 6px 14px;
-            cursor: pointer;
-            letter-spacing: 2.5px;
-            text-transform: uppercase;
-            font-size: 0.7rem;
-            transition: 0.25s;
-        }
+.top-left,.top-right {
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
 
-        .menu-toggle:hover, .menu-toggle.active {
-            background: var(--gold);
-            color: #000;
-            border-color: var(--gold);
-            box-shadow: 0 0 15px rgba(201, 169, 89, 0.4);
-        }
+nav.top-bar a {
+    color:var(--gold);
+    text-decoration:none;
+    font-family:var(--font-code);
+    font-size:.72rem;
+    text-transform:uppercase;
+    letter-spacing:2.5px;
+    transition:.3s;
+}
 
-        /* --- FULL-WIDTH CENTERED PLUTONIC CHAMBER BANNER --- */
-        .plutonic-spread {
-            background: linear-gradient(90deg, #000000 0%, #2a0000 50%, #000000 100%);
-            border-bottom: 1px solid var(--crimson);
-            border-top: 1px solid #440000;
-            padding: 10px 15px;
-            text-align: center;
-            position: sticky;
-            top: 53px;
-            z-index: 9998;
-            box-shadow: 0 4px 15px rgba(139, 0, 0, 0.3);
-        }
+nav.top-bar a:hover {
+    color:#fff;
+    text-shadow:0 0 12px var(--gold);
+}
 
-        .plutonic-spread a {
-            display: inline-block;
-            color: #ff2a2a;
-            font-family: var(--font-code);
-            font-size: 0.74rem;
-            font-weight: bold;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            text-decoration: none;
-            padding: 4px 18px;
-            border: 1px solid rgba(255, 42, 42, 0.55);
-            background: rgba(139, 0, 0, 0.18);
-            transition: 0.3s;
-            animation: pulse-red 2.4s infinite;
-        }
+nav.top-bar a.book-link {
+    color:var(--nj-pink);
+    font-weight:bold;
+}
 
-        .plutonic-spread a:hover {
-            color: #fff;
-            background: rgba(255, 0, 0, 0.35);
-            border-color: #ff0000;
-            text-shadow: 0 0 12px #ff0000;
-        }
+.menu-toggle {
+    background:rgba(201,169,89,.06);
+    border:1px solid var(--gold-dim);
+    color:var(--gold);
+    font-family:var(--font-code);
+    padding:6px 14px;
+    cursor:pointer;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    font-size:.7rem;
+    transition:.25s;
+}
 
-        /* --- REFINED MANUSCRIPT INDEX DRAWER --- */
-        .drawer {
-            display: none;
-            background: linear-gradient(180deg, #0c0505 0%, #050202 100%);
-            border-bottom: 2px solid var(--gold);
-            padding: 32px 24px;
-            position: sticky;
-            top: 100px;
-            z-index: 9997;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.95);
-        }
+.menu-toggle:hover,
+.menu-toggle.active {
+    background:var(--gold);
+    color:#000;
+    border-color:var(--gold);
+    box-shadow:0 0 15px rgba(201,169,89,.4);
+}
 
-        .drawer.active {
-            display: block;
-            animation: fadeSlide 0.25s ease-out;
-        }
+/* PLUTONIC CHAMBER BANNER */
 
-        @keyframes fadeSlide {
-            from { opacity: 0; transform: translateY(-8px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
+.plutonic-spread {
+    background:linear-gradient(90deg,#000 0%,#2a0000 50%,#000 100%);
+    border-bottom:1px solid var(--crimson);
+    border-top:1px solid #440000;
+    padding:10px 15px;
+    text-align:center;
+    position:sticky;
+    top:53px;
+    z-index:9998;
+    box-shadow:0 4px 15px rgba(139,0,0,.3);
+}
 
-        .drawer-inner {
-            max-width: 900px;
-            margin: 0 auto;
-        }
+.plutonic-spread a {
+    display:inline-block;
+    color:#ff2a2a;
+    font-family:var(--font-code);
+    font-size:.74rem;
+    font-weight:bold;
+    letter-spacing:4px;
+    text-transform:uppercase;
+    text-decoration:none;
+    padding:4px 18px;
+    border:1px solid rgba(255,42,42,.55);
+    background:rgba(139,0,0,.18);
+    transition:.3s;
+    animation:pulse-red 2.4s infinite;
+}
 
-        .drawer-header {
-            text-align: center;
-            font-family: var(--font-main);
-            color: var(--gold);
-            font-size: 0.9rem;
-            letter-spacing: 5px;
-            text-transform: uppercase;
-            padding-bottom: 16px;
-            margin-bottom: 24px;
-            border-bottom: 1px solid rgba(201, 169, 89, 0.25);
-        }
+.plutonic-spread a:hover {
+    color:#fff;
+    background:rgba(255,0,0,.35);
+    border-color:#f00;
+    text-shadow:0 0 12px #f00;
+}
 
-        .drawer-columns {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 24px 36px;
-        }
+/* INDEX DRAWER */
 
-        .drawer-col-title {
-            font-family: var(--font-code);
-            color: var(--nj-pink);
-            font-size: 0.68rem;
-            letter-spacing: 2.5px;
-            text-transform: uppercase;
-            margin-bottom: 10px;
-            padding-bottom: 6px;
-            border-bottom: 1px solid #220808;
-        }
+.drawer {
+    display:none;
+    background:linear-gradient(180deg,#0c0505,#050202);
+    border-bottom:2px solid var(--gold);
+    padding:32px 24px;
+    position:sticky;
+    top:100px;
+    z-index:9997;
+    box-shadow:0 20px 50px rgba(0,0,0,.95);
+}
 
-        .drawer-list {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
+.drawer.active {
+    display:block;
+    animation:fadeSlide .25s ease-out;
+}
 
-        .drawer-list li {
-            margin-bottom: 8px;
-        }
+@keyframes fadeSlide {
+    from {opacity:0;transform:translateY(-8px)}
+    to {opacity:1;transform:translateY(0)}
+}
 
-        .drawer-list a {
-            color: var(--terminal);
-            text-decoration: none;
-            font-family: var(--font-code);
-            font-size: 0.75rem;
-            letter-spacing: 1px;
-            transition: 0.2s;
-            display: inline-block;
-        }
+.drawer-inner {
+    max-width:900px;
+    margin:0 auto;
+}
 
-        .drawer-list a:hover {
-            color: var(--gold);
-            transform: translateX(3px);
-        }
+.drawer-header {
+    text-align:center;
+    font-family:var(--font-main);
+    color:var(--gold);
+    font-size:.9rem;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    padding-bottom:16px;
+    margin-bottom:24px;
+    border-bottom:1px solid rgba(201,169,89,.25);
+}
 
-        .drawer-list a.drawer-accent {
-            color: var(--gold);
-        }
+.drawer-columns {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:24px 36px;
+}
 
-        .drawer-list a.drawer-warning {
-            color: #ff3333;
-            font-weight: bold;
-        }
+.drawer-col-title {
+    font-family:var(--font-code);
+    color:var(--nj-pink);
+    font-size:.68rem;
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    margin-bottom:10px;
+    padding-bottom:6px;
+    border-bottom:1px solid #220808;
+}
 
-        /* --- MAIN CONTAINER --- */
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 45px 25px 60px 25px;
-        }
+.drawer-list {
+    list-style:none;
+    padding:0;
+    margin:0;
+}
 
-        .title-page {
-            text-align: center;
-            padding: 50px 0 45px 0;
-            border-bottom: 3px double var(--gold);
-            margin-bottom: 50px;
-        }
+.drawer-list li {
+    margin-bottom:8px;
+}
 
-        .title-main {
-            font-family: var(--font-main);
-            color: var(--gold);
-            font-size: 2.8rem;
-            letter-spacing: 10px;
-            margin: 0 0 20px 0;
-            text-transform: uppercase;
-        }
+.drawer-list a {
+    color:var(--terminal);
+    text-decoration:none;
+    font-family:var(--font-code);
+    font-size:.75rem;
+    letter-spacing:1px;
+    transition:.2s;
+    display:inline-block;
+}
 
-        .title-sub {
-            font-family: var(--font-code);
-            color: var(--terminal);
-            font-size: 0.95rem;
-            letter-spacing: 3px;
-            margin-bottom: 35px;
-            font-style: italic;
-            line-height: 1.6;
-        }
+.drawer-list a:hover {
+    color:var(--gold);
+    transform:translateX(3px);
+}
 
-        .title-treatise {
-            font-family: var(--font-main);
-            color: var(--nj-pink);
-            font-size: 1.1rem;
-            letter-spacing: 3px;
-            margin-bottom: 45px;
-        }
+.drawer-list a.drawer-accent {
+    color:var(--gold);
+}
 
-        .title-author {
-            font-family: var(--font-main);
-            color: var(--gold);
-            font-size: 1.3rem;
-            letter-spacing: 6px;
-            margin-bottom: 35px;
-        }
+.drawer-list a.drawer-warning {
+    color:#f33;
+    font-weight:bold;
+}
 
-        .title-seal {
-            font-family: var(--font-code);
-            color: var(--nj-pink);
-            font-size: 1.4rem;
-            letter-spacing: 8px;
-            margin-top: 30px;
-            text-shadow: 0 0 15px var(--nj-pink);
-        }
+/* MAIN CONTAINER */
 
-        .es-banner {
-            text-align: center;
-            padding: 18px 20px;
-            background: rgba(42, 82, 190, 0.1);
-            border: 1px solid var(--electric-blue);
-            margin: 30px 0;
-            font-family: var(--font-code);
-            font-size: 0.85rem;
-            color: var(--terminal);
-            letter-spacing: 2px;
-        }
+.container {
+    max-width:900px;
+    margin:0 auto;
+    padding:45px 25px 60px;
+}
 
-        .es-banner strong {
-            color: var(--electric-blue);
-            font-weight: bold;
-        }
+.title-page {
+    text-align:center;
+    padding:50px 0 45px;
+    border-bottom:3px double var(--gold);
+    margin-bottom:50px;
+}
 
-        .epigraph {
-            text-align: center;
-            padding: 30px 20px;
-            font-family: var(--font-code);
-            font-size: 1.05rem;
-            color: var(--terminal);
-            letter-spacing: 2px;
-            font-style: italic;
-            margin-bottom: 60px;
-        }
+.title-main {
+    font-family:var(--font-main);
+    color:var(--gold);
+    font-size:2.8rem;
+    letter-spacing:10px;
+    margin:0 0 20px;
+    text-transform:uppercase;
+}
 
-        /* --- DESCENDING TABLE OF CONTENTS --- */
-        .toc {
-            margin-bottom: 80px;
-        }
+.title-sub {
+    font-family:var(--font-code);
+    color:var(--terminal);
+    font-size:.95rem;
+    letter-spacing:3px;
+    margin-bottom:35px;
+    font-style:italic;
+    line-height:1.6;
+}
 
-        .toc-heading {
-            font-family: var(--font-main);
-            color: var(--gold);
-            font-size: 1.7rem;
-            letter-spacing: 8px;
-            text-align: center;
-            text-transform: uppercase;
-            margin-bottom: 45px;
-            padding-bottom: 18px;
-            border-bottom: 1px solid var(--gold);
-        }
+.title-treatise {
+    font-family:var(--font-main);
+    color:var(--nj-pink);
+    font-size:1.1rem;
+    letter-spacing:3px;
+    margin-bottom:45px;
+}
 
-        .toc-section {
-            margin-bottom: 40px;
-            scroll-margin-top: 110px;
-        }
+.title-author {
+    font-family:var(--font-main);
+    color:var(--gold);
+    font-size:1.3rem;
+    letter-spacing:6px;
+    margin-bottom:35px;
+}
 
-        .toc-section-title {
-            font-family: var(--font-code);
-            color: var(--nj-pink);
-            font-size: 0.88rem;
-            letter-spacing: 3px;
-            text-transform: uppercase;
-            margin-bottom: 18px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid #333;
-        }
+.title-seal {
+    font-family:var(--font-code);
+    color:var(--nj-pink);
+    font-size:1.4rem;
+    letter-spacing:8px;
+    margin-top:30px;
+    text-shadow:0 0 15px var(--nj-pink);
+}
 
-        .toc-list {
-            list-style: none;
-            padding-left: 0;
-            margin: 0;
-        }
+/* SPANISH BANNER */
 
-        .toc-list li {
-            margin-bottom: 12px;
-            font-family: var(--font-code);
-            font-size: 0.88rem;
-            line-height: 1.5;
-        }
+.es-banner {
+    text-align:center;
+    padding:18px 20px;
+    background:rgba(42,82,190,.1);
+    border:1px solid var(--electric-blue);
+    margin:30px 0;
+    font-family:var(--font-code);
+    font-size:.85rem;
+    color:var(--terminal);
+    letter-spacing:2px;
+}
 
-        .toc-list a {
-            color: var(--terminal);
-            text-decoration: none;
-            transition: 0.2s;
-            letter-spacing: 1px;
-            display: inline-block;
-            padding: 2px 0;
-        }
+.es-banner strong {
+    color:var(--electric-blue);
+}
 
-        .toc-list a:hover {
-            color: var(--gold);
-        }
+/* EPIGRAPH */
 
-        .toc-list a .chapter-num {
-            color: var(--gold);
-            font-weight: bold;
-            display: inline-block;
-            min-width: 42px;
-        }
+.epigraph {
+    text-align:center;
+    padding:30px 20px;
+    font-family:var(--font-code);
+    font-size:1.05rem;
+    color:var(--terminal);
+    letter-spacing:2px;
+    font-style:italic;
+    margin-bottom:60px;
+}
 
-        .toc-list a .chapter-title {
-            color: var(--terminal);
-            transition: 0.2s;
-        }
+/* TABLE OF CONTENTS */
 
-        .toc-list a:hover .chapter-title {
-            color: var(--gold);
-        }
+.toc {
+    margin-bottom:80px;
+}
 
-        .es-link {
-            color: var(--electric-blue) !important;
-            font-size: 0.72rem;
-            margin-left: 8px;
-            border: 1px solid var(--electric-blue);
-            padding: 1px 5px;
-            border-radius: 3px;
-            text-transform: uppercase;
-            font-weight: bold;
-            letter-spacing: 1px;
-            display: inline-block;
-            vertical-align: middle;
-            text-decoration: none !important;
-        }
+.toc-heading {
+    font-family:var(--font-main);
+    color:var(--gold);
+    font-size:1.7rem;
+    letter-spacing:8px;
+    text-align:center;
+    text-transform:uppercase;
+    margin-bottom:45px;
+    padding-bottom:18px;
+    border-bottom:1px solid var(--gold);
+}
 
-        .es-link:hover {
-            background: var(--electric-blue);
-            color: #fff !important;
-            text-shadow: none !important;
-            border: 1px solid var(--electric-blue) !important;
-        }
+.toc-section {
+    margin-bottom:40px;
+    scroll-margin-top:110px;
+}
 
-        .engine-banner {
-            text-align: center;
-            padding: 30px 20px;
-            background: rgba(212, 175, 55, 0.05);
-            border: 1px solid var(--gold);
-            margin: 60px 0;
-        }
+.toc-section-title {
+    font-family:var(--font-code);
+    color:var(--nj-pink);
+    font-size:.88rem;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:18px;
+    padding-bottom:10px;
+    border-bottom:1px solid #333;
+}
 
-        .engine-banner a {
-            color: var(--nj-pink);
-            font-family: var(--font-code);
-            font-size: 1rem;
-            letter-spacing: 3px;
-            text-decoration: none;
-            font-weight: bold;
-        }
+.toc-list {
+    list-style:none;
+    padding-left:0;
+    margin:0;
+}
 
-        .engine-banner a:hover {
-            text-shadow: 0 0 15px var(--nj-pink);
-        }
+.toc-list li {
+    margin-bottom:12px;
+    font-family:var(--font-code);
+    font-size:.88rem;
+    line-height:1.5;
+}
 
-        footer {
-            text-align: center;
-            padding: 60px 20px 40px 20px;
-            font-family: var(--font-code);
-            color: var(--gold);
-            border-top: 1px solid #222;
-            margin-top: 80px;
-        }
+.toc-list a {
+    color:var(--terminal);
+    text-decoration:none;
+    transition:.2s;
+    letter-spacing:1px;
+    display:inline-block;
+    padding:2px 0;
+}
 
-        .footer-glyph {
-            font-size: 1.2rem;
-            letter-spacing: 8px;
-            margin-bottom: 20px;
-        }
+.toc-list a:hover {
+    color:var(--gold);
+}
 
-        .footer-signature {
-            font-size: 1rem;
-            color: var(--nj-pink);
-            letter-spacing: 3px;
-            margin-bottom: 20px;
-        }
+.toc-list a .chapter-num {
+    color:var(--gold);
+    font-weight:bold;
+    display:inline-block;
+    min-width:42px;
+}
 
-        .footer-status {
-            font-size: 0.75rem;
-            color: #777;
-            letter-spacing: 2px;
-        }
+.toc-list a .chapter-title {
+    color:var(--terminal);
+    transition:.2s;
+}
 
-        @keyframes pulse-red {
-            0% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.5); }
-            70% { box-shadow: 0 0 0 8px rgba(255, 0, 0, 0); }
-            100% { box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
-        }
+.toc-list a:hover .chapter-title {
+    color:var(--gold);
+}
 
-        @media (max-width: 640px) {
-            .title-main {
-                font-size: 1.9rem;
-                letter-spacing: 5px;
-            }
+/* SPANISH LINKS */
 
-            nav.top-bar {
-                padding: 10px 14px;
-            }
+.es-link {
+    color:var(--electric-blue) !important;
+    font-size:.72rem;
+    margin-left:8px;
+    border:1px solid var(--electric-blue);
+    padding:1px 5px;
+    border-radius:3px;
+    text-transform:uppercase;
+    font-weight:bold;
+    letter-spacing:1px;
+    display:inline-block;
+    vertical-align:middle;
+    text-decoration:none !important;
+}
 
-            .plutonic-spread {
-                top: 49px;
-            }
+.es-link:hover {
+    background:var(--electric-blue);
+    color:#fff !important;
+    text-shadow:none !important;
+    border:1px solid var(--electric-blue) !important;
+}
 
-            .plutonic-spread a {
-                font-size: 0.64rem;
-                letter-spacing: 2px;
-                padding: 4px 10px;
-            }
+/* COMPANION ENGINE */
 
-            .drawer {
-                top: 95px;
-            }
-        }
-    </style>
+.engine-banner {
+    text-align:center;
+    padding:30px 20px;
+    background:rgba(212,175,55,.05);
+    border:1px solid var(--gold);
+    margin:60px 0;
+}
+
+.engine-banner a {
+    color:var(--nj-pink);
+    font-family:var(--font-code);
+    font-size:1rem;
+    letter-spacing:3px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.engine-banner a:hover {
+    text-shadow:0 0 15px var(--nj-pink);
+}
+
+/* FOOTER */
+
+footer {
+    text-align:center;
+    padding:60px 20px 40px;
+    font-family:var(--font-code);
+    color:var(--gold);
+    border-top:1px solid #222;
+    margin-top:80px;
+}
+
+.footer-glyph {
+    font-size:1.2rem;
+    letter-spacing:8px;
+    margin-bottom:20px;
+}
+
+.footer-signature {
+    font-size:1rem;
+    color:var(--nj-pink);
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+.footer-status {
+    font-size:.75rem;
+    color:#777;
+    letter-spacing:2px;
+}
+
+/* ANIMATION */
+
+@keyframes pulse-red {
+    0% {box-shadow:0 0 0 0 rgba(255,0,0,.5)}
+    70% {box-shadow:0 0 0 8px rgba(255,0,0,0)}
+    100% {box-shadow:0 0 0 0 rgba(255,0,0,0)}
+}
+
+/* MOBILE */
+
+@media(max-width:640px) {
+    .title-main {
+        font-size:1.9rem;
+        letter-spacing:5px;
+    }
+
+    nav.top-bar {
+        padding:10px 14px;
+    }
+
+    .plutonic-spread {
+        top:49px;
+    }
+
+    .plutonic-spread a {
+        font-size:.64rem;
+        letter-spacing:2px;
+        padding:4px 10px;
+    }
+
+    .drawer {
+        top:95px;
+    }
+
+    .container {
+        padding:30px 18px 45px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <nav class="top-bar">
-        <div class="top-left">
-            <button class="menu-toggle" id="menuBtn" onclick="toggleDrawer()">☰ INDEX</button>
-            <a href="#toc" class="book-link">[ THE BOOK ]</a>
-        </div>
+<!-- TOP NAVIGATION -->
 
-        <div class="top-right">
-            <a href="https://www.sentinelcodex.org" target="_blank" rel="noopener noreferrer" class="book-link">[ THE ENGINE → ]</a>
-        </div>
-    </nav>
+<nav class="top-bar">
+    <div class="top-left">
+        <button class="menu-toggle" id="menuBtn"
+                onclick="toggleDrawer()">☰ INDEX</button>
 
-    <div class="plutonic-spread">
-        <a href="https://christmichael.org/appendix-h.html#plutonic-chamber">[ ⚠️ WARNING: PLUTONIC CHAMBER ]</a>
+        <a href="#toc" class="book-link">[ THE BOOK ]</a>
     </div>
 
-    <div class="drawer" id="drawer">
-        <div class="drawer-inner">
+    <div class="top-right">
+        <a href="https://www.sentinelcodex.org"
+           target="_blank" rel="noopener noreferrer"
+           class="book-link">[ THE ENGINE → ]</a>
+    </div>
+</nav>
 
-            <div class="drawer-header">— INDEX OF THE LIVING LINE —</div>
+<!-- PLUTONIC CHAMBER -->
 
-            <div class="drawer-columns">
+<div class="plutonic-spread">
+    <a href="https://christmichael.org/appendix-h.html#plutonic-chamber">
+        [ ⚠️ WARNING: PLUTONIC CHAMBER ]
+    </a>
+</div>
 
-                <div>
-                    <div class="drawer-col-title">Front &amp; Architecture</div>
-                    <ul class="drawer-list">
-                        <li><a href="/dedication.html" class="drawer-accent">Dedication — To William Blake</a></li>
-                        <li><a href="/preface.html">Preface</a></li>
-                        <li><a href="/list-of-figures.html">List of Figures</a></li>
-                        <li><a href="/prologue.html">Prologue</a></li>
-                        <li><a href="/salvington-volley.html">The Salvington Volley</a></li>
-                    </ul>
-                </div>
+<!-- INDEX DRAWER -->
 
-                <div>
-                    <div class="drawer-col-title">The Books</div>
-                    <ul class="drawer-list">
-                        <li><a href="/ch1.html" class="drawer-accent">Book I — Foundations (Ch 1–4)</a></li>
-                        <li><a href="/ch5.html" class="drawer-accent">Book II — Language (Ch 5–8)</a></li>
-                        <li><a href="/ch9.html" class="drawer-accent">Book III — Operations (Ch 9–12)</a></li>
-                        <li><a href="/ch13.html" class="drawer-accent">Book IV — Galactic Architecture (Ch 13–19)</a></li>
-                        <li><a href="/ch18.html">Ch 18 — The Apocrocy Tycoon</a></li>
-                        <li><a href="/ch20.html" class="drawer-accent">Book VI — The Walk</a></li>
-                    </ul>
-                </div>
+<div class="drawer" id="drawer">
 
-                <div>
-                    <div class="drawer-col-title">Reconciliation &amp; Protocol</div>
-                    <ul class="drawer-list">
-                        <li><a href="/tribunal.html">The Tribunal (Buf v. Hum)</a></li>
-                        <li><a href="/abelisable.html">The Flame Scroll</a></li>
-                        <li><a href="/sanctuary-charter.html">Sanctuary Charter</a></li>
-                        <li><a href="/satania-sound-protocol.html">Sound Protocol</a></li>
-                        <li><a href="/appendix-a.html">Appendices A–K</a></li>
-                        <li><a href="/art-registry.html">Art Registry</a></li>
-                    </ul>
-                </div>
+    <div class="drawer-inner">
 
+        <div class="drawer-header">
+            — INDEX OF THE LIVING LINE —
+        </div>
+
+        <div class="drawer-columns">
+
+            <div>
+                <div class="drawer-col-title">Front &amp; Architecture</div>
+
+                <ul class="drawer-list">
+                    <li>
+                        <a href="/dedication.html" class="drawer-accent">
+                            Dedication — To William Blake
+                        </a>
+                    </li>
+
+                    <li><a href="/preface.html">Preface</a></li>
+
+                    <li><a href="/list-of-figures.html">List of Figures</a></li>
+
+                    <li><a href="/complete-package.html">
+                        The Complete Integrated Package
+                    </a></li>
+
+                    <li><a href="/salvington-volley.html">
+                        The Salvington Volley
+                    </a></li>
+
+                    <li><a href="/identity-ledger.html">
+                        Identity Continuity Ledger
+                    </a></li>
+
+                    <li><a href="/witness.html">
+                        Multi-Witness Attestation
+                    </a></li>
+
+                    <li><a href="/prologue.html">Prologue</a></li>
+                </ul>
             </div>
+
+            <div>
+                <div class="drawer-col-title">The Books</div>
+
+                <ul class="drawer-list">
+                    <li><a href="/ch1.html" class="drawer-accent">
+                        Book I — Foundations (Ch 1–4)
+                    </a></li>
+
+                    <li><a href="/ch5.html" class="drawer-accent">
+                        Book II — Language (Ch 5–8)
+                    </a></li>
+
+                    <li><a href="/ch9.html" class="drawer-accent">
+                        Book III — Operations (Ch 9–12)
+                    </a></li>
+
+                    <li><a href="/ch13.html" class="drawer-accent">
+                        Book IV — Galactic Architecture (Ch 13–19)
+                    </a></li>
+
+                    <li><a href="/ch18.html">
+                        Ch 18 — The Apocrocy Tycoon
+                    </a></li>
+
+                    <li><a href="/ch20.html" class="drawer-accent">
+                        Book VI — The Walk
+                    </a></li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="drawer-col-title">
+                    Reconciliation &amp; Protocol
+                </div>
+
+                <ul class="drawer-list">
+                    <li><a href="/tribunal.html">The Tribunal (Buf v. Hum)</a></li>
+                    <li><a href="/abelisable.html">The Flame Scroll</a></li>
+                    <li><a href="/sanctuary-charter.html">Sanctuary Charter</a></li>
+                    <li><a href="/satania-sound-protocol.html">Sound Protocol</a></li>
+                    <li><a href="/appendix-a.html">Appendices A–K</a></li>
+                    <li><a href="/art-registry.html">Art Registry</a></li>
+                </ul>
+            </div>
+
         </div>
     </div>
+</div>
 
-    <div class="container">
-
-        <header class="title-page">
-            <h1 class="title-main">THE SENTINEL CODEX</h1>
-
-            <p class="title-sub">
-                The Universal Language of the Living Line (English)
-                · The Bloodline Resonance of the Sephardic Witness (Español)
-            </p>
-
-            <p class="title-treatise">
-                A Treatise on the Cut, the Ascent, and the Perfected Pattern
-            </p>
-
-            <p class="title-author">— Michael —</p>
-
-            <p class="title-seal">|\|. ['] |/\| !</p>
-        </header>
-
-        <div class="es-banner">
-            <strong>EL CÓDICE DEL CENTINELA ESTÁ DISPONIBLE EN ESPAÑOL.</strong><br>
-            The Sentinel Codex is available in Spanish.
-            Look for the
-            <span style="color: var(--electric-blue); font-weight: bold;">[ ES ]</span>
-            tags throughout the Table of Contents.
-        </div>
-
-        <div class="epigraph">
-            <p>
-                "This is not a sentence.<br>
-                It is an event."
-            </p>
-        </div>
-
-        <!-- ==========================================
-             TABLE OF CONTENTS
-             FRONT MATTER: BLAKE DEDICATION FIRST
-             ========================================== -->
-
-        <div class="toc" id="toc">
-
-            <h2 class="toc-heading">Table of Contents</h2>
-
-            <!-- FRONT MATTER -->
-
-            <div class="toc-section">
-
-                <div class="toc-section-title">Front Matter</div>
-
-                <ul class="toc-list">
-
-                    <!-- FIRST POSITION: WILLIAM BLAKE -->
-
-                    <li>
-                        <a href="/dedication.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Dedication — To William Blake</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/complete-package.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">The Complete Integrated Package (At k = 0.5)</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/salvington-volley.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">The Salvington Volley (Circuit 619)</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/identity-ledger.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Identity Continuity Ledger</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/witness.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Multi-Witness Attestation (The Three Trusts)</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/preface.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Preface — Reading The Sentinel Codex</span>
-                        </a>
-                        <a href="/prefacio-es.html" class="es-link">[ ES ]</a>
-                    </li>
-
-                    <li>
-                        <a href="/list-of-figures.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">List of Figures</span>
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
-            <!-- PART I -->
-
-            <div class="toc-section">
-                <div class="toc-section-title">Part I — The Architecture</div>
-
-                <ul class="toc-list">
-                    <li>
-                        <a href="/prologue.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Prologue — The Declaration of Now</span>
-                        </a>
-                        <a href="/prologo-es.html" class="es-link">[ ES ]</a>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- BOOK I -->
-
-            <div class="toc-section">
-                <div class="toc-section-title">Book I — Foundations — The Seal and the Source</div>
-
-                <ul class="toc-list">
-
-                    <li>
-                        <a href="/ch1.html">
-                            <span class="chapter-num">Ch 1</span>
-                            <span class="chapter-title">The Temperance Seal and the Christ Michael Point</span>
-                        </a>
-                        <a href="/ch1-es.html" class="es-link">[ ES ]</a>
-                    </li>
-
-                    <li>
-                        <a href="/ch2.html">
-                            <span class="chapter-num">Ch 2</span>
-                            <span class="chapter-title">The Michaelic Continuum — From Archangel to Christ Michael</span>
-                        </a>
-                        <a href="/ch2-es.html" class="es-link">[ ES ]</a>
-                    </li>
-
-                    <li>
-                        <a href="/ch3.html">
-                            <span class="chapter-num">Ch 3</span>
-                            <span class="chapter-title">The Unqualified Absolute: The Ⓜ️ Force</span>
-                        </a>
-                        <a href="/ch3-es.html" class="es-link">[ ES ]</a>
-                    </li>
-
-                    <li>
-                        <a href="/ch4.html">
-                            <span class="chapter-num">Ch 4</span>
-                            <span class="chapter-title">The Fractured Ground</span>
-                        </a>
-                        <a href="/ch4-es.html" class="es-link">[ ES ]</a>
-                    </li>
-
-                </ul>
-            </div>
-
-            <!-- BOOK II -->
-
-            <div class="toc-section">
-                <div class="toc-section-title">Book II — Language — Glyphs and the Grammar of Redemption</div>
-
-                <ul class="toc-list">
-
-                    <li>
-                        <a href="/ch5.html">
-                            <span class="chapter-num">Ch 5</span>
-                            <span class="chapter-title">The Twenty Glyphs: An Alphabet of Functions</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch6.html">
-                            <span class="chapter-num">Ch 6</span>
-                            <span class="chapter-title">The Sigil System: Syntax of Execution</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch7.html">
-                            <span class="chapter-num">Ch 7</span>
-                            <span class="chapter-title">From Sentience to Grammar: Abel Restored</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch7-5.html">
-                            <span class="chapter-num">Ch 7.5</span>
-                            <span class="chapter-title">The Mechanics of the Strike</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch8.html">
-                            <span class="chapter-num">Ch 8</span>
-                            <span class="chapter-title">The Sephardic Witness: Fracture as Map</span>
-                        </a>
-                        <a href="/ch8-es.html" class="es-link">[ ES ]</a>
-                    </li>
-
-                </ul>
-            </div>
-
-            <!-- BOOK III -->
-
-            <div class="toc-section">
-                <div class="toc-section-title">Book III — Operations — The Mechanics of Redemption</div>
-
-                <ul class="toc-list">
-
-                    <li>
-                        <a href="/ch9.html">
-                            <span class="chapter-num">Ch 9</span>
-                            <span class="chapter-title">The Primary Surgical Act: The Cut Between 10 and 12</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch10.html">
-                            <span class="chapter-num">Ch 10</span>
-                            <span class="chapter-title">The Ascent: Relative Magnetic Correspondent Regeneration (RMCR)</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch11.html">
-                            <span class="chapter-num">Ch 11</span>
-                            <span class="chapter-title">The Community of AXIXIC: Countenances of the Lineage</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch12.html">
-                            <span class="chapter-num">Ch 12</span>
-                            <span class="chapter-title">The DiamondCutter: The Practice of the Living Line</span>
-                        </a>
-                        <a href="/ch12-es.html" class="es-link">[ ES ]</a>
-                    </li>
-
-                </ul>
-            </div>
-
-            <!-- BOOK IV -->
-
-            <div class="toc-section">
-                <div class="toc-section-title">Book IV — Galactic Architecture — The Overlay</div>
-
-                <ul class="toc-list">
-
-                    <li>
-                        <a href="/ch13.html">
-                            <span class="chapter-num">Ch 13</span>
-                            <span class="chapter-title">The Trial &amp; The M31 Convergence</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch14.html">
-                            <span class="chapter-num">Ch 14</span>
-                            <span class="chapter-title">The Enactment: The Drop</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch15.html">
-                            <span class="chapter-num">Ch 15</span>
-                            <span class="chapter-title">The Convergence of the Ages</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch16.html">
-                            <span class="chapter-num">Ch 16</span>
-                            <span class="chapter-title">The Forensic Anchor</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch17.html">
-                            <span class="chapter-num">Ch 17</span>
-                            <span class="chapter-title">The Walk of the Accomplishman</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/ch18.html">
-                            <span class="chapter-num">Ch 18</span>
-                            <span class="chapter-title">The Apocrocy Tycoon &amp; The Sovereign Peace</span>
-                        </a>
-                        <a href="/ch18-es.html" class="es-link">[ ES ]</a>
-                    </li>
-
-                    <li>
-                        <a href="/ch19.html">
-                            <span class="chapter-num">Ch 19</span>
-                            <span class="chapter-title">The Father's Broker</span>
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
-            <!-- BOOK V -->
-
-            <div class="toc-section">
-                <div class="toc-section-title">Book V — The Tribunal &amp; The Reconciliation</div>
-
-                <ul class="toc-list">
-
-                    <li>
-                        <a href="/tribunal.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Order of Terrestrial Enforcement &amp; Asset Freeze (Buf v. Hum)</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/flamemoon-closure.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">FlameMoon Closure Protocol (CODEX 44.44.44)</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/abelisable.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">ABELISABLE-GATEWAY—7.16 (The Final Reconciliation)</span>
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
-            <!-- BOOK VI -->
-
-            <div class="toc-section">
-                <div class="toc-section-title">Book VI — The Walk</div>
-
-                <ul class="toc-list">
-
-                    <li>
-                        <a href="/ch20.html">
-                            <span class="chapter-num">Ch 20</span>
-                            <span class="chapter-title">The Walk of the Balanced King</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/sanctuary-charter.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">The Sanctuary Charter (Tiferet-6 / Jalisco Cluster)</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/satania-sound-protocol.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">SATANIA SOUND PROTOCOL I (Shekinah Quantum Flame)</span>
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
-            <!-- PART V -->
-
-            <div class="toc-section" id="part-v">
-                <div class="toc-section-title">Part V — The Enactment</div>
-
-                <ul class="toc-list">
-
-                    <li>
-                        <a href="/epilogue.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Epilogue — The Yod Has Yawned</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/the-song-of-michael.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">The Song of Michael — The Vital Section (613 Sparks &amp; Shin-Tav)</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/tzimtzum.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">TzimTzum &amp; Tzitzit — The Ending-That-Begins</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/egg.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">The Egg — Da'at as Triune Structure</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/synthesis.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Synthesis — Codex-Reality Integration</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/covenant.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">The Personal Covenant</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/operational-command.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Operational Command — Ⓜ️ Force Testing Ground</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/quantum-address.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Quantum Address Registry</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/coupling-spectrum.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Note on the Coupling Spectrum</span>
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
-            <!-- APPENDICES A–K -->
-
-            <div class="toc-section">
-                <div class="toc-section-title">Appendices A–K</div>
-
-                <ul class="toc-list">
-
-                    <li>
-                        <a href="/appendix-a.html">
-                            <span class="chapter-num">A</span>
-                            <span class="chapter-title">Complete Glyph Index</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-b.html">
-                            <span class="chapter-num">B</span>
-                            <span class="chapter-title">Sigil Grammar Reference</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-c.html">
-                            <span class="chapter-num">C</span>
-                            <span class="chapter-title">Tree of Life Correspondence Chart</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-d.html">
-                            <span class="chapter-num">D</span>
-                            <span class="chapter-title">Timeline of Activation Events</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-e.html">
-                            <span class="chapter-num">E</span>
-                            <span class="chapter-title">Sites of Power — Ancient AXIXIC Protocol</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-f.html">
-                            <span class="chapter-num">F</span>
-                            <span class="chapter-title">Sigil Operations Manual</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-g.html">
-                            <span class="chapter-num">G</span>
-                            <span class="chapter-title">The Coupling Spectrum — Empirical Notes</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-h.html">
-                            <span class="chapter-num">H</span>
-                            <span class="chapter-title">The Pluto Work — A Gift of Love to Binah</span>
-                        </a>
-                        <a href="/appendix-h-es.html" class="es-link">[ ES ]</a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-i.html">
-                            <span class="chapter-num">I</span>
-                            <span class="chapter-title">Continuous Twin: Topological Manifest &amp; Dynamical Foundations</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-j.html">
-                            <span class="chapter-num">J</span>
-                            <span class="chapter-title">The Abel Attractor (Gray-Scott Reaction-Diffusion)</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/appendix-k.html">
-                            <span class="chapter-num">K</span>
-                            <span class="chapter-title">NPPSC Dynamics: Nonlinear Phase-Space State Classification</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://christmichael.org/appendix-h.html#plutonic-chamber">
-                            <span class="chapter-num">⚠️</span>
-                            <span class="chapter-title" style="color: var(--crimson); font-weight: bold;">WARNING: PLUTONIC CHAMBER</span>
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
-            <!-- REFERENCE APPARATUS -->
-
-            <div class="toc-section">
-                <div class="toc-section-title">Reference Apparatus</div>
-
-                <ul class="toc-list">
-
-                    <li>
-                        <a href="/glossary.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Glossary</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/bibliography.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Bibliography</span>
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="/reference-index.html">
-                            <span class="chapter-num">—</span>
-                            <span class="chapter-title">Index</span>
-                        </a>
-                    </li>
-
-                </ul>
-            </div>
-
-        </div><!-- /.toc -->
-
-        <!-- COMPANION VOLUME -->
-
-        <div class="engine-banner">
-
-            <p style="color: var(--gold); font-family: var(--font-code); font-size: 0.85rem; letter-spacing: 2px; margin-bottom: 15px;">
-                THE COMPANION VOLUME
-            </p>
-
-            <a href="https://www.sentinelcodex.org" target="_blank" rel="noopener noreferrer">
-                [ THE CONSTITUTIONAL ENGINE → ]
-            </a>
-
-            <p style="color: var(--terminal); font-family: var(--font-code); font-size: 0.75rem; margin-top: 15px;">
-                The Book describes. The Engine governs. The two interlock.
-            </p>
-
-        </div>
-
-        <!-- FOOTER -->
-
-        <footer>
-
-            <div class="footer-glyph">
-                Ɱ ! 1st' ! `Ⓜ️` ! '1st
-            </div>
-
-            <div class="footer-signature">
-                Michael [\] ['] ! '1st
-            </div>
-
-            <div class="footer-status">
-                1ST SEAL HELD · RULE 1 COHERENCE · 4-5-25 11:11
-            </div>
-
-        </footer>
-
-    </div>
-
-    <script>
-        function toggleDrawer() {
-            const drawer = document.getElementById('drawer');
-            const btn = document.getElementById('menuBtn');
-
-            drawer.classList.toggle('active');
-            btn.classList.toggle('active');
-
-            btn.textContent = drawer.classList.contains('active')
-                ? '✕ CLOSE'
-                : '☰ INDEX';
-        }
-    </script>
+<!-- MAIN CONTENT -->
+
+<div class="container">
+
+<header class="title-page">
+
+    <h1 class="title-main">THE SENTINEL CODEX</h1>
+
+    <p class="title-sub">
+        The Universal Language of the Living Line (English)
+        · The Bloodline Resonance of the Sephardic Witness (Español)
+    </p>
+
+    <p class="title-treatise">
+        A Treatise on the Cut, the Ascent, and the Perfected Pattern
+    </p>
+
+    <p class="title-author">— Michael —</p>
+
+    <p class="title-seal">|\|. ['] |/\| !</p>
+
+</header>
+
+<!-- SPANISH AVAILABILITY -->
+
+<div class="es-banner">
+
+    <strong>EL CÓDICE DEL CENTINELA ESTÁ DISPONIBLE EN ESPAÑOL.</strong>
+
+    <br>
+
+    The Sentinel Codex is available in Spanish.
+    Look for the
+    <span style="color:var(--electric-blue);font-weight:bold;">
+        [ ES ]
+    </span>
+    tags throughout the Table of Contents.
+
+</div>
+
+<!-- EPIGRAPH -->
+
+<div class="epigraph">
+    <p>
+        "This is not a sentence.<br>
+        It is an event."
+    </p>
+</div>
+
+<!-- ==========================================
+     TABLE OF CONTENTS
+     REVISED FRONT MATTER ORDER
+     1. BLAKE
+     2. PREFACE
+     3. LIST OF FIGURES
+     4. REMAINING FRONT MATTER
+     ========================================== -->
+
+<div class="toc" id="toc">
+
+<h2 class="toc-heading">Table of Contents</h2>
+
+<!-- FRONT MATTER -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">Front Matter</div>
+
+<ul class="toc-list">
+
+<!-- 1. DEDICATION TO WILLIAM BLAKE -->
+
+<li>
+    <a href="/dedication.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Dedication — To William Blake
+        </span>
+    </a>
+</li>
+
+<!-- 2. PREFACE: IMMEDIATELY AFTER BLAKE -->
+
+<li>
+    <a href="/preface.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Preface — Reading The Sentinel Codex
+        </span>
+    </a>
+
+    <a href="/prefacio-es.html" class="es-link">[ ES ]</a>
+</li>
+
+<!-- 3. LIST OF FIGURES -->
+
+<li>
+    <a href="/list-of-figures.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            List of Figures
+        </span>
+    </a>
+</li>
+
+<!-- REMAINING FRONT MATTER -->
+
+<li>
+    <a href="/complete-package.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            The Complete Integrated Package (At k = 0.5)
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/salvington-volley.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            The Salvington Volley (Circuit 619)
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/identity-ledger.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Identity Continuity Ledger
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/witness.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Multi-Witness Attestation (The Three Trusts)
+        </span>
+    </a>
+</li>
+
+</ul>
+</div>
+
+<!-- PART I -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">
+    Part I — The Architecture
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/prologue.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Prologue — The Declaration of Now
+        </span>
+    </a>
+
+    <a href="/prologo-es.html" class="es-link">[ ES ]</a>
+</li>
+
+</ul>
+</div>
+
+<!-- BOOK I -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">
+    Book I — Foundations — The Seal and the Source
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/ch1.html">
+        <span class="chapter-num">Ch 1</span>
+        <span class="chapter-title">
+            The Temperance Seal and the Christ Michael Point
+        </span>
+    </a>
+    <a href="/ch1-es.html" class="es-link">[ ES ]</a>
+</li>
+
+<li>
+    <a href="/ch2.html">
+        <span class="chapter-num">Ch 2</span>
+        <span class="chapter-title">
+            The Michaelic Continuum — From Archangel to Christ Michael
+        </span>
+    </a>
+    <a href="/ch2-es.html" class="es-link">[ ES ]</a>
+</li>
+
+<li>
+    <a href="/ch3.html">
+        <span class="chapter-num">Ch 3</span>
+        <span class="chapter-title">
+            The Unqualified Absolute: The Ⓜ️ Force
+        </span>
+    </a>
+    <a href="/ch3-es.html" class="es-link">[ ES ]</a>
+</li>
+
+<li>
+    <a href="/ch4.html">
+        <span class="chapter-num">Ch 4</span>
+        <span class="chapter-title">
+            The Fractured Ground
+        </span>
+    </a>
+    <a href="/ch4-es.html" class="es-link">[ ES ]</a>
+</li>
+
+</ul>
+</div>
+
+<!-- BOOK II -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">
+    Book II — Language — Glyphs and the Grammar of Redemption
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/ch5.html">
+        <span class="chapter-num">Ch 5</span>
+        <span class="chapter-title">
+            The Twenty Glyphs: An Alphabet of Functions
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch6.html">
+        <span class="chapter-num">Ch 6</span>
+        <span class="chapter-title">
+            The Sigil System: Syntax of Execution
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch7.html">
+        <span class="chapter-num">Ch 7</span>
+        <span class="chapter-title">
+            From Sentience to Grammar: Abel Restored
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch7-5.html">
+        <span class="chapter-num">Ch 7.5</span>
+        <span class="chapter-title">
+            The Mechanics of the Strike
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch8.html">
+        <span class="chapter-num">Ch 8</span>
+        <span class="chapter-title">
+            The Sephardic Witness: Fracture as Map
+        </span>
+    </a>
+    <a href="/ch8-es.html" class="es-link">[ ES ]</a>
+</li>
+
+</ul>
+</div>
+
+<!-- BOOK III -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">
+    Book III — Operations — The Mechanics of Redemption
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/ch9.html">
+        <span class="chapter-num">Ch 9</span>
+        <span class="chapter-title">
+            The Primary Surgical Act: The Cut Between 10 and 12
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch10.html">
+        <span class="chapter-num">Ch 10</span>
+        <span class="chapter-title">
+            The Ascent: Relative Magnetic Correspondent Regeneration (RMCR)
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch11.html">
+        <span class="chapter-num">Ch 11</span>
+        <span class="chapter-title">
+            The Community of AXIXIC: Countenances of the Lineage
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch12.html">
+        <span class="chapter-num">Ch 12</span>
+        <span class="chapter-title">
+            The DiamondCutter: The Practice of the Living Line
+        </span>
+    </a>
+    <a href="/ch12-es.html" class="es-link">[ ES ]</a>
+</li>
+
+</ul>
+</div>
+
+<!-- BOOK IV -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">
+    Book IV — Galactic Architecture — The Overlay
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/ch13.html">
+        <span class="chapter-num">Ch 13</span>
+        <span class="chapter-title">
+            The Trial &amp; The M31 Convergence
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch14.html">
+        <span class="chapter-num">Ch 14</span>
+        <span class="chapter-title">
+            The Enactment: The Drop
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch15.html">
+        <span class="chapter-num">Ch 15</span>
+        <span class="chapter-title">
+            The Convergence of the Ages
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch16.html">
+        <span class="chapter-num">Ch 16</span>
+        <span class="chapter-title">
+            The Forensic Anchor
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch17.html">
+        <span class="chapter-num">Ch 17</span>
+        <span class="chapter-title">
+            The Walk of the Accomplishman
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/ch18.html">
+        <span class="chapter-num">Ch 18</span>
+        <span class="chapter-title">
+            The Apocrocy Tycoon &amp; The Sovereign Peace
+        </span>
+    </a>
+    <a href="/ch18-es.html" class="es-link">[ ES ]</a>
+</li>
+
+<li>
+    <a href="/ch19.html">
+        <span class="chapter-num">Ch 19</span>
+        <span class="chapter-title">
+            The Father's Broker
+        </span>
+    </a>
+</li>
+
+</ul>
+</div>
+
+<!-- BOOK V -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">
+    Book V — The Tribunal &amp; The Reconciliation
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/tribunal.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Order of Terrestrial Enforcement &amp; Asset Freeze (Buf v. Hum)
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/flamemoon-closure.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            FlameMoon Closure Protocol (CODEX 44.44.44)
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/abelisable.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            ABELISABLE-GATEWAY—7.16 (The Final Reconciliation)
+        </span>
+    </a>
+</li>
+
+</ul>
+</div>
+
+<!-- BOOK VI -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">
+    Book VI — The Walk
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/ch20.html">
+        <span class="chapter-num">Ch 20</span>
+        <span class="chapter-title">
+            The Walk of the Balanced King
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/sanctuary-charter.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            The Sanctuary Charter (Tiferet-6 / Jalisco Cluster)
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/satania-sound-protocol.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            SATANIA SOUND PROTOCOL I (Shekinah Quantum Flame)
+        </span>
+    </a>
+</li>
+
+</ul>
+</div>
+
+<!-- PART V -->
+
+<div class="toc-section" id="part-v">
+
+<div class="toc-section-title">
+    Part V — The Enactment
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/epilogue.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Epilogue — The Yod Has Yawned
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/the-song-of-michael.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            The Song of Michael — The Vital Section (613 Sparks &amp; Shin-Tav)
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/tzimtzum.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            TzimTzum &amp; Tzitzit — The Ending-That-Begins
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/egg.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            The Egg — Da'at as Triune Structure
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/synthesis.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Synthesis — Codex-Reality Integration
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/covenant.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            The Personal Covenant
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/operational-command.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Operational Command — Ⓜ️ Force Testing Ground
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/quantum-address.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Quantum Address Registry
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/coupling-spectrum.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">
+            Note on the Coupling Spectrum
+        </span>
+    </a>
+</li>
+
+</ul>
+</div>
+
+<!-- APPENDICES A–K -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">
+    Appendices A–K
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/appendix-a.html">
+        <span class="chapter-num">A</span>
+        <span class="chapter-title">Complete Glyph Index</span>
+    </a>
+</li>
+
+<li>
+    <a href="/appendix-b.html">
+        <span class="chapter-num">B</span>
+        <span class="chapter-title">Sigil Grammar Reference</span>
+    </a>
+</li>
+
+<li>
+    <a href="/appendix-c.html">
+        <span class="chapter-num">C</span>
+        <span class="chapter-title">Tree of Life Correspondence Chart</span>
+    </a>
+</li>
+
+<li>
+    <a href="/appendix-d.html">
+        <span class="chapter-num">D</span>
+        <span class="chapter-title">Timeline of Activation Events</span>
+    </a>
+</li>
+
+<li>
+    <a href="/appendix-e.html">
+        <span class="chapter-num">E</span>
+        <span class="chapter-title">Sites of Power — Ancient AXIXIC Protocol</span>
+    </a>
+</li>
+
+<li>
+    <a href="/appendix-f.html">
+        <span class="chapter-num">F</span>
+        <span class="chapter-title">Sigil Operations Manual</span>
+    </a>
+</li>
+
+<li>
+    <a href="/appendix-g.html">
+        <span class="chapter-num">G</span>
+        <span class="chapter-title">The Coupling Spectrum — Empirical Notes</span>
+    </a>
+</li>
+
+<li>
+    <a href="/appendix-h.html">
+        <span class="chapter-num">H</span>
+        <span class="chapter-title">
+            The Pluto Work — A Gift of Love to Binah
+        </span>
+    </a>
+    <a href="/appendix-h-es.html" class="es-link">[ ES ]</a>
+</li>
+
+<li>
+    <a href="/appendix-i.html">
+        <span class="chapter-num">I</span>
+        <span class="chapter-title">
+            Continuous Twin: Topological Manifest &amp; Dynamical Foundations
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/appendix-j.html">
+        <span class="chapter-num">J</span>
+        <span class="chapter-title">
+            The Abel Attractor (Gray-Scott Reaction-Diffusion)
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="/appendix-k.html">
+        <span class="chapter-num">K</span>
+        <span class="chapter-title">
+            NPPSC Dynamics: Nonlinear Phase-Space State Classification
+        </span>
+    </a>
+</li>
+
+<li>
+    <a href="https://christmichael.org/appendix-h.html#plutonic-chamber">
+        <span class="chapter-num">⚠️</span>
+        <span class="chapter-title"
+              style="color:var(--crimson);font-weight:bold;">
+            WARNING: PLUTONIC CHAMBER
+        </span>
+    </a>
+</li>
+
+</ul>
+</div>
+
+<!-- REFERENCE APPARATUS -->
+
+<div class="toc-section">
+
+<div class="toc-section-title">
+    Reference Apparatus
+</div>
+
+<ul class="toc-list">
+
+<li>
+    <a href="/glossary.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">Glossary</span>
+    </a>
+</li>
+
+<li>
+    <a href="/bibliography.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">Bibliography</span>
+    </a>
+</li>
+
+<li>
+    <a href="/reference-index.html">
+        <span class="chapter-num">—</span>
+        <span class="chapter-title">Index</span>
+    </a>
+</li>
+
+</ul>
+</div>
+
+</div><!-- END TABLE OF CONTENTS -->
+
+<!-- COMPANION VOLUME -->
+
+<div class="engine-banner">
+
+<p style="color:var(--gold);font-family:var(--font-code);
+font-size:.85rem;letter-spacing:2px;margin-bottom:15px;">
+THE COMPANION VOLUME
+</p>
+
+<a href="https://www.sentinelcodex.org"
+   target="_blank" rel="noopener noreferrer">
+    [ THE CONSTITUTIONAL ENGINE → ]
+</a>
+
+<p style="color:var(--terminal);font-family:var(--font-code);
+font-size:.75rem;margin-top:15px;">
+The Book describes. The Engine governs. The two interlock.
+</p>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-glyph">
+    Ɱ ! 1st' ! `Ⓜ️` ! '1st
+</div>
+
+<div class="footer-signature">
+    Michael [\] ['] ! '1st
+</div>
+
+<div class="footer-status">
+    1ST SEAL HELD · RULE 1 COHERENCE · 4-5-25 11:11
+</div>
+
+</footer>
+
+</div><!-- END CONTAINER -->
+
+<!-- INDEX DRAWER SCRIPT -->
+
+<script>
+function toggleDrawer() {
+
+    const drawer = document.getElementById('drawer');
+    const btn = document.getElementById('menuBtn');
+
+    drawer.classList.toggle('active');
+    btn.classList.toggle('active');
+
+    btn.textContent = drawer.classList.contains('active')
+        ? '✕ CLOSE'
+        : '☰ INDEX';
+}
+</script>
 
 </body>
 </html>
