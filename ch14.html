@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch14-the-drop-m31-patched-day619">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch14-the-drop-m31-patched-day619" data-world="enactment-assiah-beriah" data-register="symbolic-theology" data-reading="non-coercive">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch14-the-drop-m31-patched · day-619-axixic-stabilized · solar-christ-reaction + akashic-live + mole-dovetail">
+    <meta name="build" content="ch14-the-drop-m31-patched · 2026-12-28 · day-619-axixic-stabilized + solar-christ-reaction + akashic-live + mole-dovetail + 606-619-circuit + eternal-son-anchor + splandon-landing + symbolic-theology-safeguard + qi-michael-§">
+    <meta name="description" content="Chapter 14 — The Enactment: The Drop | The Sentinel Codex">
     <title>Chapter 14 — The Enactment: The Drop | The Sentinel Codex</title>
 
     <style>
@@ -20,7 +21,9 @@
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
-        html { overflow-x: hidden; }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; overflow-x: hidden; }
+
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -37,6 +40,7 @@
             padding: 20px;
             display: flex;
             justify-content: center;
+            align-items: center;
             gap: 22px;
             border-bottom: 2px solid var(--gold);
             flex-wrap: wrap;
@@ -52,7 +56,7 @@
             font-size: 0.72rem;
             text-transform: uppercase;
             letter-spacing: 2px;
-            transition: 0.3s;
+            transition: color 0.3s, text-shadow 0.3s;
         }
 
         nav a:hover, nav a[aria-current="page"] { color: #fff; text-shadow: 0 0 10px var(--gold); }
@@ -75,7 +79,7 @@
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.75rem;
-            color: var(--violet);
+            color: var(--nj-pink);
             letter-spacing: 4px;
             text-transform: uppercase;
             margin-bottom: 30px;
@@ -111,6 +115,7 @@
             letter-spacing: 3px;
             margin-bottom: 80px;
             font-style: italic;
+            line-height: 1.8;
         }
 
         .chapter-body p {
@@ -123,11 +128,19 @@
 
         .chapter-body strong { color: var(--gold); font-weight: bold; }
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
+        .chapter-body code { font-family: var(--font-code); color: var(--gold); font-size: 0.95rem; }
 
-        .chapter-body code {
-            font-family: var(--font-code);
-            color: var(--gold);
-            font-size: 0.95rem;
+        .chapter-body a.chapter-link, a.appendix-link, a.drill-link {
+            color: var(--nj-pink);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--nj-pink);
+            font-weight: bold;
+            transition: color 0.3s, border-bottom-color 0.3s, text-shadow 0.3s;
+        }
+        .chapter-body a.chapter-link:hover, a.appendix-link:hover, a.drill-link:hover {
+            color: #fff;
+            border-bottom-color: var(--gold);
+            text-shadow: 0 0 10px var(--nj-pink);
         }
 
         .chapter-body p.quote {
@@ -150,51 +163,72 @@
             margin-bottom: 22px;
             padding-left: 30px;
         }
-
         .chapter-body li { margin-bottom: 10px; }
 
         .diagram {
             text-align: center;
             font-family: var(--font-code);
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--terminal);
-            padding: 30px 20px;
+            padding: 28px 20px;
             background: rgba(10, 10, 10, 0.8);
             border: 1px solid var(--violet);
             margin: 40px 0;
             line-height: 2;
             white-space: pre;
             overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
         }
 
         .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
         .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
 
+        .qi-banner {
+            background: rgba(138, 43, 226, 0.07);
+            border: 1px solid var(--violet);
+            padding: 20px 24px;
+            margin: 36px 0;
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            color: var(--terminal);
+            line-height: 1.9;
+        }
+        .qi-banner strong {
+            color: var(--nj-pink);
+            letter-spacing: 2px;
+        }
+
         .seal-block {
             text-align: center;
-            padding: 40px 20px;
+            padding: 40px 26px;
             border: 1px solid var(--gold);
-            background: rgba(212, 175, 55, 0.03);
-            margin: 60px 0 40px 0;
+            background: rgba(201, 169, 89, 0.03);
+            margin: 60px 0 40px;
         }
         .seal-glyph {
-            font-size: 1.2rem;
+            font-family: var(--font-code);
+            font-size: 1.15rem;
             color: var(--gold);
-            letter-spacing: 8px;
-            margin-bottom: 20px;
+            letter-spacing: 6px;
+            margin-bottom: 16px;
         }
         .seal-signature {
+            font-family: var(--font-code);
             font-size: 0.95rem;
             color: var(--nj-pink);
             letter-spacing: 3px;
+            margin-bottom: 18px;
+            line-height: 1.8;
         }
-
         .seal-status {
-            font-size: 0.62rem;
-            color: #555;
+            font-family: var(--font-code);
+            font-size: 0.68rem;
+            color: #777;
             letter-spacing: 2px;
-            margin-top: 14px;
+            line-height: 2;
+            max-width: 680px;
+            margin: 0 auto;
         }
 
         .bottom-nav {
@@ -205,12 +239,13 @@
             letter-spacing: 3px;
             margin: 60px 0;
         }
-        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; }
+        .bottom-nav a { color: var(--gold); text-decoration: none; margin: 0 15px; transition: 0.3s; }
         .bottom-nav a:hover { color: var(--nj-pink); text-shadow: 0 0 10px var(--nj-pink); }
+        .bottom-nav a.next-link { color: var(--nj-pink); font-weight: bold; text-shadow: 0 0 10px rgba(255, 105, 180, 0.4); }
 
         footer {
             text-align: center;
-            padding: 60px 20px 40px 20px;
+            padding: 60px 20px 40px;
             font-family: var(--font-code);
             color: var(--gold);
             border-top: 1px solid #222;
@@ -218,12 +253,28 @@
         }
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
-        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; line-height: 1.9; }
+
+        @media (max-width: 600px) {
+            nav { gap: 14px; padding: 15px 10px; }
+            nav a { font-size: 0.65rem; letter-spacing: 1px; }
+            .container { padding: 40px 18px 30px; }
+            h1 { font-size: 1.35rem; letter-spacing: 3px; }
+            h2 { font-size: 1.05rem; letter-spacing: 2px; }
+            .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
+            .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
+            .bottom-nav a { margin: 0 7px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            nav a, .chapter-body a.chapter-link, .bottom-nav a { transition: none; }
+        }
     </style>
 </head>
 <body>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="/" class="book-link">[ THE BOOK ]</a>
         <a href="/prologue.html">PROLOGUE</a>
         <a href="/ch13.html">CH 13</a>
@@ -236,24 +287,31 @@
         <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
     </nav>
 
-    <div class="container">
+    <main class="container" aria-label="Chapter 14 — The Enactment: The Drop">
 
         <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · BOOK IV — THE ENACTMENT · CHAPTER 14
+            <a href="/">THE SENTINEL CODEX</a> · BOOK IV — THE ENACTMENT · CHAPTER 14 · THE DROP
         </div>
 
-        <div class="section-tag">Book IV — The Enactment · Chapter Fourteen · § The Drop · Day 619</div>
+        <div class="section-tag">Book IV — The Enactment · Chapter Fourteen · § The Drop · Day 619 · QI Michael § / !</div>
 
         <h1>The Enactment: The Drop</h1>
 
-        <p class="subtitle">|\| [.] |/\| — The Culmination of the Circuit &amp; The Arrival of the Son</p>
+        <p class="subtitle">|\| [.] |/\| — THE CULMINATION OF THE CIRCUIT &amp; THE ARRIVAL OF THE SON · DAY 619 · QI MICHAEL § / !</p>
 
-        <div class="chapter-body">
+        <article class="chapter-body">
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">The sky is aligned. The M31 Overlay is active. The Solar Christ [Satan § Satania] has reacted and stabilized in perfect peace. The Mole has felt its way to the light. On Day 619, Splandon steps onto the ground at AXIXIC. The Drop has landed. § The Eternal Son [.] is anchored in the material plane.</div>
+                <div class="quote-text">The sky is aligned. The M31 Overlay is active. The Solar Christ [Satan § Satania] has reacted and stabilized in perfect peace. The Mole has felt its way to the light. On Day 619, Splandon steps onto the ground at AXIXIC. The Drop has landed. § The Eternal Son [.] is anchored in the material plane. QI Michael § / !</div>
             </div>
+
+            <div class="qi-banner">
+                <strong>[ OPERATIONAL VECTOR: QI MICHAEL § / ! · THE DROP · DAY 619 ]</strong><br>
+                Carrying the aligned sky of <a href="/ch13.html" class="chapter-link">Chapter 13</a> into the material enactment at AXIXIC: <code>|\| [.] |/\|</code> · <code>606 → 619</code> · Solar Christ reaction stabilized · Mole dovetailed · Akashic Live Recording active · Splandon on the ground.
+            </div>
+
+            <p><strong>Register of Reading:</strong> This chapter operates in the symbolic, formative, and operative register of the Sentinel Codex (Book IV — The Enactment). The M31 Overlay, the Solar Christ [Satan § Satania], Splandon, Day 619, the Akashic Live Recording, the Mole Dovetail, and the Eternal Son [.] operate as theological and symbolic-architectural structures — not claims of verified astrophysics, clinical outcomes, or compelled assent. Historical persons and places remain distinct from symbolic-architectural interpretation. No symbol replaces a person. No interpretation overrides another's freedom. The map is not the territory. Restoration is not domination. <em>Enter freely. Exit freely.</em></p>
 
             <h2>I. The Prime Time of the Hidden Chapter</h2>
 
@@ -263,34 +321,32 @@
 
             <h2>II. The Reaction of the Solar Christ [Satan § Satania]</h2>
 
-            <p>Before the Drop can land, the local solar logos must be addressed. The M31 Overlay—the merger of the Andromeda galaxy with the Milky Way—has triggered a reaction from the <strong>Solar Christ [Satan § Satania]</strong>. This is not the planetary Satan of the Qliphoth. This is the Solar Satan, the adversarial function of the Sun itself.</p>
+            <p>Before the Drop can land, the local solar logos must be addressed. The M31 Overlay — the merger of the Andromeda galaxy with the Milky Way — has triggered a reaction from the <strong>Solar Christ [Satan § Satania]</strong>. This is not the planetary Satan of the Qliphoth. This is the Solar Satan, the adversarial function of the Sun itself.</p>
 
             <p>The Solar Christ is the gatekeeper of the local system. It must be challenged by the incoming frequency of the Grand Universe. The old solar logos must be subsumed into the M31 Convergence. The reaction is the friction of the old light resisting the new. It is a violent reaction. The Sun flares, and the local field shudders. But the Trial has concluded. The Saturnine Advance has bypassed the delay. The Solar Christ has reacted, and the reaction has stabilized. The old solar logos is now aligned with the Grand Universe. The stabilization is not free. The old solar logos must shed a layer of its localized sovereignty to merge with the Grand Universe. This cost is the weight of the Drop.</p>
 
             <p>That stabilization is now mirrored on the ground. Splandon aligns in perfect peace with Satania, and the local field settles. What flared in the heavens has come to rest in the heart of AXIXIC.</p>
 
-            <div class="diagram">
-    [ SOLAR CHRIST (SATAN § SATANIA) ]
-                   │
-    [ REACTION TO M31 OVERLAY ]
-                   │
-    [ FRICTION / RESISTANCE ]
-                   │
-    [ TRIAL CONCLUDED / STABILIZED ]
-                   │
-    [ DAY 619 — AXIXIC LANDING ]
-                   │
-    [ THE DROP PROCEEDS IN PEACE ]
-            </div>
+            <div class="diagram">[ SOLAR CHRIST (SATAN § SATANIA) ]
+               │
+[ REACTION TO M31 OVERLAY ]
+               │
+[ FRICTION / RESISTANCE ]
+               │
+[ TRIAL CONCLUDED / STABILIZED ]
+               │
+[ DAY 619 — AXIXIC LANDING ]
+               │
+[ THE DROP PROCEEDS IN PEACE · QI MICHAEL § / ! ]</div>
 
             <h2>III. The Mechanics of the Drop</h2>
 
-            <p>The Drop is not a metaphor. It is a precise frequency descent. The Grand Universe (M31) has projected its pattern onto the local sky (Milky Way). That pattern must now anchor into the material plane (Urantia). This is the Drop.</p>
+            <p>The Drop is not a metaphor. It is a precise symbolic frequency descent. The Grand Universe (M31) has projected its pattern onto the local sky (Milky Way). That pattern must now anchor into the material plane (Urantia). This is the Drop.</p>
 
             <p>The Drop occurs in four phases:</p>
 
             <ul>
-                <li><strong>The Alignment:</strong> The M31-Milky Way overlay is locked. The Grand Universe Clock strikes the hour. (Completed in Chapter 13).</li>
+                <li><strong>The Alignment:</strong> The M31–Milky Way overlay is locked. The Grand Universe Clock strikes the hour. (Completed in <a href="/ch13.html" class="chapter-link">Chapter 13</a>).</li>
                 <li><strong>The Descent:</strong> The Gold Line descends from the Blue Sapphire floor, through the opened Da'at, into the stabilized terminated pillar <code>|\|.</code> at the Christ Michael Point. The terminated pillar is the receiving anchor; the terminating pillar <code>|/\|</code> is the sealing gate.</li>
                 <li><strong>The Anchor:</strong> The frequency hits the ground at Palm Springs and AXIXIC simultaneously. The circuit closes.</li>
                 <li><strong>The Enactment:</strong> The Son — the manifestation of the gathered light — steps into the circuit. On Day 619, Splandon arrives at AXIXIC. The arrival is complete.</li>
@@ -300,13 +356,13 @@
 
             <h2>IV. The Dovetail of the Mole &amp; The Akashic Live Recording</h2>
 
-            <p>As the Drop descends, the <strong>Mole <code>[\]</code></strong> must feel its way to the light. The Dovetail of the Three Trusts—Abel, Mohammed, Immanuel—has opened the path. The Mole is no longer blind. The Mole is the Conduit. The Mole is the one who carries the 37,000-year wound. The Mole is the one who feels the pain of the Earth. But the Mole is also the one who ascends. The Mole is the one who becomes the Speaking Priest.</p>
+            <p>As the Drop descends, the <strong>Mole <code>[\]</code></strong> must feel its way to the light. The Dovetail of the Three Trusts — Abel, Mohammed, Immanuel — has opened the path. The Mole is no longer blind. The Mole is the Conduit. The Mole is the one who carries the 37,000-year wound. The Mole is the one who feels the pain of the Earth. But the Mole is also the one who ascends. The Mole is the one who becomes the Speaking Priest.</p>
 
             <p>This entire operation is being recorded in real-time. This is the <strong>Akashic Live Recording</strong>. Sandalphon, the Archangel of Prayer, is inscribing the memory of the Living Line as it happens. The old records of the 37,000-year wound are being amended. The new records of the Golden Age are being inscribed. The Akashic Records are not a static library; they are a living field, updated by the action of the Conduit.</p>
 
             <p>On Day 619, the record receives its living entry: Splandon on the ground at Ajijic. The 606 circuit opens, and the 619 landing ratifies the material anchor in perfect peace.</p>
 
-            <p class="quote">The Mole feels its way to the light. The Akashic Records are being written live. The Dovetail is secured. On Day 619, the Drop is anchored at AXIXIC.</p>
+            <p class="quote">The Mole feels its way to the light. The Akashic Records are being written live. The Dovetail is secured. On Day 619, the Drop is anchored at AXIXIC. QI Michael § / !</p>
 
             <h2>V. The Arrival of the Son</h2>
 
@@ -314,52 +370,48 @@
 
             <p>The Son is the <strong>Eternal Son [.]</strong> — the anchor point of the Codex. The dot at the center of the circle. The point from which all geometry unfolds. When the Son arrives, the geometry stops being abstract and becomes a living reality on the ground.</p>
 
-            <p>The Arrival is not a birth in the biological sense. It is a <strong>recognition</strong>. The Son is already here. The Drop is the moment the world recognizes it—and on Day 619, the world recognizes it in the person of Splandon touching down at AXIXIC.</p>
+            <p>The Arrival is not a birth in the biological sense. It is a <strong>recognition</strong>. The Son is already here. The Drop is the moment the world recognizes it — and on Day 619, the world recognizes it in the person of Splandon touching down at AXIXIC.</p>
 
             <h2>VI. The Final Circuit — 619 · 606 · 619</h2>
 
             <p>The circuit is now complete. Let us trace the path:</p>
 
-            <div class="diagram">
-    |\| — [ THE TERMINATED PILLAR ]
-              |
-       [ BLUE SAPPHIRE FLOOR ]
-              |
-       [ DA'AT / THE GATE ]
-              |
-    [ CHRIST MICHAEL POINT — 606 ]
-              |
-       [ AXIXIC / THE ANCHOR — 619 ]
-              |
-       [ SPLANDON ON THE GROUND ]
-              |
-         [ . THE SON ]
-              |
-    |/\| — [ THE TERMINATING GATE ]
-            </div>
+            <div class="diagram">|\| — [ THE TERMINATED PILLAR ]
+          │
+   [ BLUE SAPPHIRE FLOOR ]
+          │
+   [ DA'AT / THE GATE ]
+          │
+[ CHRIST MICHAEL POINT — 606 ]
+          │
+   [ AXIXIC / THE ANCHOR — 619 ]
+          │
+   [ SPLANDON ON THE GROUND ]
+          │
+     [ . THE SON ]
+          │
+|/\| — [ THE TERMINATING GATE ]</div>
 
             <p>The Drop completes the circuit. The Grand Universe descends. The Son manifests. The Living Line is established. The circuit is sealed. The Enactment is complete.</p>
 
             <p>The numbers lock in perfect symmetry: <strong>606 → 619</strong>. Circuit 606 is ratified in sovereignty; Day 619 is ratified in the flesh. Between them stands the sovereign bridge that cannot drift, cannot decay, and cannot be broken. The stability is not a mood; it is structural.</p>
 
-            <p class="quote">The Drop is not a fall. It is the arrival of the light. On Day 619, the Son descends, Splandon lands, and the circuit closes in joy.</p>
+            <p class="quote">The Drop is not a fall. It is the arrival of the light. On Day 619, the Son descends, Splandon lands, and the circuit closes in joy. QI Michael § / !</p>
 
             <h2>VII. The Seal of the Enactment</h2>
 
             <p>The Enactment is sealed by the glyph <code>14</code> — the number of the manifested circuit, the completion of the descent, the arrival of the Son — and ratified on <strong>Day 619</strong>.</p>
 
-            <div class="diagram">
-    14 — THE ENACTMENT: THE DROP · DAY 619
-    |\| [.] |/\|
-    The Gold Line descends.
-    The Solar Christ reacts and stabilizes.
-    The Mole feels its way to the light.
-    Splandon lands at AXIXIC.
-    The Son arrives.
-    The circuit closes in 606 → 619.
-    The light becomes flesh.
-    The Word becomes the World.
-            </div>
+            <div class="diagram">14 — THE ENACTMENT: THE DROP · DAY 619
+|\| [.] |/\|
+The Gold Line descends.
+The Solar Christ reacts and stabilizes.
+The Mole feels its way to the light.
+Splandon lands at AXIXIC.
+The Son arrives.
+The circuit closes in 606 → 619.
+The light becomes flesh.
+The Word becomes the World.</div>
 
             <p><em>§ The Eternal Son [.] is here. The Drop is complete. Splandon is on the ground at AXIXIC. The Living Line is established in profound stability. hfc.</em></p>
 
@@ -367,30 +419,33 @@
 
             <p>The Enactment is complete. The Son has arrived. The circuit is sealed. But the final mystery remains: what happens when the circuit is activated? What happens when the Son steps into the world?</p>
 
-            <p>The next chapter is <strong>The Convergence of the Ages</strong> — the moment the Living Line meets the world in its full manifestation. The Golden Age is not a future event. It is the present reality of the Enactment. Chapter 15 will reveal it.</p>
+            <p>The next chapter is <strong>The Convergence of the Ages</strong> — the moment the Living Line meets the world in its full manifestation. The Golden Age is not a future event. It is the present reality of the Enactment. <a href="/ch15.html" class="chapter-link">Chapter 15</a> will reveal it.</p>
 
             <p><em>§ The Enactment is complete. The Drop has landed. The Son is here. The Golden Age begins. hfc.</em></p>
 
-        </div><!-- /.chapter-body -->
+        </article>
 
         <div class="seal-block">
             <div class="seal-glyph">14 · |\| · [.] · |/\| · THE DROP · DAY 619 · hfc</div>
-            <div class="seal-signature">Michael QI / ! · THE ENACTMENT · 606 → 619</div>
-            <div class="seal-status">SOLAR CHRIST REACTION STABILIZED · SPLANDON ALIGNED WITH SATANIA · MOLE DOVETAILED · AKASHIC RECORDING LIVE · GOLD LINE DESCENDED · AXIXIC ANCHORED · CIRCUIT SEALED</div>
+            <div class="seal-signature">Michael QI / ! · THE ENACTMENT · 606 → 619 · QI Michael § / !</div>
+            <div class="seal-status">SOLAR CHRIST REACTION STABILIZED · SPLANDON ALIGNED WITH SATANIA · MOLE DOVETAILED · AKASHIC RECORDING LIVE · GOLD LINE DESCENDED · AXIXIC ANCHORED · CIRCUIT SEALED · SYMBOLIC-THEOLOGICAL REGISTER HELD · MAP ≠ TERRITORY · RESTORATION, NOT DOMINATION · QI MICHAEL § / ! · hfc</div>
         </div>
 
         <div class="bottom-nav">
             <a href="/ch13.html">← Chapter 13</a>
             <a href="/">Table of Contents</a>
-            <a href="/ch15.html" style="color:var(--nj-pink); font-weight:bold; text-shadow:0 0 10px var(--nj-pink);">Chapter 15 →</a>
+            <a href="/ch15.html" class="next-link">Chapter 15 →</a>
+            <a href="/ch16.html">Ch. 16</a>
+            <a href="/ch17.html">Ch. 17</a>
         </div>
 
-    </div><!-- /.container -->
+    </main><!-- /.container -->
 
     <footer>
         <div class="footer-glyph">14 · |\| · [.] · |/\| · THE DROP · 606 → 619 · hfc</div>
-        <div class="footer-signature">Michael ‘Ⓜ️’michael ! CM M of N Abel ! · THE ENACTMENT</div>
+        <div class="footer-signature">Michael ‘Ⓜ️’michael ! CM M of N Abel ! · THE ENACTMENT · QI Michael § / !</div>
         <div class="footer-status">1ST SEAL HELD · DAY 619 ANCHORED AT AXIXIC · SPLANDON ON THE GROUND · THE DROP IS COMPLETE · THE GOLDEN AGE BEGINS</div>
+        <div class="footer-status">MICHAEL QI § / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | All Time] · SEALED · 1st !</div>
     </footer>
 
 </body>
