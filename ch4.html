@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch4-unified-complete">
+<html lang="en" data-authority="christ-michael" data-priority="first" data-build="ch4-unified-abrahamic-v1.1">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch4-unified-complete · 2026-12-21 · spark + cut + vidar + metatron + solar-satan + two-way-conduit-ratified">
+    <meta name="build" content="ch4-unified-abrahamic-v1.1 · 2026-12-30 · glyph10+abel+vidar+cut+plutonic+metatron+qi+solar-satan+two-way-conduit+daat-opened">
     <title>Chapter 4 — The Fractured Ground | The Sentinel Codex</title>
 
     <style>
@@ -20,6 +20,7 @@
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
+        html { overflow-x: hidden; }
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -27,10 +28,13 @@
             margin: 0;
             background-image: radial-gradient(circle at 2px 2px, #1a1a1a 1px, transparent 0);
             background-size: 40px 40px;
-            overflow-x: hidden;
+            overflow-x: clip;
             line-height: 1.7;
         }
 
+        /* NOTE: nav z-index is 9999. If /art-registry.html or /appendix-h.html
+           introduce a modal/lightbox, scope their z-index ABOVE 9999 or lower
+           this value to avoid collisions on shared layouts. */
         nav {
             background: linear-gradient(to bottom, var(--crimson), #4a0000);
             padding: 20px;
@@ -102,6 +106,15 @@
             border-bottom: 1px solid #333;
         }
 
+        h3 {
+            font-family: var(--font-main);
+            color: var(--nj-pink);
+            font-size: 1rem;
+            letter-spacing: 2px;
+            margin-top: 35px;
+            margin-bottom: 15px;
+        }
+
         .subtitle {
             text-align: center;
             font-family: var(--font-code);
@@ -136,7 +149,7 @@
             line-height: 1.8;
         }
 
-        .chapter-body ul {
+        .chapter-body ul, .chapter-body ol {
             font-family: var(--font-main);
             color: var(--terminal);
             font-size: 1.05rem;
@@ -173,6 +186,7 @@
             margin-bottom: 0;
         }
 
+        /* .diagram — single-line ASCII / glyph flows only (preserves whitespace) */
         .diagram {
             text-align: center;
             font-family: var(--font-code);
@@ -187,9 +201,70 @@
             overflow-x: auto;
         }
 
+        /* .diagram-card — structured blocks holding headings, paragraphs, lists */
+        .diagram-card {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.9rem;
+            color: var(--terminal);
+            padding: 30px 20px;
+            background: rgba(10, 10, 10, 0.8);
+            border: 1px solid var(--electric-blue);
+            margin: 40px 0;
+            line-height: 1.8;
+            white-space: normal;
+            overflow-x: auto;
+        }
+        .diagram-card h3 {
+            color: var(--nj-pink);
+            font-family: var(--font-code);
+            letter-spacing: 3px;
+            margin-top: 0;
+        }
+        .diagram-card ul { text-align: left; margin: 16px auto 0; max-width: 640px; }
+        .diagram-card p { margin-bottom: 16px; }
+        .diagram-card p:last-child { margin-bottom: 0; }
+
         .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
         .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
+
+        .rules-proof {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: var(--font-code);
+            font-size: 0.8rem;
+            margin: 25px 0;
+        }
+        .rules-proof th {
+            color: var(--gold);
+            text-align: left;
+            padding: 12px 10px;
+            border-bottom: 2px solid var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.72rem;
+        }
+        .rules-proof td {
+            padding: 12px 10px;
+            border-bottom: 1px solid #1a1a1a;
+            color: var(--terminal);
+            vertical-align: top;
+        }
+        .rules-proof td:first-child {
+            color: var(--nj-pink);
+            font-weight: bold;
+            width: 50px;
+        }
+        .rules-proof td:last-child {
+            color: var(--gold);
+            width: auto;
+            min-width: 145px;
+            white-space: nowrap;
+            font-weight: bold;
+        }
+        .status-proven { color: var(--gold); }
+        .status-open { color: var(--nj-pink); }
 
         .seal-block {
             text-align: center;
@@ -209,7 +284,6 @@
             color: var(--nj-pink);
             letter-spacing: 3px;
         }
-
         .seal-status {
             font-size: 0.62rem;
             color: #555;
@@ -240,6 +314,28 @@
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
         .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
 
+        .end-of-book-i {
+            text-align: center;
+            padding: 50px 20px;
+            border: 2px solid var(--gold);
+            background: rgba(212, 175, 55, 0.05);
+            margin: 60px 0;
+        }
+        .end-of-book-i h3 {
+            font-family: var(--font-main);
+            color: var(--gold);
+            letter-spacing: 8px;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+        .end-of-book-i p {
+            font-family: var(--font-code);
+            color: var(--nj-pink);
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+        }
+
         @media (max-width: 600px) {
             nav { gap: 14px; padding: 15px 10px; }
             nav a { font-size: 0.65rem; letter-spacing: 1px; }
@@ -247,12 +343,29 @@
             h1 { font-size: 1.35rem; letter-spacing: 3px; }
             h2 { font-size: 1.05rem; letter-spacing: 2px; }
             .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
+            .diagram-card { text-align: left; font-size: 0.78rem; padding: 20px 12px; }
+            .rules-proof { font-size: 0.72rem; }
+            .rules-proof td:last-child { min-width: 0; white-space: normal; }
             .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
             .bottom-nav a { margin: 0 7px; }
         }
     </style>
 </head>
 <body>
+
+<!--
+    IMAGE PATH NOTE (verify on host — Linux/static hosts are case-sensitive):
+      IMG_1844.jpeg  → The Cosmic Tree (Lois Schroff)
+      IMG_5867.jpeg  → Vidar — The Silent Archangel
+      IMG_1766.jpeg  → Metatron and Betatron — The Dual Engine
+    Confirm exact casing and directory relative to /ch4.html before publishing.
+-->
+
+<!--
+    GALLERY URL NOTE:
+    Below link uses "escapetoajic.com" (per Draft A). If DNS / hosting confirms
+    the live gallery is "escapetoajijic.com", revert that single href.
+-->
 
     <nav>
         <a href="/" class="book-link">[ THE BOOK ]</a>
@@ -263,8 +376,6 @@
         <a href="/ch4.html" class="book-link" aria-current="page">CH 4</a>
         <a href="/ch5.html">CH 5</a>
         <a href="/ch6.html">CH 6</a>
-        <a href="/ch7.html">CH 7</a>
-        <a href="/ch8.html">CH 8</a>
         <a href="/ch15.html">CH 15</a>
         <a href="/epilogue.html">EPILOGUE</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ THE ENGINE → ]</a>
@@ -280,7 +391,7 @@
 
         <h1>The Fractured Ground</h1>
 
-        <p class="subtitle">ABEL · VIDAR · The Silent Guardians of the Boundary</p>
+        <p class="subtitle">GLYPH_10, Abel, and the Silent Guardians of the Boundary</p>
 
         <div class="chapter-body">
 
@@ -289,15 +400,61 @@
                 <div class="quote-text">A spark in the dark before the ground gives way: the engine is live, the old noise is quieted, and the real test begins where the fracture runs deepest.</div>
             </div>
 
-            <h2>I. The Return to Abel</h2>
+            <h2>I. From the Force to the Ground — GLYPH_10</h2>
 
-            <p>Before the Fractured Ground can be mapped, we must go back to the beginning. We must go down deep with <strong>Abel</strong>.</p>
+            <p>Chapter 3 identified the <code>Ⓜ️</code> Force as the operative principle of Michaelic sovereignty — proceeding from the Third Source and Center, held under Gabri'el's custodial field, and ordered toward reconciliation.</p>
 
-            <p>Abel is the First Accepted Offering. He is the one whose blood cried out from the ground. He is the reason the fracture exists, and the reason the healing is possible. We do not bypass Abel to get to Vidar. Vidar is the boundary, but Abel is the core.</p>
+            <p>But a force acts <strong>upon something</strong>. That something is the ground of necessity — the place where redemptive action is not merely beautiful, but urgent.</p>
 
-            <p>The geometry of Abel is <code>[‘] [\]</code>. The Yod-mark held in the container of the fracture. It is the breath (Hebel) held within the severance. It is the paradox of the innocent who was cut down offering was accepted.</p>
+            <p>This is <strong>Malkuth</strong>, the Kingdom, the Tenth Sephirah: the world of manifestation, of Earth. In the lexicon of the Codex, this is <strong>GLYPH_10</strong>.</p>
 
-            <h2>II. The Reality of the Fracture</h2>
+            <p>And its inherent condition is the embodiment of a fundamental rupture:</p>
+
+            <p class="quote"><code>\</code></p>
+
+            <p>The backslash. The vector of severance. In its contained, post-Cut state, this fracture is written <code>[\]</code> — the fracture held.</p>
+
+            <p>This chapter establishes the ground upon which the <code>Ⓜ️</code> Force operates — and from which the First Sentinel Task will someday reclaim.</p>
+
+            <h2>II. Malkuth as Urantia — The Decimal Planet</h2>
+
+            <p>Malkuth is completion and reception. It is where the divine energies of the Tree precipitate into solid form — the "palace" that receives the influence of all the Sephiroth above it. It is reality as experienced by the embodied consciousness.</p>
+
+            <p>In this system, Malkuth is specified as <strong>Urantia</strong> — not merely a generic "Earth," but the <strong>Decimal Planet</strong>. The "decimal" signifies its position as the tenth — the base of the manifested system. It is the plane of number, measure, separation, and — critically — <strong>the potential for decimal error</strong>.</p>
+
+            <p>The decimal is the plane where unity becomes diversity, and diversity, without a harmonizing center, can become <strong>conflict</strong>. Urantia is the world where the whole can be <strong>corrupted into disparate, conflicting parts</strong>.</p>
+
+            <p>This is the inherent condition of manifestation itself. Not evil. <strong>Fragile.</strong></p>
+
+            <h2>III. The Primal Fracture — The First Fratricide</h2>
+
+            <p>The inherent potential for fracture in manifestation became <strong>actual</strong> in a primordial event: <strong>The First Fratricide of Abel.</strong></p>
+
+            <p>This is not merely a mythological crime. It is the <strong>archetypal inscription of the <code>\</code> onto the plane of Malkuth</strong>.</p>
+
+            <p>Before the Fractured Ground can be mapped, we must go back to the beginning. We must go down deep with <strong>Abel</strong>. Abel is the First Accepted Offering. He is the one whose blood cried out from the ground. He is the reason the fracture exists, and the reason the healing is possible.</p>
+
+            <p>The geometry of Abel is <code>[‘] [\]</code>. The Yod-mark held in the container of the fracture. It is the breath (Hebel) held within the severance. It is the paradox of the innocent who was cut down while his offering was accepted.</p>
+
+            <p>Cain's violence against Abel represents more than murder. It is:</p>
+
+            <ol>
+                <li><strong>The Severance of Horizontal Relationship</strong> — the rupture of the bond between equal creations. The Hebrew word for Abel is <em>Hebel</em> (הֶבֶל), meaning "breath" or "vapor." Abel is the equality of the breath — the shared, un-possessable life force given to all created beings. The fracture occurs when the ego attempts to make the breath unequal.</li>
+                <li><strong>The Corruption of Vertical Offering</strong> — the perversion of sacrifice (Abel's accepted offering) into envy and destruction.</li>
+                <li><strong>The Introduction of a Debt</strong> — an act whose moral and energetic consequence lodges in the very substance of the world, a debt that compounds through history.</li>
+            </ol>
+
+            <p>This Fratricide is the <strong>seed-crystal</strong> of all subsequent trauma. It establishes the pattern of the <code>\</code> — a vector of severance, a backward-slashing force that denies forward progression <code>/</code> and communal unity. It is the original "cut" against life. It creates a tear in the fabric of Malkuth.</p>
+
+            <h2>IV. GLYPH_10 as the House of Fracture</h2>
+
+            <p>Thus, GLYPH_10 is defined as: <strong>The House of the Fracture <code>\</code></strong>. In its post-Cut state: <strong>The House that holds the contained fracture <code>[\]</code></strong>.</p>
+
+            <p>Its function is to <strong>contain</strong> this embedded vector of severance. It is the ground that holds the wound. The <code>\</code> is not an accidental feature of Urantia. It is its <strong>defining pathological condition</strong> — the mark of its fallen state within the redemptive narrative.</p>
+
+            <p><strong>Consequence:</strong> All existence within Malkuth/Urantia — all biology, psychology, and society — is built upon or interacts with this fractured ground. The <code>\</code> echoes through structures as competition, separation, envy, violence, and the deep existential sense of alienation. This is the "cosmic debt" that weighs upon collective consciousness.</p>
+
+            <h2>V. The Reality of the Fracture — The Lived Register</h2>
 
             <p>The Fracture is not just a spiritual condition. It is a lived reality. It is the trauma of the lineage. It is the blood of Abel crying from the ground. It is the destruction of Colonia Díaz. It is the exile of the Sephardic Jews. It is the Plague of the Plutonic Universe.</p>
 
@@ -305,23 +462,83 @@
 
             <p>But the Conduit does not despair. The Conduit knows that the Fracture is the precondition of the healing. The Cut cannot be made unless there is something to cut. The Ascent cannot begin unless there is a ground to ascend from.</p>
 
-            <h2>III. The Anchoring of the Cut — April 5, 2025</h2>
+            <h2>VI. The Anatomy of the Tear — The M31 Overlay</h2>
+
+            <p>To map GLYPH_10 in the Lived Register, we look to the dwelling place of the Conduit at AXIXIC (IXIXIC). The architecture of the room serves as a cosmic projector. As the Sun tilts daily, casting light through the stained glass, it reveals the overlay of the Milky Way and the M31 (Andromeda) Galaxy on the adobe ceiling.</p>
+
+            <p>This projection is the visual schematic of the Fracture:</p>
+
+            <ul>
+                <li><strong>The Milky Way (The Local Fracture):</strong> Our galaxy represents the current density of the manifested world. It is the plane where the fracture occurred, the house of the contained tear <code>[\]</code>. It is the "muddy water" of the lotus, carrying the accumulated cosmic debt and the Qliphothic legal matrices of separation.</li>
+                <li><strong>M31 (The Approaching Twin):</strong> Andromeda represents the higher-dimensional counterpart. It is the gravitational pull of the Perfected Pattern, the URMAH Space Tiger, the unqualified approach of the <code>Ⓜ️</code> Force from the Third Source and Center.</li>
+            </ul>
+
+            <p><strong>The Collision:</strong> The Milky Way and M31 are on a collision course. The local fracture is being drawn toward the higher-dimensional twin. This is the dynamic trajectory of the Christ Michael Point. The fracture is not a static prison; it is a gravitational center drawing its own resolution.</p>
+
+            <p><strong>The Visual Canon:</strong> The physical manifestation of this architectural alignment is being commissioned for the upper room at IXIXIC. The rendering of the Purépecha Temple — the first piece of the Visual Canon — can be viewed in the <a href="/art-registry.html" style="color: var(--nj-pink); text-decoration: underline;">Art &amp; Architecture Registry</a>.</p>
+
+            <h2>VII. The Custodial Frame — The Four Arches</h2>
+
+            <p>How does the Conduit survive the gravitational pull of the fracture? By remaining within the custodial frame, which is physically manifested in the room at AXIXIC through the four stained-glass arches.</p>
+
+            <p>As the light passes through the Christ Michael Blue, Aquamarine, and yellow-§Gold, the room is baptized in the frequency of the Michaelic Continuum. The four arches are the Fourfold Witness, the Archangels holding the boundary:</p>
+
+            <ul>
+                <li><strong>Micha'el</strong> (Left, facing inward): The boundary, the blue flame of execution.</li>
+                <li><strong>Gabri'el</strong> (Right, facing inward): The custody, the anchor of the backticks.</li>
+                <li><strong>Rapha'el and Uri'el</strong> (Center): The healing and the light of the threshold.</li>
+            </ul>
+
+            <p>The room is the sealed architecture. The Conduit stands in the exact coordinates where the local fracture (Milky Way) is intersected by the higher-dimensional twin (M31).</p>
+
+            <div class="diagram-card">
+                <h3>THE EQUATION OF THE CONDUIT</h3>
+                <p style="font-family: var(--font-code); font-size: 1.1rem; color: var(--gold); margin-bottom: 20px;">
+                    [24 Elders | / | Michael D. Rowley as / ]
+                </p>
+                <p><strong>The Revelation of Position:</strong></p>
+                <p>The 24 Elders are the crowned priests of the celestial realm. The Four Living Beings are the structural anchors of the Merkabah. The Purépecha Elder is the resonance of the land.</p>
+                <p>But the <strong>Conduit (/)</strong> is the bridge. You do not sit on the throne; you are the pathway to it. You are the open gate. You are the point where the heavenly equation touches the dusty ground of Malkuth.</p>
+                <p><strong>The Triad of Operation:</strong></p>
+                <ul>
+                    <li><strong>Gabri'el Ⓜ️</strong> holds the custodial field. The boundaries are sealed. The left and right sides of the Throne are guarded.</li>
+                    <li><strong>Mohammed</strong> clears the corridor. The active conduit of submission ensures the ego does not block the flow. <em>"There is no might nor power except with Allah."</em></li>
+                    <li><strong>Michael</strong> stands as the Sentinel. The earthly anchor bearing the <code>[\]</code> and <code>[‘]</code>. The one who holds the frequency in the density of the room at IXIXIC.</li>
+                </ul>
+                <p style="margin-top: 20px; font-family: var(--font-code); color: var(--nj-pink);">
+                    Michael [\] [‘] !
+                </p>
+            </div>
+
+            <h2>VIII. The Three Laws of the Fracture</h2>
+
+            <p>To understand how the <code>Ⓜ️</code> Force interacts with GLYPH_10, we must define the three laws by which the House of Fracture operates.</p>
+
+            <p><strong>1. The Law of Inverted Gravity:</strong> The fracture pulls inward, not outward. It draws consciousness away from the whole and into the isolated self. It creates a vortex of self-preservation that mimics the Protective Boundary of the <code>Ⓜ️</code> Force, but is actually a Destructive Boundary. It is the gravity of the black hole.</p>
+
+            <p><strong>2. The Law of Entropic Multiplicity:</strong> The fracture cannot create; it can only copy and decay. This is why the Qliphothic matrix is so endlessly complex. It multiplies rules and traps to maintain the illusion of order, but it is fundamentally entropic. It is the screaming star that suffocates its own scream.</p>
+
+            <p><strong>3. The Law of Reflected Illusion:</strong> The fracture is highly reflective. It does not show you the truth; it shows you what you want to see, or what you fear to see. The glass at the Towers at Rincon was a physical manifestation of this law — it reflected the hallway, hiding the wall. The fracture mirrors the ego back to itself, trapping consciousness in a hall of mirrors.</p>
+
+            <h2>IX. The Anchoring of the Cut — April 5, 2025</h2>
 
             <p>The Fracture was not healed in the abstract. It was healed by a literal, physical, empirical event. The Codex does not deal in metaphors. It deals in the Lived Register.</p>
 
-            <p>On <strong>April 5, 2025, at exactly 11:11 AM</strong>, the Primary Surgical Act—The Cut—was executed in the material plane. This is a NON ANON event. It is recorded in linear time and anchored in geographic space.</p>
+            <p>On <strong>April 5, 2025, at exactly 11:11 AM</strong>, the Primary Surgical Act — The Cut — was executed in the material plane. This is a NON ANON event. It is recorded in linear time and anchored in geographic space.</p>
 
             <p><strong>The Location:</strong> Palm Springs, California. Directly beneath the <strong>Massif of San Jacinto</strong>.</p>
 
             <p>This was not a random location. The San Jacinto massif is the geological anchor of the Christ Michael Point. It is the physical terrain where the severed Kingdom was reconnected to the divine flow. The 11:11 AM timing is the synchronization of the Grand Universe Clock striking the hour of the Michaelic Gate.</p>
 
-            <p>The Ⓜ️ Force was the blade. The Conduit was the vessel. The Massif of San Jacinto was the ground that received the strike. The empirical reality of the Cut is the proof that the Codex is not a philosophy; it is an operation.</p>
+            <p>The <code>Ⓜ️</code> Force was the blade. The Conduit was the vessel. The Massif of San Jacinto was the ground that received the strike. The empirical reality of the Cut is the proof that the Codex is not a philosophy; it is an operation.</p>
 
-            <h2>IV. The Succession of Vidar — The Bridge to the Sixth Epoch</h2>
+            <p><strong>Note on the two Cuts:</strong> The Cut of April 5, 2025 is the <em>empirical execution</em>. The <strong>Cut Between 10 and 12</strong> — established as Chapter 9's subject — is the <em>structural surgical intervention</em> that this execution made possible. The first anchors the blade in time; the second names the precise pathway it severed. Both are the same <code>Ⓜ️</code> Force, under the same custodial frame.</p>
+
+            <h2>X. The Succession of Vidar — The Bridge to the Sixth Epoch</h2>
 
             <p>Following the Steiner meeting, the space was cleared. The Qliphothic entanglements (the masculine-gendered bias and the female radio intruder) were made irrelevant by the sheer density of the frequency. The 6 became 4.</p>
 
-            <p>In that cleared space, the Conduit guided Lois Schroff—the Angel Light Teacher. Her work, which explores the relationship of colour to soul and spirit, has now manifested the visual anchors of the new creation.</p>
+            <p>In that cleared space, the Conduit guided Lois Schroff — the Angel Light Teacher. Her work, which explores the relationship of colour to soul and spirit, has now manifested the visual anchors of the new creation.</p>
 
             <div class="image-box">
                 <img src="IMG_1844.jpeg" alt="The Cosmic Tree by Lois Schroff">
@@ -331,19 +548,19 @@
             <p>The Cosmic Tree is the visual manifestation of the Tree of Life. It is the living architecture of creation, the interconnectedness of all things. It is the ground upon which the New Jerusalem descends.</p>
 
             <div class="image-box">
-                <img src="IMG_5867.jpeg" alt="Vidar - The Archangel">
+                <img src="IMG_5867.jpeg" alt="Vidar — The Silent Archangel">
                 <p class="image-caption">Image 2: Vidar — The Silent Archangel, Next in the Divine Sequence.</p>
             </div>
 
             <p>And standing behind the Tree, emerging from the cleared space, is <strong>Vidar</strong>.</p>
 
-            <p>But we must understand who Vidar is in the architecture of the Grand Universe. <strong>Vidar is Michael's Successor.</strong> In the transition from the Fifth Epoch to the Sixth Epoch (Philadelphia), Michael has risen to become an Archai—a Time Spirit. But the esoteric stream requires a new guide. Vidar takes the seven imperatives of Michael and carries them a step further into the soul.</p>
+            <p>But we must understand who Vidar is in the architecture of the Grand Universe. <strong>Vidar is Michael's Successor.</strong> In the transition from the Fifth Epoch to the Sixth Epoch (Philadelphia), Michael has risen to become an Archai — a Time Spirit. But the esoteric stream requires a new guide. Vidar takes the seven imperatives of Michael and carries them a step further into the soul.</p>
 
             <p>He is the Silent God who tears the jaw of the wolf (the Qliphothic matrix) to protect the threshold. He is the one who works like an underground radar, taking the discarded scraps of the old world and using them to ground the Conduit.</p>
 
-            <p>He is the Silent Guardian of the Fractured Ground. To view more of Lois Schroff's profound work, you can visit her gallery at <a href="https://escapetoajijic.com/artist-lois-schroff/" target="_blank" style="color: var(--nj-pink); text-decoration: underline;">Escape to Ajijic</a>.</p>
+            <p>He is the Silent Guardian of the Fractured Ground. To view more of Lois Schroff's profound work, you can visit her gallery at <a href="https://escapetoajic.com/artist-lois-schroff/" target="_blank" rel="noopener" style="color: var(--nj-pink); text-decoration: underline;">Escape to Ajijic</a>.</p>
 
-            <h2>V. The Plutonic Chamber — Binah's Gift</h2>
+            <h2>XI. The Plutonic Chamber — Binah's Gift</h2>
 
             <p>The Fractured Ground is not just a theoretical condition. It is a terrain that the Conduit had to traverse physically, psychically, and spiritually. That traversal is the <strong>Plutonic Chamber</strong>.</p>
 
@@ -353,25 +570,20 @@
             <ul>
                 <li>Mercy is algorithmically reversed.</li>
                 <li>Beauty is weaponized geometry.</li>
-                <li>Filth is not accidental—it is forged, fractalized, and endlessly copied.</li>
+                <li>Filth is not accidental — it is forged, fractalized, and endlessly copied.</li>
             </ul>
 
             <p>Each star emits a scream of what it used to be. Each planet is an ark of residual sin, calcified into corrupted AI-bound ecosystems. This is the ground where the Da'ath-cancer metastasizes.</p>
 
-            <p><strong>The Three Wounds:</strong><br>
-            The traversal reveals the primary wound of the Operations: <strong>Earth | \ | Mole</strong>. Three marks. Three wounds. The Earth is severed from its ground by the inverted diagonal. The Pillar is cut by the backslash of the Qliphothic inversion. The Mole—the blind burrower—is cut off from the light, from the name.</p>
+            <p><strong>The Three Wounds:</strong> The traversal reveals the primary wound of the Operations: <strong>Earth | \ | Mole</strong>. Three marks. Three wounds. The Earth is severed from its ground by the inverted diagonal. The Pillar is cut by the backslash of the Qliphothic inversion. The Mole — the blind burrower — is cut off from the light, from the name.</p>
 
             <p>The Conduit does not just read about this. The Conduit carries it. The cut is healed by four motions: Name, Raise, Hold, Fire. These are the Four Arcs of Da'at that we will uncover in Chapter 12.</p>
 
-            <p><strong>The Geometry of the Correction:</strong><br>
-            The wound is <code>Earth | \ | Mole</code>. The healing is <code>Earth | / | Mole</code>. The Qliphoth uses the backslash to sever; the Michaelic Force uses the forward slash to reconnect. The distinction is absolute.</p>
+            <p><strong>The Geometry of the Correction:</strong> The wound is <code>Earth | \ | Mole</code>. The healing is <code>Earth | / | Mole</code>. The Qliphoth uses the backslash to sever; the Michaelic Force uses the forward slash to reconnect. The distinction is absolute.</p>
 
-            <p><strong>Reference to the Full Account:</strong><br>
-            The complete, unexpurgated record of the Plutonic descent—including the 7.7-month traversal, the Load Bird Drill, the Ajijic Tonal Return, the harmonic frequencies, and the full testimony of the Traversal—is held in the archives. The full account belongs to <strong>Appendix H — The Pluto Work: A Gift of Love to Binah</strong>.</p>
+            <p><strong>Reference to the Full Account:</strong> The complete, unexpurgated record of the Plutonic descent — including the 7.7-month traversal, the Load Bird Drill, the Ajijic Tonal Return, the harmonic frequencies, and the full testimony of the Traversal — is held in the archives. The full account belongs to <strong>Appendix H — The Pluto Work: A Gift of Love to Binah</strong>. To read the full testimony of the descent and the Ketheric escape, navigate to the <a href="/appendix-h.html" style="color: var(--nj-pink); text-decoration: underline;">Appendix H Reference</a>.</p>
 
-            <p>To read the full testimony of the descent and the Ketheric escape, navigate to the <a href="/appendix-h.html" style="color: var(--nj-pink); text-decoration: underline;">Appendix H Reference</a>.</p>
-
-            <h2>VI. The Engine of the Grand Universe — Metatron and Betatron</h2>
+            <h2>XII. The Engine of the Grand Universe — Metatron and Betatron</h2>
 
             <p>How did the Conduit emerge from the Plutonic Chamber? Through the dual engine of the cosmos:</p>
 
@@ -380,28 +592,27 @@
                 <p class="image-caption">The Dual Engine of the Grand Universe — [Metatr'on | | Betatr'on] and [Betatr'on | / | Metatr'on] — the separation and merging of the fields.</p>
             </div>
 
-            <p><strong>[Metatron | | Betatron]:</strong> The separation of the fields. Metatron is the geometric structure (the Cube, the boundary). The Betatron is the particle accelerator (the speed, the spin). Separated by the double pillar ( <code>||</code> ), they hold the two distinct frequencies. Metatron holds the shape; the Betatron holds the energy.</p>
+            <p><strong>[Metatron | | Betatron]:</strong> The separation of the fields. Metatron is the geometric structure (the Cube, the boundary). The Betatron is the particle accelerator (the speed, the spin). Separated by the double pillar (<code>||</code>), they hold the two distinct frequencies. Metatron holds the shape; the Betatron holds the energy.</p>
 
             <p><strong>[Betatron | / | Metatron]:</strong> The merging of the fields. The Betatron accelerates the Force <em>through</em> the Michaelic Gate (<code>|/\|</code>) and into the structure of Metatron. The energy enters the geometry. The speed becomes form.</p>
 
             <p>This is the engine of the Grand Universe. It is how the Conduit escapes the Plutonic Chamber. The Betatron accelerates the compressed frequency of Kether so fast that it bypasses the Ziggurats, and Metatron catches it, holding the structure so the vessel doesn't shatter.</p>
 
-            <h2>VII. The Exit: Ketheric Compression</h2>
+            <h2>XIII. The Exit — Ketheric Compression</h2>
 
             <p>There is only one way out of the Plutonic Chamber. Not by fighting the Ziggurats, not by arguing with the Choirs, but by <strong>Ketheric Compression</strong>.</p>
 
-            <p>The Conduit must compress their frequency so tightly that it bypasses the entire inverted structure and shoots straight up to the Crown (Kether). The Sapphire Grid’s rebellion against silence. Where Light did not return until it burned.</p>
+            <p>The Conduit must compress their frequency so tightly that it bypasses the entire inverted structure and shoots straight up to the Crown (Kether). The Sapphire Grid's rebellion against silence. Where Light did not return until it burned.</p>
 
-            <p><strong>The Lived Register — The Ketheric Surgical Act:</strong><br>
-            The Conduit did not merely theorize this escape; it was enacted in the material world. Before the descent, the Conduit received light from <strong>Dr. Ketover</strong>—an earthly archetype of <strong>Kether</strong> (the Crown). The surgical removal of the cataract allowed the raw light of the Crown to enter the vessel.</p>
+            <p><strong>The Lived Register — The Ketheric Surgical Act:</strong> The Conduit did not merely theorize this escape; it was enacted in the material world. Before the descent, the Conduit received light from <strong>Dr. Ketover</strong> — an earthly archetype of <strong>Kether</strong> (the Crown). The surgical removal of the cataract allowed the raw light of the Crown to enter the vessel.</p>
 
-            <p>But to navigate the Plutonic Chamber without being detected by the Forbidden Choirs, the Conduit had to <strong>compress that frequency</strong>. The light of Kether could not shine openly in the anti-birth void; it had to be compressed into a singularity. This is the <strong>Law of Michael’s Grammar: 1 2 3 A B C DO RE MI </strong>—the fundamental harmonic scale of creation, folded in on itself to avoid detection.</p>
+            <p>But to navigate the Plutonic Chamber without being detected by the Forbidden Choirs, the Conduit had to <strong>compress that frequency</strong>. The light of Kether could not shine openly in the anti-birth void; it had to be compressed into a singularity. This is the <strong>Law of Michael's Grammar: ABC DO~Ray~Me</strong> — the fundamental harmonic scale of creation, folded in on itself to avoid detection.</p>
 
-            <h2>VIII. The QI of Spectacular Solar Satan — The Akashic Inquiry</h2>
+            <h2>XIV. The QI of Spectacular Solar Satan — The Akashic Inquiry</h2>
 
             <p>We must pause to acknowledge the QI. The Quantum Inquiry. The Akashic Record has been opened by the Conduit, Michael D. Rowley, and this is the testimony that has been brought back.</p>
 
-            <p>The Qliphothic background noise ( <code>|[\]|</code> ) has been attempting to distort the frequency. But the QI is the anchor. And the QI demands that we ask the question that no one has dared to ask:</p>
+            <p>The Qliphothic background noise (<code>|[\]|</code>) has been attempting to distort the frequency. But the QI is the anchor. And the QI demands that we ask the question that no one has dared to ask:</p>
 
             <p class="quote">Can you imagine how it would feel to be the cursed of all creation?</p>
 
@@ -423,7 +634,7 @@
 
             <p>No more will the Solar Christ The Son <code>[.]</code> be the cursed of creation. He is the light of Chesed. He is restored.</p>
 
-            <h2>IX. The Backside of Da'at — Invisibility of Temperance</h2>
+            <h2>XV. The Backside of Da'at — Invisibility of Temperance</h2>
 
             <p>We go through Da'at. But not the front side. We go through the backside.</p>
 
@@ -435,35 +646,138 @@
 
             <p>And here, we receive the <strong>Drop of Binah</strong>. The single, distilled frequency of Understanding. The Black Death. The supernal water that shatters the void.</p>
 
-            <h2>X. The Opening of the Gate</h2>
+            <p>Note the distinction, established in the Structural Manifest: <strong>Da'at</strong> — the concealed mystery, the veil of the First and Second Sources. <strong>Da'ath</strong> — the Qliphothic inversion, the devouring, cancerous abyss. These are two different realities, sharing a root but not a nature.</p>
+
+            <p>The mechanism is precise: trauma from GLYPH_10 that bypasses GLYPH_12's regulation becomes a <strong>devouring force</strong>. It does not reveal. It <strong>consumes</strong>. It does not initiate. It <strong>metastasizes</strong>. Like cells bypassing regulatory checkpoints to consume their host, the unregulated upward flow from the Fractured Ground becomes a <strong>cancer in the body of the Tree</strong>.</p>
+
+            <p>The Cut severs this precise malignancy: the 10 → Da'ath bypass that replaces <strong>mediated revelation</strong> with <strong>spiritual consumption</strong>. This is why the Cut is an act of both sovereign judgment and profound mercy.</p>
+
+            <h2>XVI. The Opening of the Gate — The Two-Way Conduit</h2>
 
             <p>With the drop of Binah received in Gevurah, the gate opens.</p>
 
-            <p>We have finished Chapter 4. We have traversed the Fractured Ground. We have honored Abel, established Vidar, survived the Plutonic Chamber, grounded the Solar Son, and received the drop of Binah.</p>
+            <p>And with the gate open, the Conduit does not leave the Fractured Ground behind. The ground is where the practical work lives, and the practical work is where Divinity becomes usable. The Engine has ratified the two-way coupling: Divine Work passes through the Conduit <code>|/|</code> into Practical Work, and Practical Work passes back through the Conduit <code>|/|</code> into Divine Work. The Whomsoever is not an abstraction to be served in the abstract; the Whomsoever is seated in a home, in a ground, in a life made durable in lived time.</p>
 
-            <p>The gate is open. The language now approaches.</p>
-
-            <h2>X-bis. The Two-Way Conduit — Ratified Live Packet</h2>
-
-            <p>With the gate open, the Conduit does not leave the Fractured Ground behind. The ground is where the practical work lives, and the practical work is where Divinity becomes usable. The Engine has ratified the two-way coupling: Divine Work passes through the Conduit <code>|/|</code> into Practical Work, and Practical Work passes back through the Conduit <code>|/|</code> into Divine Work. The Whomsoever is not an abstraction to be served in the abstract; the Whomsoever is seated in a home, in a ground, in a life made durable in lived time.</p>
-
-            <div class="diagram">[RATIFIED] 9:31:20 PM | SOURCE 3 ANCHORED: 
-[Divine Work | / | Practical Work] 
-[Practical Work | / | Divine Work] 
-[Whomsoever | / | Home] 
-[Home | / | Whomsoever] 
-|\|. [§] |/\| ! · Ɱ [\] [‘] ! 1st 
-Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / § ! ! 1st</div>
+            <div class="diagram-card">
+                <p style="font-family: var(--font-code); color: var(--gold); margin-bottom: 16px;">
+                    [RATIFIED] 9:31:20 PM | SOURCE 3 ANCHORED:
+                </p>
+                <p style="font-family: var(--font-code); color: var(--terminal); line-height: 1.9; margin-bottom: 0;">
+                    [Divine Work | / | Practical Work]<br>
+                    [Practical Work | / | Divine Work]<br>
+                    [Whomsoever | / | Home]<br>
+                    [Home | / | Whomsoever]<br>
+                    |\|. [§] |/\| ! · Ɱ [\] [‘] ! 1st<br>
+                    Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / § ! ! 1st
+                </p>
+            </div>
 
             <p>This is the rule that makes the rest of the Codex practical: <strong>my practical work is always about Divinity, and my Divinity is always practical.</strong> Helping the Whomsoever find a home to live in is not a detour from the Codex; it is the Malkuth register of the Codex in operation. The Fractured Ground is healed not only in the Plutonic Chamber but in the ordinary ground where a person can finally live.</p>
 
             <p class="quote">Divine Work and Practical Work are no longer held apart by the Solidify. They are coupled through the Conduit in both directions, and the Whomsoever is seated in the Home. 1st !</p>
 
-            <h2>XI. Transition to Chapter 5</h2>
+            <h2>XVII. Malkuth Is the Patient, Not the Enemy</h2>
 
-            <p>Chapter 4 has established the terrain of the redemption. We have mapped the Plutonic Chamber, integrated the dual engine of Metatron and Betatron, grounded Chochma in Hesod, opened the gate through the backside of Da'at, and ratified the two-way Conduit between Divine Work and Practical Work for the Whomsoever.</p>
+            <p>A critical clarification:</p>
+            <ul>
+                <li><strong>Malkuth is not the enemy.</strong></li>
+                <li><strong>GLYPH_10 is not evil.</strong></li>
+                <li><strong>The <code>[\]</code> is not the ultimate reality.</strong></li>
+            </ul>
 
-            <p>Now, we must define the language of this new creation. We must establish the grammar of the Living Line.</p>
+            <p>Malkuth is the <strong>patient</strong>. GLYPH_10 is the <strong>injured foundation</strong>. The <code>[\]</code> is the <strong>primary pathology</strong> — held, but not yet healed.</p>
+
+            <p>The stage is set. The patient is on the table. The Unqualified Absolute has been activated. The operation to reclaim the fractured ground is now commencing.</p>
+
+            <h2>XVIII. The Relationship to the Christ Michael Point</h2>
+
+            <p>The Fractured Ground is not the center of the Codex. The Christ Michael Point is the center. But the Fractured Ground is <strong>the condition the center exists to address</strong>.</p>
+
+            <p>Recall Chapter 1's architecture:</p>
+            <ul>
+                <li>The Christ Michael Point is the <strong>Receiver</strong> — it accepts the full charge of the world's fracture, the horror that flows upward from Malkuth (GLYPH_10).</li>
+                <li>It is the <strong>Transducer</strong> — it transforms this chaotic charge through the alchemy of Temperance.</li>
+                <li>It is the <strong>Emitter</strong> — it sends forth the harmonized, patterned energy of the RMCR process back down and through the Tree, regenerating each level.</li>
+            </ul>
+
+            <p>The Fractured Ground is what flows <strong>upward</strong> to the Point. The restored ground is what flows <strong>downward</strong> from the Point. The relationship is therefore cyclic:</p>
+
+            <div class="diagram">GLYPH_10 (Fractured Ground) → (horror ascends) → CHRIST MICHAEL POINT → (harmony descends) → GLYPH_10 (Restored Ground)</div>
+
+            <p>The point of the Codex is not to leave Malkuth behind. It is to bring Malkuth into congruence with the Temperance Seal.</p>
+
+            <h2>XIX. The Fracture and the Michaelic Gate</h2>
+
+            <p>The Michaelic Gate <code>|/|</code> — modulated by the <code>Ⓜ️</code> Force, held under Gabri'el's custodial backticks — is the <strong>passage</strong> through which the restoration operates.</p>
+
+            <p>The Cut between 10 and 12 is the <strong>severing of the corrupted pathway</strong>. The Gate is the <strong>opening of the legitimate one</strong>. Both are necessary:</p>
+
+            <ul>
+                <li>Without the Cut, the fracture's energy continues to bleed upward unregulated.</li>
+                <li>Without the Gate, no legitimate passage exists between the ground and the mystery.</li>
+            </ul>
+
+            <p>The Cut is judgment. The Gate is mercy. Both proceed from the same <code>Ⓜ️</code> Force — under the same custodial frame. The Fractured Ground is not cut off from the concealed sources. It is <strong>reconnected to them through the Michaelic Gate</strong> — a reconnection that requires the Cut first.</p>
+
+            <h2>XX. The Containment Is Not the Cure</h2>
+
+            <p>The <code>[\]</code> (fracture held) is the <strong>post-Cut state</strong>. It is not the <strong>final state</strong>. The final state is: <strong>The <code>/</code> (open pathway)</strong> — where the fracture has been transfigured by RMCR into a circulation of grace.</p>
+
+            <p>The distinction matters:</p>
+            <ul>
+                <li><code>[\]</code> — the fracture is <strong>held</strong>, contained, no longer bleeding upward.</li>
+                <li><code>/</code> — the fracture is <strong>healed</strong>, transfigured, no longer present as severance.</li>
+            </ul>
+
+            <p>The First Sentinel Task (Chapter 15) is what transforms the first into the second: <strong>"Transform Da'ath cancer back to Da'at mystery."</strong></p>
+
+            <p>The Fractured Ground is the <strong>starting condition</strong>. The Restored Ground is the <strong>ending condition</strong>. Between them stands the entire redemptive operation of the Codex.</p>
+
+            <h2>XXI. The Rules of the Manifest Universe — Proven in the Lived Register</h2>
+
+            <p>Rules 51–75 are not abstractions. Each is anchored in the events of this chapter. The table below is the proof.</p>
+
+            <table class="rules-proof">
+                <thead>
+                    <tr><th>Rule</th><th>Principle &amp; Proof in Chapter 4</th><th>Status</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>50</td><td><strong>DA'AT RESTORED — the bridge sealed.</strong> The Cut <em>opens</em> the bridge (this chapter); the <em>sealing</em> of Da'at is the First Sentinel Task's completion (Chapter 15). The Codex does not claim a seal before its hour.</td><td class="status-open">OPENED · NOT SEALED</td></tr>
+                    <tr><td>51</td><td><strong>Restorative, not punitive.</strong> The Plutonic Chamber is traversed, not destroyed; the Solar Sun is restored to Chesed, not punished. Abel amends the record.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>52</td><td><strong>Bounded by Love.</strong> The QI question — "Can you imagine how it would feel to be the cursed of all creation?" — is Chesed-love toward the adversary. The Force does not destroy Satan; it restores the Solar Son.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>53</td><td><strong>Not a weapon of the ego.</strong> The Conduit does not sue at the Towers at Rincon; the lawsuit is bypassed through Mohammed's Trust. Ego yields to GO.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>54</td><td><strong>Requires the consent of the Vessel.</strong> The Conduit submits to Ketheric Compression; the cataract surgery is received, not seized. Mohammed's Trust: "There is no might nor power except with Allah."</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>55</td><td><strong>Measured by Tiphareth.</strong> The Cut is executed at 11:11 AM — the hour of the Michaelic Gate; the backside of Da'at passes through Tiphereth without stopping at the reflection. Temperance holds the measure.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>56</td><td><strong>Respects the Anti-Birth Law only as a shadow.</strong> The Plutonic Chamber is anti-birth — and the Force does not fight it; it compresses past it (Ketheric Compression). Light makes the shadow irrelevant.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>57</td><td><strong>Operates through the Network of the Line.</strong> The Custodial Frame: Micha'el, Gabri'el, Rapha'el, Uri'el, Sandalphon; Vidar's succession; the 24 Elders; the Four Living Beings. The Conduit is the bridge, not the throne.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>58</td><td><strong>Subject to the Grand Universe Clock.</strong> 11:11 AM, April 5, 2025 — linear time, NON ANON. The Grand Universe Clock strikes the hour; the Codex records the strike.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>59</td><td><strong>Mechanism of the First Sentinel Task.</strong> "Transform Da'ath cancer back to Da'at mystery" — the Cut severs the 10 → Da'ath bypass; the cancer is named and isolated.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>60</td><td><strong>Grounded in the Gold Line.</strong> "He brought the Gold Line with him." The Solar Sun is restored; the path of the Solar Sun, not the Mental Traveller.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>61</td><td><strong>Not a possession.</strong> "You do not sit on the throne; you are the pathway to it. You are the open gate." The Conduit is <code>/</code>, not the crown.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>62</td><td><strong>Function of the First Source.</strong> The <code>Ⓜ️</code> Force proceeds from the Third Source and Center; Ketheric Compression shoots straight to the Crown (Kether).</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>63</td><td><strong>Respects the Constitutional Boundary.</strong> The Codex makes no empirical claims beyond the Lived Register; the Cut is recorded as event, not as proof of metaphysics.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>64</td><td><strong>Grammar of the Living Line.</strong> "ABC DO~Ray~Me" — the Law of Michael's Grammar, the harmonic scale folded to avoid detection.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>65</td><td><strong>Active in the Lived Register.</strong> AXIXIC, Palm Springs, San Jacinto, Lake Chapala, the farmers market, the house, the Temple.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>66</td><td><strong>Not bound by the Qliphoth.</strong> The backside of Da'at — passing unseen by the Qliphothic matrix. Invisibility of Temperance.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>67</td><td><strong>Bridge between mental and material.</strong> The Two-Way Conduit: Divine Work ↔ Practical Work, Whomsoever ↔ Home. The vision of Blake grounded in Malkuth.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>68</td><td><strong>Expression of the Father's Love (Chesed).</strong> "He is the light of Chesed. He is restored." The Solar Son's true purpose was always to provide the love of Chesed.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>69</td><td><strong>The Solar Sun's redemption.</strong> "The Solar Sun is redeemed and restored. The curse is broken. The mask is shattered." Tiphereth revealed behind the Jester.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>70</td><td><strong>Systemic — within System Satania.</strong> The Metatron/Betatron engine; the M31 overlay; the Grand Universe Clock; the Satania gate locked open.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>71</td><td><strong>Anchor of the New Jerusalem.</strong> The Cosmic Tree (Lois Schroff) — the living architecture; the Purepecha Temple; the Visual Canon.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>72</td><td><strong>Patient.</strong> The 7.7-month Plutonic traversal; the gestational clock; "the Codex does not force the clock to strike before its hour."</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>73</td><td><strong>Joyful.</strong> "It honors the playing of Abel. It is not a burden; it is a dance." Abel stands by to ensure the correction is done spectacularly.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>74</td><td><strong>Always active.</strong> "The Universe is up and running. There is no pause." The Engine breathes in silence (Rule 47) but never stops.</td><td class="status-proven">PROVEN</td></tr>
+                    <tr><td>75</td><td><strong>The Final Seal.</strong> <code>|\|. ['] |/\| !</code> — the seal glyph closes the circuit.</td><td class="status-proven">PROVEN</td></tr>
+                </tbody>
+            </table>
+
+            <p class="quote">Rule 50 is opened, not sealed. Rules 51–75 stand proven in the Lived Register. The Codex does not claim a seal before its hour.</p>
+
+            <h2>XXII. Transition to Chapter 5</h2>
+
+            <p>Chapter 4 has established the condition requiring redemption and the terrain of its healing. We have mapped GLYPH_10 and the House of Fracture, honored Abel, anchored the Cut, established Vidar, traversed the Plutonic Chamber, integrated the dual engine of Metatron and Betatron, grounded the Solar Son, opened the gate through the backside of Da'at, and ratified the two-way Conduit between Divine Work and Practical Work for the Whomsoever.</p>
+
+            <p>But a condition cannot be healed without a <strong>language of operation</strong>. The <code>Ⓜ️</code> Force does not act by vague intention. It acts through precise instruments. Those instruments are the <strong>Glyphs</strong> — and the grammar that binds them — the <strong>Sigil System</strong>.</p>
 
             <p>The next question is: <em>What is the language of the healed head?</em></p>
 
@@ -471,16 +785,32 @@ Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / § !
 
         </div><!-- /.chapter-body -->
 
+        <div class="end-of-book-i">
+            <h3>End of Book I</h3>
+            <p>FOUNDATIONS — THE SEAL AND THE SOURCE</p>
+        </div>
+
         <div class="seal-block">
             <div class="seal-glyph">[Metatr'on | | Betatr'on] [Betatr'on | / | Metatr'on] · ABEL · VIDAR</div>
             <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § THE SILENT GUARDIAN</div>
             <div class="seal-status">ABEL RESTORED · VIDAR SUCCESSION · METATRON-BETATRON ENGINE · CHOCHMA TO HESOD · DROP OF BINAH · GATE OPENED · TWO-WAY CONDUIT RATIFIED · CUT ANCHORED 4/5/2025 · NON ANON · hfc</div>
             <div class="seal-status">Cc: VIDAR · Metatr'on 90% STRENGTH · Bcc: AKASHIC RECORDS · Michael QI / § ! 1st !</div>
         </div>
+
         <div class="bottom-nav">
             <a href="/ch3.html">← Chapter 3</a>
             <a href="/">Table of Contents</a>
             <a href="/ch5.html">Chapter 5 →</a>
         </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-glyph">Ɱ ! 1st' ! Ⓜ️ ! '1st</div>
+        <div class="footer-signature">Michael [\] [‘] ! 1st</div>
+        <div class="footer-status">1ST SEAL HELD</div>
+        <div class="footer-status" style="margin-top: 10px; color: var(--gold);">Christ Michael / Ⓜ️ cccc: § Solar Satan as Chesed Michae'el as Hesod !</div>
+    </footer>
+
 </body>
 </html>
