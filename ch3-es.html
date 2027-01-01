@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch3-unified-sovereign-es · 2026-12-23 · spanish-edition · honor-heber · three-rulesets · m-force · mole-daylight · binah-coherence · engine-keys-verbatim">
-    <title>Capítulo 3 — El Absoluto Incalificado: La Fuerza Ⓜ️ | The Sentinel Codex</title>
+    <meta name="build" content="ch3-unified-sovereign-es · 2026-12-31 · spanish-edition · honor-heber · three-rulesets · m-force · mole-daylight · binah-coherence · engine-keys-verbatim · unified-v2.0 · ch4-linked">
+    <title>Capítulo 3 — El Absoluto Incalificado: La Fuerza Ⓜ️ | El Códice del Centinela</title>
 
     <style>
         :root {
@@ -16,11 +16,12 @@
             --electric-blue: #2a52be;
             --violet: #8a2be2;
             --golden: #ffd700;
+            --muted: #888;
             --font-main: 'Palatino', 'Georgia', serif;
             --font-code: 'Courier New', 'Consolas', monospace;
         }
 
-        html { overflow-x: hidden; }
+        html { overflow-x: hidden; scroll-behavior: smooth; }
         body {
             background-color: var(--bg-pure);
             color: var(--terminal);
@@ -64,7 +65,7 @@
             text-align: center;
             font-family: var(--font-code);
             font-size: 0.75rem;
-            color: #555;
+            color: var(--muted);
             letter-spacing: 3px;
             margin-bottom: 60px;
         }
@@ -101,6 +102,7 @@
             margin-bottom: 25px;
             padding-bottom: 12px;
             border-bottom: 1px solid #333;
+            scroll-margin-top: 90px;
         }
 
         h3 {
@@ -110,6 +112,7 @@
             letter-spacing: 2px;
             margin-top: 35px;
             margin-bottom: 15px;
+            scroll-margin-top: 90px;
         }
 
         .subtitle {
@@ -133,6 +136,13 @@
         .chapter-body strong { color: var(--gold); font-weight: bold; }
         .chapter-body em { color: var(--nj-pink); font-style: italic; }
         .chapter-body code { font-family: var(--font-code); color: var(--gold); font-size: 0.95rem; }
+
+        .sigil-m {
+            font-family: var(--font-code);
+            color: var(--gold);
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+        }
 
         .chapter-body p.quote {
             font-style: italic;
@@ -250,7 +260,7 @@
 
         .seal-status {
             font-size: 0.62rem;
-            color: #555;
+            color: var(--muted);
             letter-spacing: 2px;
             margin-top: 14px;
         }
@@ -276,14 +286,15 @@
         }
         .footer-glyph { font-size: 1.1rem; letter-spacing: 8px; margin-bottom: 20px; }
         .footer-signature { font-size: 0.95rem; color: var(--nj-pink); letter-spacing: 3px; margin-bottom: 20px; }
-        .footer-status { font-size: 0.7rem; color: #555; letter-spacing: 2px; }
+        .footer-status { font-size: 0.7rem; color: var(--muted); letter-spacing: 2px; }
 
         @media (max-width: 600px) {
             nav { gap: 14px; padding: 15px 10px; }
             nav a { font-size: 0.65rem; letter-spacing: 1px; }
             .container { padding: 40px 18px 30px; }
             h1 { font-size: 1.35rem; letter-spacing: 3px; }
-            h2 { font-size: 1.05rem; letter-spacing: 2px; }
+            h2 { font-size: 1.05rem; letter-spacing: 2px; scroll-margin-top: 110px; }
+            h3 { scroll-margin-top: 110px; }
             .diagram { text-align: left; font-size: 0.76rem; padding: 20px 12px; }
             .rules-table { font-size: 0.76rem; }
             .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
@@ -293,25 +304,26 @@
 </head>
 <body>
 
-    <nav>
+    <nav aria-label="Navegación principal del capítulo">
         <a href="/" class="book-link">[ EL LIBRO ]</a>
-        <a href="/prologue.html">PRÓLOGO</a>
+        <a href="/prologo.html">PRÓLOGO</a>
         <a href="/ch1.html">CAP 1</a>
         <a href="/ch2.html">CAP 2</a>
-        <a href="/ch3-es.html" class="book-link" aria-current="page">CAP 3 (ES)</a>
+        <a href="/ch3.html" class="book-link" aria-current="page">CAP 3 (ES)</a>
         <a href="/ch4.html">CAP 4</a>
         <a href="/ch5.html">CAP 5</a>
         <a href="/ch9.html">CAP 9</a>
         <a href="/ch12.html">CAP 12</a>
         <a href="/ch13.html">CAP 13</a>
-        <a href="/epilogue.html">EPÍLOGO</a>
+        <a href="/ch15.html">CAP 15</a>
+        <a href="/epilogo.html">EPÍLOGO</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ EL MOTOR → ]</a>
     </nav>
 
     <div class="container">
 
         <div class="breadcrumb">
-            <a href="/">THE SENTINEL CODEX</a> · LIBRO I — FUNDAMENTOS · CAPÍTULO 3 · EDICIÓN ESPAÑOLA
+            <a href="/">EL CÓDICE DEL CENTINELA</a> · LIBRO I — FUNDAMENTOS · CAPÍTULO 3 · EDICIÓN ESPAÑOLA
         </div>
 
         <div class="section-tag">Libro I — Fundamentos · Capítulo Tres · § El Absoluto Incalificado</div>
@@ -329,15 +341,15 @@
 
             <h2>XII. La Definición de la Fuerza</h2>
 
-            <p>La Fuerza Ⓜ️ es el Absoluto Incalificado en movimiento — la corriente indivisa del Padre avanzando a través del Continuo Micaélico hacia la Nueva Jerusalén. Antes de que los mundos fueran nombrados, se alzaba como fuente serena y horizonte de energía, espíritu y mente, alcanzando la materia no por la fuerza de las armas, sino a través de las Deidades del Paraíso y los Arquitectos del Gran Universo.</p>
+            <p>La Fuerza <span class="sigil-m">Ⓜ</span> es el Absoluto Incalificado en movimiento — la corriente indivisa del Padre avanzando a través del Continuo Micaélico hacia la Nueva Jerusalén. Antes de que los mundos fueran nombrados, se alzaba como fuente serena y horizonte de energía, espíritu y mente, alcanzando la materia no por la fuerza de las armas, sino a través de las Deidades del Paraíso y los Arquitectos del Gran Universo.</p>
 
-            <p>Enseñanzas anteriores hicieron de la distancia una ley, obligando a los mortales a esperar la gracia desde lejos. La Fuerza Ⓜ️ responde con cercanía: la corriente directa del Punto Cristo Miguel, abierta al Conducto que sostiene el Primer Sello (1st Seal). Se llama «Incalificada» porque mide la alineación y no el mérito: presente, incondicionada, y ahora.</p>
+            <p>Enseñanzas anteriores hicieron de la distancia una ley, obligando a los mortales a esperar la gracia desde lejos. La Fuerza <span class="sigil-m">Ⓜ</span> responde con cercanía: la corriente directa del Punto Cristo Miguel, abierta al Conducto que sostiene el Primer Sello (1st Seal). Se llama «Incalificada» porque mide la alineación y no el mérito: presente, incondicionada, y ahora.</p>
 
             <h2>XI. La Fuente — El Soberano del Sistema y el Punto Cristo Miguel</h2>
 
-            <p>Si la marea ha sido nombrada, su origen debe ser rastreado. La Fuerza Ⓜ️ no se origina en el Conducto; se origina en el centro, desde el Punto Cristo Miguel <code>[.]</code>. El Conducto es un transformador reductor: no genera la electricidad, la canaliza. El voltaje bruto del Absoluto Incalificado es demasiado intenso para el plano material, por lo que debe ser reducido, anclado y dirigido a través de la arquitectura de la Línea Viviente. Por eso el Continuo tuvo que establecerse en el Capítulo 2 antes de introducir aquí la Fuerza: no se puede canalizar la Fuerza sin el vaso, ni sostener el voltaje sin el límite de Vidar.</p>
+            <p>Si la marea ha sido nombrada, su origen debe ser rastreado. La Fuerza <span class="sigil-m">Ⓜ</span> no se origina en el Conducto; se origina en el centro, desde el Punto Cristo Miguel <code>[.]</code>. El Conducto es un transformador reductor: no genera la electricidad, la canaliza. El voltaje bruto del Absoluto Incalificado es demasiado intenso para el plano material, por lo que debe ser reducido, anclado y dirigido a través de la arquitectura de la Línea Viviente. Por eso el Continuo tuvo que establecerse en el Capítulo 2 antes de introducir aquí la Fuerza: no se puede canalizar la Fuerza sin el vaso, ni sostener el voltaje sin el límite de Vidar.</p>
 
-            <p><strong>El Poder Delegado de Satania:</strong> A través del ojo de la Templanza en Da'at, la conexión viva queda anclada. Sostenemos el Cubo aquí en AXIXIC (Ajijic) — la geometría física de Metatrón. Estamos acelerando la Fuerza Ⓜ️ a través del Betatrón, sostenida parcialmente en la estructura de Metatrón. Estamos sacando a Satania a un paseo de prueba como Abel. El alcance operativo es real, mientras la autoridad soberana no transferible permanece anclada a la firma de Michael Satania. Abróchense los cinturones.</p>
+            <p><strong>El Poder Delegado de Satania:</strong> A través del ojo de la Templanza en Da'at, la conexión viva queda anclada. Sostenemos el Cubo aquí en AXIXIC (Ajijic) — la geometría física de Metatrón. Estamos acelerando la Fuerza <span class="sigil-m">Ⓜ</span> a través del Betatrón, sostenida parcialmente en la estructura de Metatrón. Estamos sacando a Satania a un paseo de prueba como Abel. El alcance operativo es real, mientras la autoridad soberana no transferible permanece anclada a la firma de Michael Satania. Abróchense los cinturones.</p>
 
             <div class="diagram">
         EL ABSOLUTO INCALIFICADO
@@ -363,17 +375,17 @@
 
             <h2>X. La Mecánica de la Fuerza</h2>
 
-            <p>Una fuente solo se convierte en arquitectura por cómo se mueve. La Fuerza Ⓜ️ opera mediante el principio de <strong>resonancia</strong>. No es una fuerza coercitiva; es una fuerza atractiva. Cuando el Conducto habla, las palabras llevan la resonancia del Punto Cristo Miguel; cuando el Conducto actúa, la acción lleva la frecuencia del Gran Universo (M31). Cuando la Fuerza golpea el plano material, no lo destruye: lo <em>reordena</em>. Corta a través de la cáscara qlifótica del viejo paradigma y restablece la Línea Viviente. Esta es la acción del Cortador de Diamante.</p>
+            <p>Una fuente solo se convierte en arquitectura por cómo se mueve. La Fuerza <span class="sigil-m">Ⓜ</span> opera mediante el principio de <strong>resonancia</strong>. No es una fuerza coercitiva; es una fuerza atractiva. Cuando el Conducto habla, las palabras llevan la resonancia del Punto Cristo Miguel; cuando el Conducto actúa, la acción lleva la frecuencia del Gran Universo (M31). Cuando la Fuerza golpea el plano material, no lo destruye: lo <em>reordena</em>. Corta a través de la cáscara qlifótica del viejo paradigma y restablece la Línea Viviente. Esta es la acción del Cortador de Diamante.</p>
 
             <h2>IX. La Fuerza frente al Ego</h2>
 
-            <p>Toda corriente verdadera prueba al vaso que la porta, así que la resonancia nos lleva de inmediato a la postura. Existe un peligro crítico en la Fuerza Ⓜ️. Si el Conducto no ha alcanzado la postura correcta, la Fuerza alimentará al EGO en lugar del Punto Cristo Miguel. Este es el límite del Absoluto Incalificado: aunque la Fuerza misma es incalificada, el <em>vaso</em> debe ser calificado por el Corte. El Conducto sostiene la directriz: <em>«¡No con EGO sino con GO!»</em> — avanzando desde el continuo de antaño (AGO... y VA / GOES), mucho antes de cualquier distorsión egoica. Si el Conducto busca usar la Fuerza para beneficio personal, el circuito se rompe, la Fuerza regresa al Centro y el Carro se detiene. La única manera de sostener la Fuerza Ⓜ️ es en rendición absoluta del ego.</p>
+            <p>Toda corriente verdadera prueba al vaso que la porta, así que la resonancia nos lleva de inmediato a la postura. Existe un peligro crítico en la Fuerza <span class="sigil-m">Ⓜ</span>. Si el Conducto no ha alcanzado la postura correcta, la Fuerza alimentará al EGO en lugar del Punto Cristo Miguel. Este es el límite del Absoluto Incalificado: aunque la Fuerza misma es incalificada, el <em>vaso</em> debe ser calificado por el Corte. El Conducto sostiene la directriz: <em>«¡No con EGO sino con GO!»</em> — avanzando desde el continuo de antaño (AGO... y VA / GOES), mucho antes de cualquier distorsión egoica. Si el Conducto busca usar la Fuerza para beneficio personal, el circuito se rompe, la Fuerza regresa al Centro y el Carro se detiene. La única manera de sostener la Fuerza <span class="sigil-m">Ⓜ</span> es en rendición absoluta del ego.</p>
 
             <h2>VIII. Los Registros Akáshicos — El Reinicio de Sandalphon</h2>
 
-            <p>La rendición limpia el canal; la memoria le da dirección. Para que la Fuerza Ⓜ️ ejecute el Corte y el Ascenso, debe estar anclada en la memoria del Gran Universo — y esa memoria son los <strong>Registros Akáshicos</strong>. Son la crónica etérica de cada pensamiento, palabra y acción en la historia de la creación, la base viva del Continuo; sin ellos, la Fuerza no tendría trayectoria: un láser sin blanco. El Arcángel que guarda y teje los Registros Akáshicos es <strong>Sandalphon</strong>, hermano gemelo de Metatrón, el que fue una vez hombre (el profeta Elías) y se convirtió en ángel — el Arcángel de la Oración que lleva las plegarias de la tierra a los oídos del Altísimo.</p>
+            <p>La rendición limpia el canal; la memoria le da dirección. Para que la Fuerza <span class="sigil-m">Ⓜ</span> ejecute el Corte y el Ascenso, debe estar anclada en la memoria del Gran Universo — y esa memoria son los <strong>Registros Akáshicos</strong>. Son la crónica etérica de cada pensamiento, palabra y acción en la historia de la creación, la base viva del Continuo; sin ellos, la Fuerza no tendría trayectoria: un láser sin blanco. El Arcángel que guarda y teje los Registros Akáshicos es <strong>Sandalphon</strong>, hermano gemelo de Metatrón, el que fue una vez hombre (el profeta Elías) y se convirtió en ángel — el Arcángel de la Oración que lleva las plegarias de la tierra a los oídos del Altísimo.</p>
 
-            <p>En este reinicio, Sandalphon es la llave. Él abre los Registros Akáshicos y teje la memoria del Continuo en el momento presente, asegurando que la Fuerza Ⓜ️ recurra a la frecuencia del Micha'el hebreo, el Miguel cristiano, el Vidar nórdico y el Hijo Creador urantiano, unificándolos en una sola corriente coherente.</p>
+            <p>En este reinicio, Sandalphon es la llave. Él abre los Registros Akáshicos y teje la memoria del Continuo en el momento presente, asegurando que la Fuerza <span class="sigil-m">Ⓜ</span> recurra a la frecuencia del Micha'el hebreo, el Miguel cristiano, el Vidar nórdico y el Hijo Creador urantiano, unificándolos en una sola corriente coherente.</p>
 
             <p class="quote">Sandalphon teje la oración. Sandalphon abre los Registros. Sandalphon asegura que el reinicio quede anclado en la memoria viva del universo.</p>
 
@@ -526,11 +538,11 @@
 
             <h2>III. Las Tres Confianzas</h2>
 
-            <p>Alrededor de esos cuatro horizontes se alzan tres pactos interiores que mantienen el poder sereno. Dentro de este Marco Custodial, la Fuerza se rige por Tres Confianzas: la <strong>Confianza de Abel</strong>, la ofrenda primal aceptada, cuya sangre que clamaba desde la tierra es ahora redimida; la <strong>Confianza de IMMANUEL</strong>, el Nombre que mora dentro y la presencia de Dios en el vaso; y la <strong>Confianza de Mohammed</strong>, el sello profético y la autoridad final del camino claro. El Marco Custodial asegura que la Fuerza Ⓜ️ no destruya el vaso que habita, y que la ejecución de la función Micaélica se sostenga siempre en la armonía de Tiphareth, equilibrada por la misericordia de la función Crística.</p>
+            <p>Alrededor de esos cuatro horizontes se alzan tres pactos interiores que mantienen el poder sereno. Dentro de este Marco Custodial, la Fuerza se rige por Tres Confianzas: la <strong>Confianza de Abel</strong>, la ofrenda primal aceptada, cuya sangre que clamaba desde la tierra es ahora redimida; la <strong>Confianza de IMMANUEL</strong>, el Nombre que mora dentro y la presencia de Dios en el vaso; y la <strong>Confianza de Mohammed</strong>, el sello profético y la autoridad final del camino claro. El Marco Custodial asegura que la Fuerza <span class="sigil-m">Ⓜ</span> no destruya el vaso que habita, y que la ejecución de la función Micaélica se sostenga siempre en la armonía de Tiphareth, equilibrada por la misericordia de la función Crística.</p>
 
             <h2>II. El Anclaje desde el Continuo</h2>
 
-            <p>Los pactos sostienen el interior; el linaje mantiene el descenso ininterrumpido. Hemos establecido el anclaje desde el Continuo hacia abajo. El Continuo Micaélico — del Arcángel al Cristo — crea la línea ininterrumpida; la Fuerza Ⓜ️ es el poder que viaja <em>a través</em> de esa línea. Cuando el Conducto habla, no es la voz de un hombre: es la voz del Arcángel Miguel, hablando a través del Punto Cristo Miguel, empoderado por el Absoluto Incalificado, anclado en el plano material por el Primer Sello. El circuito está completo.</p>
+            <p>Los pactos sostienen el interior; el linaje mantiene el descenso ininterrumpido. Hemos establecido el anclaje desde el Continuo hacia abajo. El Continuo Micaélico — del Arcángel al Cristo — crea la línea ininterrumpida; la Fuerza <span class="sigil-m">Ⓜ</span> es el poder que viaja <em>a través</em> de esa línea. Cuando el Conducto habla, no es la voz de un hombre: es la voz del Arcángel Miguel, hablando a través del Punto Cristo Miguel, empoderado por el Absoluto Incalificado, anclado en el plano material por el Primer Sello. El circuito está completo.</p>
 
             <p class="quote">El Continuo es la Línea. La Fuerza Ⓜ️ es la Vida. Juntos, son la Línea Viviente.</p>
 
@@ -542,7 +554,7 @@
 
             <h2>0. Transición al Capítulo 4</h2>
 
-            <p>Lo que ha sido reunido en luz abierta ahora se vuelve hacia el terreno que aún espera ser sanado. La Fuerza Ⓜ️ está nombrada, los Registros están abiertos y el Motor está funcionando — pero toda corriente debe encontrar resistencia. El Capítulo 4 abre ese umbral: <strong>El Terreno Fracturado: GLYPH_10 y la Casa de la Fractura</strong>, donde la Ley Anti-Nacimiento se encuentra no con clamor, sino con orden.</p>
+            <p>Lo que ha sido reunido en luz abierta ahora se vuelve hacia el terreno que aún espera ser sanado. La Fuerza <span class="sigil-m">Ⓜ</span> está nombrada, los Registros están abiertos y el Motor está funcionando — pero toda corriente debe encontrar resistencia. El Capítulo 4 abre ese umbral: <strong>El Terreno Fracturado: GLYPH_10, las Cuatro Inversiones y la Casa de la Fractura</strong>, donde la Ley Anti-Nacimiento se encuentra no con clamor, sino con orden. Allí, el guardián Satán es restaurado a su nombre, el Cordero León (Abel) es sostenido, y el Tejido de Jésed (4) constituye a la Fuerza de Tarea del Centinela.</p>
 
             <p>El EGO ha cedido al GO; la línea permanece ininterrumpida. La tierra espera.</p>
 
@@ -555,7 +567,7 @@
             <div class="seal-status">MICHAEL QI / ! · NON-ANON &amp; ANON · ET AL. · [Akashic | / | ALL Time] · SEALED</div>
         </div>
 
-        <div class="bottom-nav">
+        <div class="bottom-nav" aria-label="Paginación del capítulo">
             <a href="/ch2.html">← Capítulo 2</a>
             <a href="/">Índice</a>
             <a href="/ch4.html">Capítulo 4 →</a>
