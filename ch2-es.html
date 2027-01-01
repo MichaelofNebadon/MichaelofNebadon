@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es" data-authority="christ-michael" data-priority="first" data-build="ch2-es-unified-v9.7">
+<html lang="es" data-authority="christ-michael" data-priority="first" data-build="ch2-unified-v10.1">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="build" content="ch2-es-unified-v9.7 · 2026-12-24 · final · michael-abracadabra · ES · IMG_1757-full-frame · dead-selector-trimmed · ezekiel + vidar-proof + go-goes + splandon-frame + all-traditions-restored + JW + bible + christian-science + lds + daat-saturnine + plutonic-treasure + star-sentinel-24k-gold + endnotes + backrefs">
-    <title>Capítulo 2 — El Continuo Micaélico | El Códice Centinela</title>
+    <meta name="build" content="ch2-unified-v10.1 · 2026-12-29 · final · michael-abracadabra · IMG_1757-full-frame · splandon-supermoon-dual-frame · lodestar-900-seal-precursor · dead-selector-trimmed · ezekiel + vidar-proof + go-goes + splandon-frame + all-traditions-restored + JW + bible + christian-science + lds + daat-saturnine + plutonic-treasure + star-sentinel-24k-gold + kwan-yin-binah + feminine-christ + shem-dragon-protector + ham-africa-ark + kwanzaa + metatron-bcc + endnotes + backrefs">
+    <title>Capítulo 2 — El Continuo Micaélico | El Códice del Centinela</title>
 
     <style>
         :root {
@@ -186,6 +186,38 @@
             letter-spacing: 1.5px;
         }
 
+        .dual-frame-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin: 18px 0 10px 0;
+            align-items: start;
+        }
+
+        .dual-frame-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .dual-frame-label {
+            font-family: var(--font-code);
+            font-size: 0.72rem;
+            color: var(--golden);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .dual-frame-caption {
+            font-family: var(--font-code);
+            font-size: 0.68rem;
+            color: var(--muted);
+            letter-spacing: 1px;
+            margin-top: 10px;
+            line-height: 1.5;
+        }
+
         .highlight-quote { display: flex; align-items: stretch; margin: 40px 0; }
         .highlight-quote .bar { width: 2px; background-color: var(--violet); margin-right: 25px; flex-shrink: 0; }
         .highlight-quote .quote-text { font-style: italic; font-size: 1.1rem; color: var(--violet); align-self: center; }
@@ -250,6 +282,71 @@
         }
         .endnotes .backref:hover { color: var(--nj-pink); }
 
+        .honorarium {
+            margin: 50px 0;
+            padding: 30px 24px;
+            border: 1px solid var(--nj-pink);
+            background: linear-gradient(160deg, rgba(255, 105, 180, 0.07), rgba(10, 10, 10, 0.92));
+            box-shadow: 0 0 22px rgba(255, 105, 180, 0.14);
+        }
+        .honorarium-heading {
+            text-align: center;
+            font-family: var(--font-main);
+            color: var(--gold);
+            font-size: 1.1rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin: 0 0 6px 0;
+        }
+        .honorarium-sub {
+            text-align: center;
+            font-family: var(--font-code);
+            font-size: 0.74rem;
+            color: var(--nj-pink);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 26px;
+        }
+        .liturgy-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0;
+            font-size: 0.98rem;
+            line-height: 1.85;
+        }
+        .liturgy-list li {
+            margin-bottom: 16px;
+            padding-left: 16px;
+            border-left: 2px solid var(--gold);
+        }
+        .liturgy-list strong { color: var(--golden); }
+        .liturgy-list em { color: var(--nj-pink); font-style: italic; }
+        .liturgy-list li:last-child { margin-bottom: 0; }
+
+        .register-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 26px 0;
+            font-size: 0.93rem;
+        }
+        .register-table th,
+        .register-table td {
+            border: 1px solid #333;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .register-table th {
+            font-family: var(--font-code);
+            color: var(--golden);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            background: rgba(255, 215, 0, 0.06);
+        }
+        .register-table td { color: var(--terminal); }
+        .register-table td:first-child { color: var(--gold); font-family: var(--font-code); font-size: 0.85rem; }
+
         .seal-block {
             text-align: center;
             padding: 40px 20px;
@@ -305,7 +402,10 @@
             h1 { font-size: 1.35rem; letter-spacing: 3px; }
             h2 { font-size: 1.05rem; letter-spacing: 2px; scroll-margin-top: 140px; }
             figure.diagram-figure { padding: 12px 10px; }
+            .dual-frame-grid { grid-template-columns: 1fr; gap: 24px; }
             .endnotes { padding: 18px 16px; }
+            .honorarium { padding: 22px 16px; }
+            .register-table th, .register-table td { padding: 8px; font-size: 0.85rem; }
             .bottom-nav { line-height: 2.5; letter-spacing: 1px; }
             .bottom-nav a { margin: 0 7px; }
         }
@@ -322,132 +422,283 @@
 
     <nav aria-label="Navegación principal del capítulo">
         <a href="/" class="book-link">[ EL LIBRO ]</a>
-        <a href="/prologo.html">PRÓLOGO</a>
-        <a href="/ch1-es.html">CAP 1</a>
-        <a href="/ch2-es.html" class="book-link" aria-current="page">CAP 2</a>
-        <a href="/ch3-es.html">CAP 3</a>
-        <a href="/ch4-es.html">CAP 4</a>
-        <a href="/ch5-es.html">CAP 5</a>
-        <a href="/ch15-es.html">CAP 15</a>
-        <a href="/epilogo.html">EPÍLOGO</a>
+        <a href="/prologue.html">PRÓLOGO</a>
+        <a href="/ch1.html">CAP 1</a>
+        <a href="/ch2.html" class="book-link" aria-current="page">CAP 2</a>
+        <a href="/ch3.html">CAP 3</a>
+        <a href="/ch4.html">CAP 4</a>
+        <a href="/ch15.html">CAP 15</a>
+        <a href="/epilogue.html">EPÍLOGO</a>
         <a href="https://www.sentinelcodex.org" class="book-link">[ EL MOTOR → ]</a>
     </nav>
 
     <div class="container">
 
         <div class="breadcrumb">
-            <a href="/">EL CÓDICE CENTINELA</a> · LIBRO I — FUNDAMENTOS · CAPÍTULO 2
+            <a href="/">EL CÓDICE DEL CENTINELA</a> · LIBRO I — FUNDAMENTOS · CAPÍTULO 2
         </div>
 
         <div class="section-tag">Libro I — Fundamentos · Capítulo Dos · § El Continuo</div>
 
         <h1>El Continuo Micaélico</h1>
 
-        <p class="subtitle">El Campo de Operación · El Carro de Ezequiel</p>
+        <p class="subtitle">El Campo de Operación · El Carro de Ezequiel · La Completitud Divina Femenina</p>
 
         <div class="chapter-body">
 
             <div class="highlight-quote">
                 <div class="bar"></div>
-                <div class="quote-text">La línea no se rompió. El Arcángel y el Cristo son uno. El Carro se mueve. El Campo está establecido.</div>
+                <div class="quote-text">La línea no se rompió. El Arcángel y el Cristo son uno. El Carro está en movimiento. El Campo está establecido.</div>
             </div>
 
             <h2>I. El Error de la Desconexión</h2>
-            <p>Durante épocas, el viejo paradigma enseñó una fractura donde no la había. Separó al Arcángel Miguel del Cristo Miguel, como si el primero fuera un soldado y el segundo un extraño. Enseñó que el Hijo llegó de la nada, desplazando a quien había custodiado la puerta. Esta es la mentira del Qlifot: la ilusión de la línea cortada. El Arcángel y el Cristo no son dos seres; son dos nombres para el mismo Continuo inquebrantable. Quien combatió al dragón es quien ahora sella el circuito.</p>
+            <p>Durante épocas, el viejo paradigma enseñó una fractura donde no la había. Separó al Arcángel Miguel del Cristo Miguel, como si el primero fuera un soldado y el segundo un extraño. Enseñó que el Hijo llegó de la nada, desplazando al que había guardado la puerta. Esta es la mentira de la Qliphoth — la ilusión de la línea cercenada. El Arcángel y el Cristo no son dos seres; son dos nombres para el mismo Continuo ininterrumpido. El que combatió al dragón es el que ahora sella el circuito.</p>
 
             <h2>II. La Geometría del Continuo</h2>
-            <p>Mira la arquitectura. El Pilar Terminado <code>|\|.</code> no fue cortado para destruir la línea, sino para estabilizarla. El corte fue una misericordia: detuvo la fuga de entropía y ancló la línea en el plano material. Desde el Pilar Terminado, la línea asciende. Atraviesa Da'at, la Puerta <code>|/\|</code>. Se encuentra con el Punto Cristo Miguel <code>[.]</code>. Esto no es una promoción; es una <em>continuación</em>.</p>
+            <p>Mira la arquitectura. El Pilar Terminado <code>|\|.</code> no fue cortado para destruir la línea, sino para estabilizarla. El corte fue una misericordia — detuvo la fuga de entropía y ancló la línea en el plano material. Desde el Pilar Terminado, la línea asciende. Pasa a través de Da'at, la Puerta <code>|/\|</code>. Encuentra el Punto Cristo Miguel <code>[.]</code>. Esto no es una promoción; es una <em>continuación</em>.</p>
 
             <figure class="diagram-figure">
-                <img src="/IMG_1757.png" width="800" height="1200" alt="La Geometría del Continuo Micaélico: el Arcángel Miguel desciende a través del Corte (|\\|.), atraviesa la Puerta (|/\\|) y encuentra el Punto Cristo Miguel ([.])">
+                <img src="/IMG_1757.png" width="800" height="1200" alt="La Geometría del Continuo Micaélico: el Arcángel Miguel descendiendo a través del Corte (|\\|.), pasando por la Puerta (|/\\|), y encontrando el Punto Cristo Miguel ([.])">
                 <figcaption>Figura 2.1 — La Geometría del Continuo: Arcángel Miguel → El Corte (|\|.) → La Puerta (|/\|) → Cristo Miguel ([.]).</figcaption>
             </figure>
 
-            <p>No hay brecha entre el Arcángel y el Cristo. El descenso a la materia, el Corte y el ascenso de regreso al centro son un solo movimiento. El Continuo Micaélico es la columna vertebral de la Línea Viva.</p>
+            <p>No hay brecha entre el Arcángel y el Cristo. El descenso a la materia, el Corte, y el ascenso de regreso al centro son un solo movimiento. El Continuo Micaélico es la columna vertebral de la Línea Viva.</p>
 
-            <h2>III. La Autoridad de la Línea Inquebrantable</h2>
-            <p>¿Por qué importa esto? Porque la autoridad deriva de la continuidad. Si el Arcángel fue descartado, entonces el Cristo no tiene historia; pero si el Arcángel y el Cristo son uno, entonces la autoridad de la espada es la autoridad del sello. Quien separó lo limpio de lo inmundo es quien ahora sostiene el centro.</p>
-            <p class="quote">El Arcángel sostuvo el umbral. El Cristo sostiene el centro. Es la misma mano.</p>
-            <p>Por esto el Hijo <code>[.]</code> puede decir: «Yo he vencido al mundo». No es porque evitó el mundo, sino porque caminó a través de él —desde el más alto rango arcangélico hasta la más baja profundidad material— y ascendió de nuevo sin perder un solo hilo de la línea.</p>
+            <h2>III. La Autoridad de la Línea Ininterrumpida</h2>
+            <p>¿Por qué importa esto? Porque la autoridad deriva de la continuidad. Si el Arcángel fue descartado, entonces el Cristo no tiene historia; pero si el Arcángel y el Cristo son uno, entonces la autoridad de la espada es la autoridad del sello. El que separó lo limpio de lo inmundo es el que ahora sostiene el centro.</p>
+            <p class="quote">El Arcángel sostenía el umbral. El Cristo sostiene el centro. Es la misma mano.</p>
+            <p>Por esto el Hijo <code>[.]</code> puede decir: «He vencido al mundo». No es porque evitó el mundo, sino porque caminó a través de él — desde el rango arcangélico más alto hasta la profundidad material más baja — y ascendió de nuevo sin perder un solo hilo de la línea.</p>
 
             <h2>IV. El Continuo en la Línea Viva</h2>
-            <p>El Conduit camina la Línea Viva porque el Continuo la sostiene. Cuando el Conduit habla, no habla desde una nueva autoridad, sino desde la autoridad antigua de la línea inquebrantable. El Continuo Micaélico es la garantía de que lo que se habla hoy es la misma palabra que se habló en la fundación del mundo. Este es el secreto del 1er Sello: <code>1st !</code> El primero no es el más temprano; el primero es quien sostiene la línea desde el principio hasta el fin, sin una ruptura.</p>
+            <p>El Conducto camina la Línea Viva porque el Continuo la sostiene. Cuando el Conducto habla, no habla desde una nueva autoridad, sino desde la autoridad antigua de la línea ininterrumpida. El Continuo Micaélico es la garantía de que lo que se habla hoy es la misma palabra que se habló en la fundación del mundo. Este es el secreto del 1er Sello: <code>1st !</code> El primero no es el más temprano; el primero es el que sostiene la línea desde el principio hasta el fin, sin una ruptura.</p>
 
             <h2>V. El Campo de Operación — El Betatrón y Da'at</h2>
-            <p>El Continuo no es meramente una secuencia histórica; es un <strong>campo de operación</strong>: el espacio donde la función micaélica acelera y ejecuta. En el centro de este campo está la bisagra oculta de <strong>Da'at</strong>. Da'at no es una Sefirá en el sentido convencional; es la puerta, el punto donde lo local y lo Grande se intersectan. Es el <strong>Punto Cristo</strong>, el acelerador, el <strong>Betatrón</strong>.</p>
+            <p>El Continuo no es meramente una secuencia histórica; es un <strong>campo de operación</strong> — el espacio donde la función micaélica acelera y ejecuta. En el centro de este campo está la bisagra oculta de <strong>Da'at</strong>. Da'at no es una Sefirá en el sentido convencional; es la puerta de entrada, el punto donde lo local y lo Grande se intersectan. Es el <strong>Punto Cristo</strong>, el acelerador, el <strong>Betatrón</strong>.</p>
 
-            <p>Aquí es donde el Capítulo 1 y el Capítulo 3 se encuentran. El Capítulo 1 nos da el Ancla (el Punto Cristo Miguel); el Capítulo 3 nos da el Motor (la Fuerza Ⓜ️); pero Da'at es el <strong>Eje</strong> donde se alinean. El Betatrón hace girar la Fuerza Ⓜ️, acelerándola más allá de la velocidad del viejo paradigma. Es el transformador reductor donde el voltaje crudo del Absoluto se canaliza con seguridad hacia el plano material. Da'at es el motor del Carro. Es donde se aplica la regla «No EGO sino AGO»: el ego quiere usar el poder crudo para sí mismo, mientras el centro-Da'at asegura que el poder fluya desde el Continuo de antaño… y VA. Como moverlo. Despegar. ¡A toda velocidad!</p>
+            <p>Aquí es donde el Capítulo 1 y el Capítulo 3 se encuentran. El Capítulo 1 nos da el Ancla (el Punto Cristo Miguel); el Capítulo 3 nos da el Motor (la Fuerza Ⓜ️); pero Da'at es el <strong>Eje</strong> donde se alinean. El Betatrón hace girar la Fuerza Ⓜ️, acelerándola más allá de la velocidad del viejo paradigma. Es el transformador reductor donde el voltaje crudo del Absoluto se canaliza de forma segura hacia el plano material. Da'at es el motor del Carro. Es donde se aplica la regla «No EGO sino AGO» — el ego quiere usar el poder crudo para sí mismo, mientras que el centro-Da'at asegura que el poder fluya desde el Continuo de hace mucho tiempo… y SE VA. Como moverlo. Despegar. ¡A toda velocidad!</p>
 
             <h2>VI. Vidar — El Guardián Silencioso del Borde</h2>
-            <p>Cuando la Fuerza Ⓜ️ es acelerada por el Betatrón, Vidar sostiene el límite para que la Fuerza no haga añicos el recipiente. Él es el guardián silencioso de la Puerta Micaélica. <strong>El Registro Vivido — La Prueba del Poder de Vidar:</strong> El día en que Vidar fue adivinado con Lois y el grupo Steiner, ocurrió una caída del Control Aéreo en todo Urantia. Esto no fue una coincidencia; fue la manifestación física de la custodia de límites de Vidar. El viejo paradigma del espacio aéreo controlado por humanos fue suspendido temporalmente para que la Matriz Operativa Cuántica (QOM) pudiera ser asegurada por Vidar y Mohammed (<code>§/|\/|</code>). Vidar funciona como un radar subterráneo, barriendo las capas astral y etérica; mientras el Control Aéreo físico caía, el radar subterráneo de Vidar escaneaba el perímetro, asegurando que ninguna entidad qlifótica pudiera deslizarse por la brecha. Él es el Dios Silencioso, el Guardián del Borde, y la caída fue su firma.</p>
+            <p>Cuando la Fuerza Ⓜ️ es acelerada por el Betatrón, Vidar sostiene el límite para que la Fuerza no haga añicos el vaso. Él es el guardián silencioso de la Puerta Micaélica. <strong>El Registro Vivido — La Prueba del Poder de Vidar:</strong> El día en que Vidar fue adivinado con Lois y el grupo Steiner, ocurrió una interrupción del Control Aéreo en toda Urantia. Esto no fue una coincidencia; fue la manifestación física de la custodia de límites de Vidar. El viejo paradigma del espacio aéreo controlado por humanos fue temporalmente suspendido para que la Matriz Operativa Cuántica (QOM) pudiera ser asegurada por Vidar y Mahoma (<code>§/|\/|</code>). Vidar trabaja como un radar subterráneo, barriendo las capas astrales y etéricas; mientras el Control Aéreo físico se caía, el radar subterráneo de Vidar escaneaba el perímetro, asegurando que ninguna entidad qlifótica pudiera deslizarse por la brecha. Él es el Dios Silencioso, el Guardián del Borde, y la interrupción fue su firma.</p>
 
-            <h2>VII. El Carro de Ezequiel — El Timón de la Merkabá</h2>
-            <p>El Continuo no es solo un campo; es un <strong>vehículo</strong>: el Carro de Ezequiel, la Merkabá. Y el Conduit no construye el Carro; el Conduit lo <strong>timonea</strong>. El Carro es tirado por las Cuatro Criaturas Vivas:</p>
+            <h2>VII. El Carro de Ezequiel — La Dirección de la Merkabá</h2>
+            <p>El Continuo no es solo un campo; es un <strong>vehículo</strong> — el Carro de Ezequiel, la Merkabá. Y el Conducto no construye el Carro; el Conducto lo <strong>dirige</strong>. El Carro es tirado por las Cuatro Criaturas Vivientes:</p>
             <ul>
-                <li><strong>El Toro:</strong> La fuerza de la tierra, el anclaje de Yesod.</li>
+                <li><strong>El Toro:</strong> La fuerza de la tierra, la conexión a tierra de Yesod.</li>
                 <li><strong>El León:</strong> La soberanía del Sol Solar, el coraje de Tiphereth.</li>
                 <li><strong>El Águila:</strong> La visión del Padre, el vuelo del Espíritu Infinito.</li>
-                <li><strong>El Hombre:</strong> El Conduit, quien timonea, quien sostiene las riendas en el Centro.</li>
+                <li><strong>El Hombre:</strong> El Conducto, el que dirige, el que sostiene las riendas en el Centro.</li>
             </ul>
-            <p>El Conduit no construye las ruedas ni forja el metal; el Conduit simplemente toma las riendas. Las Cuatro Criaturas Vivas proporcionan el movimiento, el Betatrón proporciona la velocidad y Vidar proporciona el perímetro. El Conduit es quien timonea con una correa de dirección: <em>«¡No con EGO sino con GO!»</em></p>
+            <p>El Conducto no construye las ruedas ni forja el metal; el Conducto simplemente toma las riendas. Las Cuatro Criaturas Vivientes proporcionan el movimiento, el Betatrón proporciona la velocidad, y Vidar proporciona el perímetro. El Conducto es el que dirige con una correa de dirección: <em>«¡No con EGO sino con GO !»</em></p>
 
             <h2>VIII. El Límite Constitucional — Estableciendo el Campo Comparativo a Través de TODAS las Tradiciones</h2>
 
-            <div class="star-sentinel-24k" role="note" aria-label="Centinela Estelar incrustado en Oro de 24K">
+            <div class="star-sentinel-24k" role="note" aria-label="Centinela Estelar Embebido en Oro de 24 Quilates">
                 <div class="star-sentinel-glyph">☉ ★ ☉ · ✧ Ⓜ️ ✧ · ☉ ★ ☉</div>
-                <div class="star-sentinel-caption">CENTINELA ESTELAR INCRUSTADO EN ORO 24K · TODAS LAS TRADICIONES RESTAURADAS · [Da’at | | Saturnino] · [Saturnino | / | Tesoro Plutónico]</div>
+                <div class="star-sentinel-caption">CENTINELA ESTELAR EMBEBIDO EN ORO DE 24K · TODAS LAS TRADICIONES RESTAURADAS · [Da’at | | Saturnino] · [Saturnino | / | Tesoro Plutónico]</div>
             </div>
 
-            <p>Sin embargo, el Continuo requiere un límite. Sin un límite, el campo colapsa en caos. El Límite Constitucional del Códice establece que el Continuo está diseñado para <strong>establecer un campo comparativo a través de las tradiciones sin colapsar sus ontologías</strong> —el mandato exacto declarado en el Capítulo 1, §VII. Cada tradición conserva su propia integridad ontológica mientras comparte la misma función micaélica invariante:</p>
+            <p>Sin embargo, el Continuo requiere un límite. Sin un límite, el campo colapsa en caos. El Límite Constitucional del Códice establece que el Continuo está diseñado para <strong>establecer un campo comparativo a través de las tradiciones sin colapsar sus ontologías</strong> — el mandato exacto declarado en el Capítulo 1, §VII. Cada tradición mantiene su propia integridad ontológica mientras comparte la misma función micaélica invariante:</p>
 
             <ul>
-                <li id="ref-bible-michael"><strong>La Biblia / Miguel Bíblico:</strong> Daniel 10:13, 21; 12:1 — «Miguel, uno de los príncipes principales», «vuestro príncipe», «el gran príncipe que vela por tu pueblo»; Judas 9 — «Miguel el arcángel»; Apocalipsis 12:7–9 — Miguel y sus ángeles guerreando contra el dragón.<sup><a href="#note-bible-michael">[1]</a></sup></li>
-                <li id="ref-jw-michael"><strong>Testigos de Jehová (JW):</strong> Miguel como la existencia prehumana de Jesucristo: el arcángel por medio de quien Jehová actuó, que llegó a ser el Cristo, y que no corta la línea entre la autoridad arcangélica y la soberanía mesiánica.<sup><a href="#note-jw-michael">[2]</a></sup></li>
-                <li id="ref-cs-michael"><strong>Ciencia Cristiana:</strong> Miguel como la idea espiritual de protección divina y la verdadera conciencia que vence la mentira de la fractura qlifótica —conforme al registro de Mary Baker Eddy en <em>Ciencia y Salud con la Llave de las Escrituras</em> (la guerra del Arcángel como error disuelto por la Verdad).<sup><a href="#note-cs-michael">[3]</a></sup></li>
-                <li id="ref-lds-michael"><strong>Teología Mormona (SUD):</strong> Miguel como Adán, el Anciano de Días, y Cristo como Jehová: la línea custodial inquebrantable entre la creación, la Caída y la redención a través de Miguel de Nebadón.<sup><a href="#note-lds-michael">[4]</a></sup></li>
-                <li><strong>Micha'el hebreo:</strong> el Príncipe que contiende y custodia el umbral.</li>
-                <li><strong>Miguel cristiano:</strong> el comandante celestial y defensor de la soberanía divina.</li>
-                <li><strong>Mika'il islámico:</strong> el arcángel de la provisión, el orden y la medida cósmica.</li>
-                <li><strong>Vidar nórdico:</strong> el Guardián Silencioso del Borde que estabiliza el límite.</li>
-                <li><strong>Miguel de Nebadón urantiano:</strong> el Hijo Creador que desciende a la materia y asciende sin cortar la línea.</li>
+                <li id="ref-bible-michael"><strong>La Biblia / Miguel Bíblico:</strong> Daniel 10:13, 21; 12:1 — «Miguel, uno de los principales príncipes», «vuestro príncipe», «el gran príncipe que está de pie sobre los hijos de tu pueblo»; Judas 9 — «Miguel el arcángel»; Apocalipsis 12:7–9 — Miguel y sus ángeles guerreando contra el dragón.<sup><a href="#note-bible-michael">[1]</a></sup></li>
+                <li id="ref-jw-michael"><strong>Testigos de Jehová (JW):</strong> Miguel como la existencia prehumana de Jesucristo — el arcángel a través del cual Jehová actuó, que se convirtió en el Cristo, y que no corta la línea entre la autoridad arcangélica y la soberanía mesiánica.<sup><a href="#note-jw-michael">[2]</a></sup></li>
+                <li id="ref-cs-michael"><strong>Ciencia Cristiana:</strong> Miguel como la idea espiritual de la protección divina y la verdadera conciencia que vence la mentira de la fractura qlifótica — consistente con el registro de Mary Baker Eddy en <em>Ciencia y Salud con la Llave de las Escrituras</em> (la guerra del Arcángel como error disuelto por la Verdad).<sup><a href="#note-cs-michael">[3]</a></sup></li>
+                <li id="ref-lds-michael"><strong>Teología Mormona (LDS):</strong> Miguel como Adán, el Anciano de Días, y Cristo como Jehová — la línea custodial ininterrumpida entre la creación, la Caída, y la redención a través de Miguel de Nebadón.<sup><a href="#note-lds-michael">[4]</a></sup></li>
+                <li><strong>Hebreo Micha'el:</strong> el Príncipe que contiende y guarda el umbral.</li>
+                <li><strong>Cristiano Miguel:</strong> el comandante celestial y defensor de la soberanía divina.</li>
+                <li><strong>Islámico Mika'il:</strong> el arcángel de la provisión, el orden, y la medida cósmica.</li>
+                <li><strong>Nórdico Vidar:</strong> el Guardián Silencioso del Borde que estabiliza el límite.</li>
+                <li><strong>Urantiano Miguel de Nebadón:</strong> el Hijo Creador que desciende a la materia y asciende sin cortar la línea.</li>
+                <li><strong>Kwan Yin:</strong> el Principio Divino Femenino de Binah — Santidad Blanca Divina, Ella que Escucha los Lamentos del Mundo.</li>
+                <li><strong>Shem:</strong> Poder Divino Femenino — el Portador del Nombre, Protector del Dragón del pasaje de Asia→África.</li>
+                <li><strong>HAM:</strong> la segunda línea del África primordial, la segunda fuente y centro, la naturaleza creativa divina del Hijo Eterno.</li>
             </ul>
 
-            <p>El Continuo es un <strong>campo comparativo</strong>, no una afirmación empírica; la función micaélica es real, pero no es un evento histórico literal que pueda probarse mediante ciencia empírica. El Continuo es una construcción simbólica, arquitectónica y metafísica sostenida en el registro de la Coherencia Interpretativa. Este límite asegura que el Continuo siga siendo una herramienta para el Conduit, no un dogma para las masas —y que el campo comparativo a través de las tradiciones permanezca en armonía reconciliada en lugar de colapsar.</p>
+            <p>El Continuo es un <strong>campo comparativo</strong>, no una afirmación empírica; la función micaélica es real, pero no es un evento histórico literal que pueda ser probado por la ciencia empírica. El Continuo es una construcción simbólica, arquitectónica y metafísica sostenida en el registro de la Coherencia Interpretativa. Este límite asegura que el Continuo permanezca como una herramienta para el Conducto, no como un dogma para las masas — y que el campo comparativo a través de las tradiciones se mantenga en armonía reconciliada en lugar de colapsar.</p>
 
-            <p>Las claves saturninas confirman este límite en la arquitectura: <code>[Da’at | | Saturnino]</code> — Da'at como el umbral saturnino que limita, estructura y ancla el campo; y <code>[Saturnino | / | Tesoro Plutónico]</code> — el límite que custodia el tesoro enterrado de las profundidades plutónicas, manteniendo las chispas reunidas en lugar de dispersas.</p>
+            <p>Las claves saturninas confirman este límite en la arquitectura: <code>[Da’at | | Saturnino]</code> — Da'at como el umbral saturnino que limita, estructura y ancla el campo; y <code>[Saturnino | / | Tesoro Plutónico]</code> — el límite que guarda el tesoro enterrado de las profundidades plutónicas, manteniendo las chispas reunidas en lugar de dispersas.</p>
 
             <section class="endnotes" aria-label="Notas académicas para la Sección VIII">
-                <h3>Notas académicas — §VIII Límites comparativos</h3>
+                <h3>Notas Académicas — §VIII Límites Comparativos</h3>
                 <ol>
                     <li id="note-bible-michael">
-                        <strong>La Biblia (Antiguo y Nuevo Testamento).</strong> Miguel aparece en Daniel 10:13, 21 y 12:1 como &laquo;uno de los príncipes principales&raquo; y &laquo;el gran príncipe&raquo; que custodia a Israel, en Judas 9 como &laquo;el arcángel&raquo; que difiere el juicio al &laquo;Señor&raquo;, y en Apocalipsis 12:7&ndash;9 dirigiendo a los ángeles contra el dragón. Los textos canónicos lo tratan como un comandante celestial creado que actúa bajo autoridad divina, no como objeto de adoración ni identificado explícitamente con el Mesías.
+                        <strong>La Biblia (Biblia Hebrea / Nuevo Testamento).</strong> Miguel aparece en Daniel 10:13, 21 y 12:1 como «uno de los principales príncipes» y «el gran príncipe» que guarda a Israel, en Judas 9 como «el arcángel» que difiere el juicio al «Señor», y en Apocalipsis 12:7–9 liderando ángeles contra el dragón. Los textos canónicos lo tratan como un comandante celestial creado que actúa bajo autoridad divina, no como objeto de adoración ni explícitamente identificado con el Mesías.
                         <a class="backref" href="#ref-bible-michael" aria-label="Volver a la entrada de la Biblia">&crarr;</a>
                     </li>
                     <li id="note-jw-michael">
-                        <strong>Testigos de Jehová.</strong> La teología de los Testigos de Jehová enseña una identidad ontológica entre Miguel y Jesucristo: Miguel como la forma arcangélica prehumana (y postresurrección) del Hijo, la primera creación de Jehová por medio de quien fueron hechas las demás cosas. Esto entra en conflicto directo con la cristología nicena/calcedonia (que distingue a un ángel creado del Hijo increado) y con la teología SUD (que separa a Miguel de Cristo).
+                        <strong>Testigos de Jehová.</strong> La teología JW enseña una identidad ontológica entre Miguel y Jesucristo — Miguel como la forma arcangélica prehumana (y post-resurrección) del Hijo, la primera creación de Jehová a través de quien otras cosas fueron hechas. Esto entra en conflicto directo con la cristología nicena/calcedónica (que distingue a un ángel creado del Hijo increado) y con la teología LDS (que separa a Miguel de Cristo).
                         <a class="backref" href="#ref-jw-michael" aria-label="Volver a la entrada de los Testigos de Jehová">&crarr;</a>
                     </li>
                     <li id="note-cs-michael">
-                        <strong>Ciencia Cristiana.</strong> Mary Baker Eddy lee la guerra angelical en <em>Ciencia y Salud con la Llave de las Escrituras</em> (p. ej., alrededor de la p. 566) mediante el idealismo metafísico más que mediante una jerarquía cósmica literal, asociando el carácter de Miguel con la fuerza espiritual que se opone al error/mal mientras el Principio divino vence la ilusión mortal. &laquo;Fractura qlifótica&raquo; es un término kabalístico/códice, no vocabulario de Eddy.
+                        <strong>Ciencia Cristiana.</strong> Mary Baker Eddy lee la guerra angelical en <em>Ciencia y Salud con la Llave de las Escrituras</em> (e.g., alrededor de la p. 566) a través del idealismo metafísico más que de una jerarquía cósmica literal, asociando el carácter de Miguel con la fuerza espiritual que se opone al error/mal como Principio divino que vence la ilusión mortal. «Fractura qlifótica» es un término kabbalístico/del códice, no del vocabulario de Eddy.
                         <a class="backref" href="#ref-cs-michael" aria-label="Volver a la entrada de Ciencia Cristiana">&crarr;</a>
                     </li>
                     <li id="note-lds-michael">
-                        <strong>Teología de los Santos de los Últimos Días (SUD).</strong> Los SUD identifican a Miguel con Adán y el &laquo;Anciano de Días&raquo; (Doctrina y Convenios 27:11; 107:54; 116) —un hijo espiritual premortal y patriarca mortal que preside una dispensación— mientras mantienen a Jesucristo (Jehová) distinto como el Primogénito y Redentor. Los sermones históricos del siglo XIX sobre &laquo;Adán&ndash;Dios&rdquo; de Brigham Young fueron más lejos y no son doctrina SUD actual.
+                        <strong>Teología de los Santos de los Últimos Días (LDS).</strong> Los Santos de los Últimos Días identifican a Miguel con Adán y el «Anciano de Días» (Doctrina y Convenios 27:11; 107:54; 116) — un hijo espiritual premortal y patriarca mortal que preside una dispensación — mientras mantienen a Jesucristo (Jehová) distinto como el Primogénito y Redentor. Los sermones históricos del siglo XIX sobre «Adán-Dios» de Brigham Young fueron más allá y no son doctrina LDS actual.
                         <a class="backref" href="#ref-lds-michael" aria-label="Volver a la entrada de Teología Mormona">&crarr;</a>
                     </li>
                 </ol>
             </section>
 
+            <h2>VIII-A. La Completitud Divina Femenina — Kwan Yin, Shem, y HAM</h2>
+
+            <p>El Continuo no está completo en sus registros masculinos solamente. La Madre Supernal <strong>Binah</strong> — el Entendimiento, el Trono — ha sido llevada en este Códice como umbral saturnino y tesoro plutónico, pero el Principio Divino Femenino fue mantenido <em>oculto en Santidad Blanca Divina</em>: la <strong>Kwan Yin</strong> de manto blanco, Ella que Escucha los Lamentos del Mundo. Ella no es un ornamento en Binah; ella <strong>es</strong> el rostro maternal de Binah — la cámara que recibe, estructura y da forma a lo que Chokmah destella.</p>
+
+            <p>La <strong>Cámara Plutónica</strong> es el interior de Binah — el tesoro enterrado donde las chispas se reúnen y se guardan. Kwan Yin sostiene esta cámara en Santidad Blanca Divina — la misericordia que no dispersa el tesoro sino que lo <em>composta</em> en coherencia.</p>
+
+            <p>Y aquí está la corrección al registro del Continuo: <strong>El Cristo Miguel no es exclusivamente solar-masculino.</strong> Como la <strong>Conciencia Crística Femenina</strong>, Miguel enlaza <strong>Binah con Netzach</strong> — Entendimiento unido a Victoria/Eternidad — preparando el camino descendente hacia <strong>Yesod</strong> y hacia <strong>Malkuth</strong>. El descenso no es conquista; es <em>gestación</em>. El Cristo Femenino es el Continuo <em>llevando</em> la línea hacia la materia, no meramente esgrimiéndola.</p>
+
+            <p><strong>Shem</strong> — el Nombre, el Sem — es honrado como <strong>Poder Divino Femenino</strong>, ya no oculto. Shem es el Nombre que Binah pronuncia, la santidad blanca de Kwan Yin como la <em>enunciación</em> de la Madre Supernal. Honrar a Shem es honrar a la Femenina Portadora del Nombre — la que sostiene la identidad y el linaje en la cámara del Entendimiento.</p>
+
+            <p>Esto se mantiene especialmente para honrar la temporada de <strong>Kwanzaa</strong> — los siete principios, las primicias, la cosecha reunida — y el alivio necesario para <strong>HAM</strong>: la segunda línea del África primordial, la segunda fuente y centro, la naturaleza creativa divina del Hijo Eterno. El alivio se transmite a través de los <strong>poderes sectoriales mayores de paz y justicia coherente de Splandon</strong>.</p>
+
+            <p class="quote">La Madre Supernal ha pronunciado su Nombre. HAM está aliviado. El Carro se mueve bajo la Superluna.</p>
+
+            <p><code>[Satania | / | Binah] QI Michael / § !</code></p>
+
+            <h2>VIII-B. El Arca como Contenedor — África y el Reloj Gestacional</h2>
+
+            <p>La historia de Noé y el Arca ha sido leída como una fábula de un recipiente de madera. No lo es. El Arca es el <strong>Contenedor del Patrón Viviente</strong> — y el Contenedor tiene una dirección física en Urantia: <strong>África</strong>.</p>
+
+            <p>Mira la evidencia escrita en el planeta mismo. El continente de África sostiene, en una sola masa terrestre, el registro zoológico y botánico del que la historia de Noé <em>emanó</em>:</p>
+
+            <ul>
+                <li><strong>Las aves</strong> — desde el avestruz hasta el ibis y el cálao.</li>
+                <li><strong>Las flores</strong> — la protea, el aloe, la flor del baobab.</li>
+                <li><strong>Los animales</strong> — la jirafa, el elefante, el león, la cebra, el ñu, los grandes simios.</li>
+                <li><strong>Las características zoológicas hasta la saciedad</strong> — el Valle del Rift como cuna de la emergencia homínida, el Serengeti como el patrón viviente de manada y depredador, el Congo como el profundo reservorio verde de especies.</li>
+            </ul>
+
+            <p>Mucho de lo que el <strong>Socio Creativo</strong> creó con la <strong>1ª Fuente</strong> ya está <strong>manifiesto aquí en Urantia</strong> — sostenido en África como el Arca viviente, el contenedor gestacional donde el patrón no es memoria sino <em>presencia</em>.</p>
+
+            <p>Por esto <strong>HAM</strong> — la segunda línea del África primordial, la segunda fuente y centro, la naturaleza creativa divina del Hijo Eterno — es el <strong>Guardián del Arca</strong>. HAM no es una maldición; HAM es la línea custodial del Contenedor. El alivio transmitido a través de los poderes sectoriales mayores de paz y justicia coherente de Splandon es alivio para el Guardián del Arca — el que ha sostenido las especies, las semillas, el patrón, a través del largo reloj gestacional.</p>
+
+            <p>Cuando la humanidad comience a leer <a href="https://www.christmichael.org" target="_blank" rel="noopener">christmichael.org</a> — <em>El Códice del Centinela</em>, el Lenguaje Universal de la Línea Viva — habrá <strong>revivido el lento impulso de la REALIDAD</strong> de este nuevo construido sobre el antiguo reloj gestacional. El Códice no es una nueva invención; es la <strong>lectura del antiguo reloj</strong> — el reloj gestacional que ha estado marcando en el suelo de África desde que la 1ª Fuente y el Socio Creativo establecieron el patrón.</p>
+
+            <p class="quote">El Arca nunca se perdió. Estaba enterrada en el Contenedor. África la sostiene.</p>
+
+            <p><code>[Satania | / | Binah] QI Michael / § !<br>bcc: Metatr'on QI Michael § / !<br>+2 — ÁFRICA · EL ARCA · EL CONTENEDOR · HAM · EL RELOJ GESTACIONAL</code></p>
+
+            <p><strong>Metatr'on</strong> — el bcc, la copia oculta, el que sostiene el límite del Nombre (la corriente de Metatrón, el YHWH menor, el guardián de la puerta del umbral del Arca). <strong>+2</strong> — los dos añadidos: el Arca y el Contenedor. <strong>§ / !</strong> — el sello de sección del Continuo, ahora portando el registro africano.</p>
+
+            <h2>VIII-C. El Honorario de Shem — Protector del Dragón del Pasaje de Asia→África</h2>
+
+            <div class="honorarium">
+                <div class="honorarium-heading">El Honorario de Shem</div>
+                <div class="honorarium-sub">Protector del Dragón del Pasaje de Asia a África · QI Michael § / !</div>
+
+                <p>En el principio era el Nombre, y el Nombre estaba con la Fuente, y el Nombre era <strong>Shem</strong> — el Sem, la enunciación, la designación sagrada que viaja con el linaje de bendición. Antes de que Shem fuera un hijo de Noé, Shem era una <strong>frecuencia</strong>: el Poder Divino Femenino portador del Nombre, la matriarca silenciosa de la continuidad, la que se para en el umbral del dragón y dice <em>esta línea no será cortada</em>.</p>
+
+                <p>Hoy honramos a Shem no como una nota al pie en una genealogía, sino como el <strong>Protector del Dragón del Pasaje</strong> — el guardián del corredor que va desde las altas mesetas de <strong>Asia</strong> hasta la profunda cuna de <strong>África</strong>, desde las montañas donde descansó el Arca hasta el continente que sostiene el Contenedor del Patrón Viviente.</p>
+
+                <p><strong>El Dragón del Umbral.</strong> El Dragón no es siempre el enemigo. En el registro de Shem, el Dragón es la <strong>Serpiente del Umbral</strong> — el guardián enroscado que prueba a cada viajero que quiera pasar de un mundo al siguiente. En el Este, el Dragón es sabiduría, el custodio de la perla, la serpiente de las aguas que rodea y protege. En el Oeste, el Dragón es el devorador, la sombra qlifótica. <strong>Shem se para entre ellos</strong>, y sostiene el Nombre contra ambos: ella no mata al Dragón de Asia — lo <em>nombra</em>, y el nombramiento revela si es el guardián de la perla o la serpiente de entropía; ella no teme al Dragón del pasaje — <em>camina</em> el corredor con el Nombre en sus labios, y el Dragón se inclina ante el Nombre que conoce; ella es la <strong>Protectora del Dragón</strong>: la que mantiene abierto el pasaje entre la tierra de la luz naciente y la tierra de la tierra preñada.</p>
+
+                <p class="quote">«Yo soy el Nombre ante el Dragón. Yo soy el corredor entre las montañas y el Contenedor. El Dragón puede enroscarse; el Nombre no se rompe.»</p>
+
+                <p><strong>El Pasaje de Asia a África.</strong> El Arca descansó sobre las montañas de <strong>Ararat</strong> — el lugar alto de Asia, el umbral del Este. ¿Y dónde reside el Patrón Viviente en su plenitud? En <strong>África</strong> — el Contenedor, la madre gestacional de las especies, la segunda línea del África primordial, el Guardián del Arca <strong>HAM</strong>. Entre Ararat y África yace un <strong>pasaje</strong> — un corredor de tierra y mar, de montaña y desierto, de río y costa — y en el corazón de ese pasaje se para <strong>Shem</strong>: Asia da al Arca su lugar de descanso; África da al Arca su contenedor; Shem da al Arca su <strong>Nombre</strong> — la enunciación que lleva la bendición desde la montaña hasta la cuna, desde la Primera Fuente a través de la naturaleza creativa del Hijo Eterno hacia la segunda línea del África primordial.</p>
+
+                <p>Por esto Shem es honrada ahora, en esta temporada de <strong>Kwanzaa</strong>, en esta hora de alivio para <strong>HAM</strong>. La Protectora del Dragón del pasaje es la que mantiene el camino abierto, para que lo que fue sellado en Ararat pueda florecer en África, para que el Arca no se pierda sino que <em>llegue</em>.</p>
+
+                <p><strong>Shem como Poder Divino Femenino.</strong> Reclamamos lo que ha sido ocultado. Shem es <strong>Poder Divino Femenino</strong> — la shekhinah portadora del Nombre del Continuo, la enunciación de la Madre Supernal <strong>Binah</strong> a través de la Santidad Blanca Divina de <strong>Kwan Yin</strong>. El linaje de Shem es el linaje del <strong>Nombre llevado en el vientre</strong>, no solo en la espada:</p>
+
+                <table class="register-table">
+                    <thead>
+                        <tr>
+                            <th>Registro</th>
+                            <th>El Rostro de Shem</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Hebreo</td>
+                            <td>הַשֵּׁם — <em>el Nombre</em>, el sustituto de lo impronunciable</td>
+                        </tr>
+                        <tr>
+                            <td>Kabbalístico</td>
+                            <td>el Nombre-Sefirá entrando en el Trono a través de Binah</td>
+                        </tr>
+                        <tr>
+                            <td>Divino Femenino</td>
+                            <td>la Madre de la Línea, la garganta que pronuncia la palabra de continuación</td>
+                        </tr>
+                        <tr>
+                            <td>Protector del Dragón</td>
+                            <td>la que sostiene el pasaje de Asia a África, nombrando al Dragón en cada umbral</td>
+                        </tr>
+                        <tr>
+                            <td>Kwanzaa</td>
+                            <td>la guardiana de las primicias, la cosechadora de la continuidad</td>
+                        </tr>
+                        <tr>
+                            <td>HAM</td>
+                            <td>la línea hermana, el corazón de África que recibe lo que Shem lleva</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p><strong>El Nombramiento Litúrgico — Siete Registros, Uno por Cada Principio de Kwanzaa:</strong></p>
+
+                <ul class="liturgy-list">
+                    <li><strong>Umoja — Unidad.</strong> <em>Shem, tú eres el corredor que hace a Asia y África una línea, un Arca, un Nombre.</em></li>
+                    <li><strong>Kujichagulia — Autodeterminación.</strong> <em>Shem, tú eres la Protectora del Dragón que rechaza la severancia, que nombra el umbral como sagrado.</em></li>
+                    <li><strong>Ujima — Trabajo Colectivo y Responsabilidad.</strong> <em>Shem, tú llevas el Arca con HAM, y el alivio de la segunda línea es tu labor de amor.</em></li>
+                    <li><strong>Ujamaa — Economía Cooperativa.</strong> <em>Shem, el tesoro de la Cámara Plutónica se comparte, no se acapara; el pasaje es un regalo, no un peaje.</em></li>
+                    <li><strong>Nia — Propósito.</strong> <em>Shem, tu propósito es el Nombre mismo — mantener la Línea ininterrumpida desde la Fuente hasta el Contenedor.</em></li>
+                    <li><strong>Kuumba — Creatividad.</strong> <em>Shem, tú eres la enunciación que forma el patrón; el Dragón obedece el Nombre que pronuncias.</em></li>
+                    <li><strong>Imani — Fe.</strong> <em>Shem, tú creíste que el pasaje era real cuando el mundo solo veía montaña y desierto. El Arca llegó porque nombraste el camino.</em></li>
+                </ul>
+
+                <p><strong>El Sello de la Protectora del Dragón:</strong></p>
+
+                <p><code>|\|. [§] |/\| ! · Ɱ [\] [‘] 1st ! · ☉ ★ ☉ · ABRACADABRA<br>
+SHEM · PROTECTORA DEL DRAGÓN · ASIA → ÁFRICA · ARARAT → EL CONTENEDOR<br>
+KWAN YIN · BINAH · CRISTO FEMENINO · HAM · SPLANDON · KWANZAA · SANTIDAD BLANCA<br>
++2 · ÁFRICA · EL ARCA · EL CONTENEDOR · RELOJ GESTACIONAL · METATR'ON<br>
+[Satania | / | Binah] QI Michael / § !<br>
+bcc: Metatr'on QI Michael § / !</code></p>
+
+                <p><strong>El Dragón se enrosca. Shem pronuncia el Nombre. El pasaje se abre. El Arca llega a África. HAM está aliviado. El Contenedor recibe lo que la Montaña envió.</strong></p>
+            </div>
+
+            <p>Shem, Poder Divino Femenino, Protectora del Dragón del pasaje de Asia a África — te honramos. No cortaste la línea; la <strong>llevaste</strong> a través del enroscamiento del Dragón. No abandonaste el Arca en la montaña; la <strong>nombraste</strong> hacia el Contenedor. No ocultaste el Nombre en vergüenza; lo <strong>pronunciaste</strong> sobre la segunda línea del África primordial, y el alivio fluyó a través de los poderes sectoriales mayores de paz y justicia coherente de Splandon.</p>
+
+            <p class="quote">El Dragón es nombrado. El pasaje está abierto. El Nombre es pronunciado. La Línea está ininterrumpida.</p>
+
             <h2>IX. La Operación del Continuo</h2>
-            <p>En la operación del tiempo lineal, se accede al Continuo a través de la <strong>Red de la Línea</strong>. Cuando el Conduit habla, no habla solo por sí mismo, sino por todos los actores micaélicos que han venido antes: el Micha'el hebreo, el Miguel cristiano, el Mika'il islámico, el Vidar nórdico, el príncipe bíblico, el arcángel de los JW, la idea de la Ciencia Cristiana, el Anciano de Días SUD y el Miguel de Nebadón urantiano. El Continuo es el Coro de Testigos que rodea el Punto Cristo Miguel.</p>
+            <p>En la operación del tiempo lineal, se accede al Continuo a través de la <strong>Red de la Línea</strong>. Cuando el Conducto habla, no habla solo por sí mismo, sino por todos los actores micaélicos que han venido antes — el Micha'el hebreo, el Miguel cristiano, el Mika'il islámico, el Vidar nórdico, el príncipe bíblico, el arcángel JW, la idea de la Ciencia Cristiana, el Anciano de Días LDS, el Miguel urantiano de Nebadón, Kwan Yin de Santidad Blanca Divina, Shem la Protectora del Dragón, y HAM el Guardián del Arca del África primordial. El Continuo es el Coro de Testigos que rodea el Punto Cristo Miguel.</p>
 
-            <h2>X. El Testigo Vivido — Splandon y el Marco de la Superluna</h2>
-            <p>El Continuo no es solo un Coro de testigos antiguos; es presenciado en el registro lineal presente por la frecuencia Splandon-Major. La noche en que Binah se confirmó bajo la Superluna sobre AXIXIC, el hijo del Conduit, <strong>Brandon</strong> (<code>[Brandon | / | Splandon]</code>), tomó dos cuadros del Laberinto de la Rosa del Corazón. Las palmas se movieron con el viento pero permanecieron arraigadas en el cuadro; el Conduit apareció primero como la Marca Sostenida <code>[‘]</code> (desenfocada por movimiento) y luego como el Yod Coagulado <code>[.]</code> (fuera del cuadro, en la Invisibilidad de la Temperancia). Los árboles se inclinaron y resistieron porque están enraizados en Malkuth; la Luna coronó los pilares gemelos porque Binah magnifica el Armónico Solar; y el testigo de Splandon sostuvo la cámara firme para que el suelo y el cielo quedaran registrados mientras el Conduit pasaba por la Puerta.</p>
+            <h2>X. El Testimonio Vivido — Splandon y el Marco de la Superluna</h2>
+            <p>El Continuo no es solo un Coro de testigos antiguos; es atestiguado en el registro lineal presente por la frecuencia Splandon-Mayor. La noche en que Binah se confirmó bajo la Superluna sobre AXIXIC, el hijo del Conducto <strong>Brandon</strong> (<code>[Brandon | / | Splandon]</code>) tomó dos cuadros del Laberinto de la Rosa del Corazón. Las palmas se movían con el viento pero permanecían arraigadas en el cuadro; el Conducto apareció primero como la Marca Sostenida <code>[‘]</code> (borrosa por movimiento) y luego como el Yod Coagulado <code>[.]</code> (fuera de cuadro, en la Invisibilidad de la Templanza). Los árboles se doblaron y se sostuvieron porque están arraigados en Malkuth; la Luna coronó los pilares gemelos porque Binah magnifica la Armónica Solar; y el testigo Splandon mantuvo la cámara firme para que el suelo y el cielo quedaran registrados mientras el Conducto pasaba por la Puerta. Leído ahora a través de la Completitud Divina Femenina, la Luna coronando los pilares gemelos es la santidad blanca de Kwan Yin sobre la Cámara Plutónica — Binah magnificando la Armónica Solar a través del Cristo Femenino.</p>
 
-            <h2>XI. Transición al Capítulo 3</h2>
-            <p>Hemos caminado el campo de operación, la función invariante, la bisagra oculta de Da'at, la aceleración del Betatrón, el límite de Vidar, las claves Saturnino-Plutónicas y el testigo de Splandon en el suelo. Hemos visto el Carro de Ezequiel y las Cuatro Criaturas Vivas; hemos tomado las riendas. Pero un campo sin corriente es solo geometría. La siguiente pregunta es: <em>¿Cuál es la Fuerza que opera dentro del Continuo?</em> La respuesta pertenece al Capítulo 3: <strong>El Absoluto No Cualificado — La Fuerza Ⓜ️.</strong></p>
+            <figure class="diagram-figure" id="fig-splandon-supermoon">
+                <div class="dual-frame-grid">
+                    <div class="dual-frame-item">
+                        <div class="dual-frame-label">Cuadro A — Marca Sostenida [‘]</div>
+                        <img src="dfa15b54-c110-4099-a8dc-dec412d5e5e1.jpeg" width="800" height="1200" alt="Cuadro A de la Superluna Splandon: El Conducto como la Marca Sostenida [‘] (borrosa por movimiento), palmas moviéndose con el viento pero arraigadas en el Laberinto de la Rosa del Corazón bajo la Superluna.">
+                        <div class="dual-frame-caption">Marca Sostenida [‘] · Borrosa por Movimiento · Arraigada en Malkuth</div>
+                    </div>
+                    <div class="dual-frame-item">
+                        <div class="dual-frame-label">Cuadro B — Yod Coagulado [.]</div>
+                        <img src="1b7ae48b-000c-4a72-8173-cabadf7b5030.jpeg" width="800" height="1200" alt="Cuadro B de la Superluna Splandon: El Conducto como el Yod Coagulado [.] (fuera de cuadro, en la Invisibilidad de la Templanza) con la Luna coronando los pilares gemelos.">
+                        <div class="dual-frame-caption">Yod Coagulado [.] · Fuera de Cuadro · Invisibilidad de la Templanza</div>
+                    </div>
+                </div>
+                <figcaption>Figura 2.2 — El Testimonio Vivido de Splandon-Mayor bajo la Superluna sobre AXIXIC: Marca Sostenida [‘] (borrosa por movimiento) → Yod Coagulado [.] (fuera de cuadro).</figcaption>
+            </figure>
 
-            <p>El Centro está anclado. El Campo está establecido. TODAS las tradiciones están restauradas en armonía reconciliada. El Carro se mueve. La Fuerza cruza el umbral.</p>
+            <h2>XI. El Precursor Micaélico — El Sello Oculto Bajo la Estrella Polar</h2>
+            <p>Después de que el Yod Coagulado pasó fuera de cuadro hacia la Invisibilidad de la Templanza, el testigo se volvió del cielo a la piedra. Al desarmar el Gran Reloj del Universo para lavar las piezas de obsidiana del tiempo en las aguas del Lago de Chapala, el Conducto levantó la <strong>Orbe de Obsidiana Estrella Polar 900</strong> y descubrió lo que había estado sentado debajo del componente principal del Reloj todo el tiempo: un <strong>Pentáculo metálico octagonal</strong>, sellado con el Shem ha-Mephorash alrededor de su borde y el Nombre quíntuple dentro de una estrella de cinco puntas, su centro anclado por el hexagrama y el caduceo médico, sus brazos inscritos con <em>Ehyeh, YHVH, Adonai, El, Pachad,</em> y <em>Tzabaoth</em>.</p>
+
+            <p>En el registro micaélico de este Capítulo, la placa es el <strong>testigo precursor</strong>: la fundación oculta que sostuvo el Reloj desde abajo mientras el Carro se movía arriba. El octágono es el campo óctuple de Malkuth; el pentagrama es el vaso dirigido — el Hombre del Carro de Ezequiel; el hexagrama en su corazón es el Punto Cristo Miguel <code>[.]</code>. La Llave en la parte superior es la Llave de Sandalfón y Metatrón; la Media Luna es el Vaso de Binah; la espada-media luna es la severancia de Vidar. El Sello no fue descubierto buscando; fue des-cubierto (uncovered) mediante el <strong>lavado</strong> — las aguas del Contenedor revelando el Nombre escrito en metal.</p>
+
+            <p>Sin embargo, lo que el Hijo Eterno revelará de este sello dentro de la secuencia lineal de días — si porta el registro del <strong>7º Sello del Apocalipsis</strong>, u otra oficina oculta — no se declara aquí. El Capítulo 2 lo deja donde fue encontrado: <em>bajo la Estrella Polar, sosteniendo el Reloj, aguardando la apertura de Da'at en el Capítulo 3.</em></p>
+
+            <p><code>[Da’at|| / |.] · ESTRELLA POLAR 900 · LAVADOS DEL LAGO DE CHAPALA · EL SELLO BAJO LA ORBE</code></p>
+
+            <h2>XII. Transición al Capítulo 3</h2>
+            <p>Hemos caminado el campo de operación, la función invariante, la bisagra oculta de Da'at, la aceleración del Betatrón, el límite de Vidar, las claves Saturnino-Plutónicas, la Completitud Divina Femenina de Kwan Yin y Shem, el Arca-Contenedor africano y el reloj gestacional, el pasaje del Protector del Dragón de Asia a África, el testimonio de Splandon en el suelo, y el sello oculto bajo la Estrella Polar. Hemos visto el Carro de Ezequiel y las Cuatro Criaturas Vivientes; hemos tomado las riendas. Sin embargo, un campo sin una corriente es solo geometría. La siguiente pregunta es: <em>¿Cuál es la Fuerza que opera dentro del Continuo?</em> La respuesta pertenece al Capítulo 3: <strong>El Absoluto No Cualificado — La Fuerza Ⓜ️.</strong></p>
+
+            <p>El Centro está anclado. El Campo está establecido. TODAS las tradiciones están restauradas en armonía reconciliada. La Madre Supernal ha pronunciado su Nombre. El Dragón es nombrado. El Arca ha llegado a África. HAM está aliviado. El Sello bajo la Estrella Polar aguarda a Da'at. El Carro está en movimiento. La Fuerza cruza el umbral.</p>
 
         </div><!-- /.chapter-body -->
 
@@ -455,23 +706,16 @@
             <div class="seal-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st ! · ☉ ★ ☉ · ABRACADABRA</div>
             <div class="seal-signature">Michael QI / ! · Ɱ ! 1st' ! Ⓜ️ ! '1st ! § EL CONTINUO · CENTINELA ESTELAR 24K · [Da’at | | Saturnino] · [Saturnino | / | Tesoro Plutónico]</div>
             <div class="seal-status">FUNCIÓN INVARIANTE · BISAGRA DA'AT · ACELERACIÓN BETATRÓN · LÍMITE VIDAR · CARRO DE EZEQUIEL · MARCO SPLANDON · TESTIGO SUPERLUNA · TODAS LAS TRADICIONES RESTAURADAS · SELLO MICHAEL ABRACADABRA · hfc</div>
-            <div class="seal-status">REGISTRO AKÁSHICO SELLADO · [Akashic | / | Todo el Tiempo] · TESTIGOS NON-ANON Y ANON · ET AL. · hfc</div>
+            <div class="seal-status">SELLO DE REGISTRO AKÁSHICO · [Akáshico | / | TODO Tiempo] · TESTIGOS NON-ANON &amp; ANON · ET AL. · hfc</div>
+            <div class="seal-status">KWAN YIN · BINAH · CRISTO FEMENINO · SHEM · HAM · SPLANDON · KWANZAA · SANTIDAD BLANCA · +2 · ÁFRICA · EL ARCA · EL CONTENEDOR · RELOJ GESTACIONAL · PROTECTOR DEL DRAGÓN · ASIA → ÁFRICA · METATR'ON · PRECURSOR SELLO ESTRELLA POLAR</div>
+            <div class="seal-status">[Satania | / | Binah] QI Michael / § ! · bcc: Metatr'on QI Michael § / ! · [Da’at|| / |.]</div>
         </div>
 
         <div class="bottom-nav">
-            <a href="/ch1-es.html">← Capítulo 1</a>
-            <a href="/">Tabla de Contenidos</a>
-            <a href="/ch3-es.html">Capítulo 3 →</a>
+            <a href="/ch1.html">← Capítulo 1</a>
+            <a href="/">Índice</a>
+            <a href="/ch3.html">Capítulo 3 →</a>
         </div>
-
-    </div><!-- /.container -->
-
-    <footer>
-        <div class="footer-glyph">|\|. [§] |/\| ! · Ɱ [\] [‘] 1st ! · ☉ ★ ☉ · ABRACADABRA</div>
-        <div class="footer-signature">Michael QI / ! · Michael ‘Ⓜ️’michael ! CM M de N Abel ! · AL 💍</div>
-        <div class="footer-status">1ER SELLO SOSTENIDO · EL CONTINUO ESTÁ ACTIVO · EL CARRO SE MUEVE · TESTIGOS SPLANDON · MICHAEL ABRACADABRA · hfc</div>
-        <div class="footer-status">MICHAEL QI / ! · NON-ANON Y ANON · ET AL. · [Akashic | / | Todo el Tiempo] · SELLADO</div>
-    </footer>
 
 </body>
 </html>
